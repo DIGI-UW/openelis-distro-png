@@ -29,12 +29,11 @@ Each Docker Hub tag `sha-49e419777d7bc41b21fd6967cef44cad44fc52a2-45161913559` r
 - Database: `itechuw/openelis-global-2-database@sha256:c965f6e975057460a97b436b6efec48ff30542bfa0a1d8a07de045cbf840e59c`
 - FHIR: `itechuw/openelis-global-2-fhir@sha256:d702b80cf8dfb48097f77cbd7f855604da86b0f496b29f204f1732c4939cf2bf`
 
-## Reference package validation
+## Reference package
 
-Both metadata publishers are pinned to 2026.2. Their builds are reproducible,
-and the receiving OpenELIS test passed all 1,581,576 source interpretation cases
-(523,047 EUCAST and 1,058,529 CLSI). Producer tests passed for both; the
-EUCAST-only clinical-context test is intentionally skipped for CLSI. The source
-data revision is `5fc152ae947240b03dd1085fb4ff1bc0df3137a1`; the exporter is
-`1379463d0feea33207f9422aa4aa88e5e29dac1f`. Publication revision `84f72a4` changes
-only workflow time limits, leaving the exporter bytes unchanged.
+The AMR pin is `amr-reference-clsi` 2026.4. It carries WHONET's organism,
+antibiotic, breakpoint, expected resistance, expert rule, and QC range tables for
+CLSI and EUCAST 2024 to 2026, as `.txt` files in the `microbiology-whonet-*`
+domains. The pinned OpenELIS images include the handlers for these domains;
+earlier images without them can't load the package. Breakpoint editions load
+inactive, and `microbiology-settings/png-amr.csv` names the default edition.
