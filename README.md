@@ -440,7 +440,7 @@ The distribution ships:
 |---|---|
 | `microbiology-ast-panels/png-ast-panels.csv` | The 16 CPHL AST panels, one row per drug, with each disk drug's EUCAST disk content and the organisms each panel is the default for |
 | `microbiology-organism-groups/png-organism-groups.csv` | The members of the organism groups that panels name as defaults |
-| `tests/zz-png-amr-workflow.csv` | A **Blood culture** test that opens a microbiology case and is collected in sets, and a **Urine culture** test on Urine, MSU and In/Out Urine that opens a microbiology case |
+| `tests/zz-png-amr-workflow.csv` | A **Blood culture** test that opens a microbiology case and is collected in sets, a **Urine culture** test on Urine, MSU and In/Out Urine that opens a microbiology case, and a **CSF culture** test on Cerebrospinal Fluid (CSF) that opens a microbiology case |
 | `dictionaries/png-amr-containers.csv` | Aerobic and anaerobic blood culture bottles as sample containers |
 | `sample-types/png-sample-types.csv` | The `whonetCode` column gives the WHONET specimen code: `bl` for Whole Blood and Blood Culture, `sf` for CSF, `ur` for In/Out Urine, MSU and Urine |
 | `program-reporting-tracks/png-program-reporting-tracks.csv` | Microbiology and Routine Testing orders show on microbiology cases and use the Bacterial reporting track, which the WHONET export takes |
@@ -456,8 +456,8 @@ Do these once per laboratory, in the admin screens:
    Microbiology reference data → Breakpoint standards).
 2. **Media**: in Inventory, add each culture medium (for example the aerobic
    and anaerobic blood culture bottles) as a Microbiology medium that tracks
-   lots, receive its lots, and link it to the Blood culture and Urine culture
-   tests in the Test Catalog with its incubation defaults.
+   lots, receive its lots, and link it to the Blood culture, Urine culture, and
+   CSF culture tests in the Test Catalog with its incubation defaults.
 3. **Gram stain**: choose the Gram stain test for the Microbiology lab unit
    (Admin → Lab Units Editor).
 
@@ -496,11 +496,11 @@ To check before go-live:
   viridans streptococci and 8 of its 20 beta-haemolytic streptococci. The
   others, such as *S. vestibularis* and beta-haemolytic groups E and F, get no
   default panel; the technologist chooses one when starting AST. These lists,
-  the AST-GN rods genera, and the urine culture test are starting defaults for
-  CPHL to adjust. A panel's organisms are under **Default for** in Admin →
-  Microbiology reference data → AST panels.
-- **Culture tests.** Blood culture and Urine culture open a microbiology case.
-  The existing "Microbiology Culture Result" test does not.
+  the AST-GN rods genera, and the urine and CSF culture tests are starting
+  defaults for CPHL to adjust. A panel's organisms are under **Default for** in
+  Admin → Microbiology reference data → AST panels.
+- **Culture tests.** Blood culture, Urine culture, and CSF culture open a
+  microbiology case. The existing "Microbiology Culture Result" test does not.
 
 ## PNG configuration included
 
