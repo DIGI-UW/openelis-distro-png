@@ -440,8 +440,10 @@ The distribution ships:
 |---|---|
 | `microbiology-ast-panels/png-ast-panels.csv` | The 16 CPHL AST panels, one row per drug, with each disk drug's EUCAST disk content and the organisms each panel is the default for |
 | `microbiology-organism-groups/png-organism-groups.csv` | The members of the organism groups that panels name as defaults |
-| `tests/zz-png-amr-workflow.csv` | A **Blood culture** test that opens a microbiology case and is collected in sets |
+| `tests/zz-png-amr-workflow.csv` | A **Blood culture** test that opens a microbiology case and is collected in sets, and a **Urine culture** test on Urine, MSU and In/Out Urine that opens a microbiology case |
 | `dictionaries/png-amr-containers.csv` | Aerobic and anaerobic blood culture bottles as sample containers |
+| `sample-types/png-sample-types.csv` | The `whonetCode` column gives the WHONET specimen code: `bl` for Whole Blood and Blood Culture, `sf` for CSF, `ur` for In/Out Urine, MSU and Urine |
+| `program-reporting-tracks/png-program-reporting-tracks.csv` | Microbiology and Routine Testing orders show on microbiology cases and use the Bacterial reporting track, which the WHONET export takes |
 
 A panel's default organisms are a species, a genus or an organism group; the
 most specific match wins, so *Staphylococcus aureus* gets "AST - STAPH S.aureus"
@@ -454,8 +456,8 @@ Do these once per laboratory, in the admin screens:
    Microbiology reference data → Breakpoint standards).
 2. **Media**: in Inventory, add each culture medium (for example the aerobic
    and anaerobic blood culture bottles) as a Microbiology medium that tracks
-   lots, receive its lots, and link it to the Blood culture test in the Test
-   Catalog with its incubation defaults.
+   lots, receive its lots, and link it to the Blood culture and Urine culture
+   tests in the Test Catalog with its incubation defaults.
 3. **Gram stain**: choose the Gram stain test for the Microbiology lab unit
    (Admin → Lab Units Editor).
 
@@ -468,12 +470,15 @@ To check before go-live:
   amoxicillin/clavulanic acid 2/1 mcg where EUCAST sets them (enterococci,
   *H. influenzae*, viridans streptococci). CPHL must confirm it stocks these disks.
   Amoxicillin has no disk content, so its zone results show No breakpoint.
-- **Clinical indication.** EUCAST splits some breakpoints into meningitis and
-  other indications: ceftriaxone, ciprofloxacin and meropenem for Enterobacterales
+- **Clinical indication.** When a technician starts an AST run, they choose the
+  indication from the request under **Clinical indication**: **Meningitis**,
+  **Endocarditis**, **Neither**, or **Not stated**. EUCAST sets different
+  breakpoints by indication for some panel drugs. With **Not stated**, these show
+  No breakpoint: ceftriaxone, ciprofloxacin and meropenem for Enterobacterales
   (including *Salmonella* and *Shigella*), meropenem for *Pseudomonas* and
-  *Acinetobacter*, and ceftriaxone and meropenem for *H. influenzae*. When a technician starts AST on anything but spinal fluid,
-  they choose **Indications other than meningitis** under **Clinical indication**;
-  left unspecified, these drugs show No breakpoint.
+  *Acinetobacter*, ampicillin and ceftriaxone for *H. influenzae*, and ampicillin
+  for viridans streptococci. Spinal fluid always uses the meningitis breakpoints.
+  The indication cannot be changed on a run; to correct it, start a new run.
 - **Drugs without a EUCAST disk breakpoint.** These show No breakpoint whatever
   is read: chloramphenicol for Enterobacterales, staphylococci and
   *S. pneumoniae*; vancomycin disks for staphylococci; penicillin for
@@ -487,12 +492,15 @@ To check before go-live:
   with their disk contents. Unsupported contexts still show No breakpoint. The
   default edition in `microbiology-settings/png-amr.csv` matches the package:
   `2026-2026.4`.
-- **Organisms in two groups.** The reference package places some species,
-  such as *Streptococcus anginosus* and *S. sanguinis*, in both the
-  beta-haemolytic and the viridans groups. They get no default panel; the
-  technologist chooses one when starting AST.
-- **Culture tests.** Only Blood culture opens a microbiology case. The existing
-  "Microbiology Culture Result" test does not.
+- **Streptococcus groups.** `png-organism-groups.csv` lists 12 of WHONET's 32
+  viridans streptococci and 8 of its 20 beta-haemolytic streptococci. The
+  others, such as *S. vestibularis* and beta-haemolytic groups E and F, get no
+  default panel; the technologist chooses one when starting AST. These lists,
+  the AST-GN rods genera, and the urine culture test are starting defaults for
+  CPHL to adjust. A panel's organisms are under **Default for** in Admin →
+  Microbiology reference data → AST panels.
+- **Culture tests.** Blood culture and Urine culture open a microbiology case.
+  The existing "Microbiology Culture Result" test does not.
 
 ## PNG configuration included
 
