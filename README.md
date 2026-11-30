@@ -495,8 +495,10 @@ To check before go-live:
 - **Streptococcus groups.** `png-organism-groups.csv` lists 12 of WHONET's 32
   viridans streptococci and 8 of its 20 beta-haemolytic streptococci. The
   others, such as *S. vestibularis* and beta-haemolytic groups E and F, get no
-  default panel; the technologist chooses one when starting AST. CPHL confirms
-  these lists, the AST-GN rods genera and the urine culture test (OGC-1670).
+  default panel; the technologist chooses one when starting AST. These lists,
+  the AST-GN rods genera, and the urine culture test are starting defaults for
+  CPHL to adjust. A panel's organisms are under **Default for** in Admin →
+  Microbiology reference data → AST panels.
 - **Culture tests.** Blood culture and Urine culture open a microbiology case.
   The existing "Microbiology Culture Result" test does not.
 
