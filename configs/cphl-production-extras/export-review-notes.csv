@@ -1,0 +1,18 @@
+domain,item,note
+dictionaries,44 lists,"upstream/legacy lists not used by carried tests – left as the target has them: AIDS Stages, ARV Disease, ARV Prophylaxis, ARV Treatment Regime, BarCodeType, E, EID How Infant Eating, EID Infant's ARV Prophylaxis, EID Stopped Breastfeeding, EID Type of Clinic, EID Which PCR Test, Education Level, Education Level Demographic Information, HIV Status, HL, Marital Status, Marital Status Demographic Information, Mother's ARV Treatment, Mother's HIV Status, Nationality, Nationality Demographic Information, Q, REC_STATUS, RTN Diseases, RTN Examination Diseases, Reason for Second PCR Test, Reason for Viral Load Request, ReportPaperSize, Secondary Prophylaxis, Simplified Nationality, Special Request Reason, Yes No, Yes No NA, Yes No Unknown, antibiotic, haitDepartments, ihc_breast_cancer_report_intensity, locale, organism, pathologist_requests, patientPayment, programs, specimen nature, testLocationCode"
+eqa-programs,TRN HIV Serology PT 2026,training programme – left out
+eqa-programs,TRN Xpert MTB/RIF Ultra PT 2026,training programme – left out
+eqa-programs,TRN Malaria Microscopy PT 2026,training programme – left out
+eqa-programs,TRN Bacteriology PT 2026,training programme – left out
+eqa-programs,TRN Dengue Molecular PT 2026,training programme – left out
+eqa-programs,TRN Measles/Rubella IgM PT 2026,training programme – left out
+eqa-programs,TRN Microbiology In-House Blinding 2026,training programme – left out
+eqa-programs,TRN Sero-surveillance Blind Retesting 2026,training programme – left out
+eqa-programs,TRN Dengue Split Samples 2026,training programme – left out
+microbiology-ast-panels,organism group,the loader does not read a panel's organism group – set it in the editor after loading (or ask UW)
+compliance-standards,ECOLI,threshold of 0 (must not be detectable) – the loader only accepts values above 0; inserted by the load script instead
+compliance-standards,TCOLI,threshold of 0 (must not be detectable) – the loader only accepts values above 0; inserted by the load script instead
+compliance-standards,TTCOLI,threshold of 0 (must not be detectable) – the loader only accepts values above 0; inserted by the load script instead
+microbiology-breakpoints,EUCAST 2025 (v15.0),29 rules had an empty or overlapping intermediate band (band removed); 4 rules with S/R out of order left out
+microbiology-breakpoints,EUCAST 2025 (v15.0),ACTIVE edition on Production – activate it after loading (new editions load switched off)
+microbiology-breakpoints,EUCAST 2026 (v16.0),29 rules had an empty or overlapping intermediate band (band removed); 4 rules with S/R out of order left out

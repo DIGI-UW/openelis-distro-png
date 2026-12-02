@@ -1,0 +1,8 @@
+regulationNumber,groupName,parameterCode,testLocalCode
+ISBN 978-92-4-012122-5,Microbial,ECOLI,ECOLI-Q
+ISBN 978-92-4-012122-5,Microbial,TCOLI,TCOL-Q
+ISBN 978-92-4-012122-5,Microbial,TTCOLI,FCOL-Q
+ISBN 978-92-4-012122-5,Physical/Operational,PH,PH-WAT
+ISBN 978-92-4-012122-5,Physical/Operational,FRC,CL2-WAT
+ISBN 978-92-4-012122-5,Physical/Operational,FRC-MAX,CL2-WAT
+ISBN 978-92-4-012122-5,Physical/Operational,TURB,TURB-WAT

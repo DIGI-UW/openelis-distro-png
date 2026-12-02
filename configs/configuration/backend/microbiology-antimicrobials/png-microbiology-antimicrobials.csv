@@ -1,0 +1,402 @@
+source,code,displayName,whonetCode,antibioticClass
+WHONET,FCT,5-Fluorocytosine,FCT,Antifungals
+WHONET,ACM,Acetylmidecamycin,ACM,Macrolides
+WHONET,ASP,Acetylspiramycin,ASP,Macrolides
+WHONET,AMK,Amikacin,AMK,Aminoglycosides
+WHONET,AKF,Amikacin/Fosfomycin,AKF,Combinations
+WHONET,AMO,Amorolfine,AMO,Antifungals
+WHONET,AMX,Amoxicillin,AMX,Penicillins
+WHONET,AMC,Amoxicillin/Clavulanic acid,AMC,Beta-lactam+Inhibitors
+WHONET,AXS,Amoxicillin/Sulbactam,AXS,Beta-lactam+Inhibitors
+WHONET,AMB,Amphotericin B,AMB,Antifungals
+WHONET,AMP,Ampicillin,AMP,Penicillins
+WHONET,SAM,Ampicillin/Sulbactam,SAM,Beta-lactam+Inhibitors
+WHONET,AMR,Amprolium,AMR,Coccidiostats
+WHONET,ANI,Anidulafungin,ANI,Antifungals
+WHONET,APL,Apalcillin,APL,Penicillins
+WHONET,APR,Apramycin,APR,Aminoglycosides
+WHONET,ARB,Arbekacin,ARB,Aminoglycosides
+WHONET,APX,Aspoxicillin,APX,Penicillins
+WHONET,AST,Astromicin,AST,Aminoglycosides
+WHONET,AVB,Avibactam,AVB,Beta-lactamase inhibitors
+WHONET,AVI,Avilamycin,AVI,Everninomycins
+WHONET,AVO,Avoparcin,AVO,Glycopeptides
+WHONET,AZM,Azithromycin,AZM,Macrolides
+WHONET,AZL,Azlocillin,AZL,Penicillins
+WHONET,ATM,Aztreonam,ATM,Monobactams
+WHONET,AZA,Aztreonam/Avibactam,AZA,Beta-lactam+inhibitors
+WHONET,ANC,Aztreonam/Nacubactam,ANC,Beta-lactam+inhibitors
+WHONET,BAM,Bacampicillin,BAM,Penicillins
+WHONET,BAC,Bacitracin zinc,BAC,Polypeptides
+WHONET,BDQ,Bedaquiline,BDQ,
+WHONET,BEK,Bekanamycin,BEK,Aminoglycosides
+WHONET,BES,Besifloxacin,BES,Quinolones
+WHONET,BIA,Biapenem,BIA,Penems
+WHONET,BCZ,Bicyclomycin (Bicozamycin),BCZ,Rho factor inhibitors
+WHONET,BDP,Brodimoprim,BDP,Folate pathway inhibitors
+WHONET,BUT,Butoconazole,BUT,Antifungals
+WHONET,CDZ,Cadazolid,CDZ,Quinolonyl oxazolidinones
+WHONET,CAP,Capreomycin,CAP,Antimycobacterials
+WHONET,CRB,Carbenicillin,CRB,Penicillins
+WHONET,CAR,Carumonam,CAR,Monobactams
+WHONET,CAS,Caspofungin,CAS,Antifungals
+WHONET,CAC,Cefacetrile,CAC,Cephems
+WHONET,CEC,Cefaclor,CEC,Cephems-Oral
+WHONET,CFR,Cefadroxil,CFR,Cephems-Oral
+WHONET,RID,Cefaloridine,RID,Cephems
+WHONET,MAN,Cefamandole,MAN,Cephems
+WHONET,CTZ,Cefatrizine,CTZ,Cephems-Oral
+WHONET,CZE,Cefazedone,CZE,Cephems
+WHONET,CZO,Cefazolin,CZO,Cephems
+WHONET,CFB,Cefbuperazone,CFB,Cephems
+WHONET,CCP,Cefcapene,CCP,Cephems
+WHONET,CCX,Cefcapene pivoxil,CCX,Cephems-Oral
+WHONET,CDR,Cefdinir,CDR,Cephems-Oral
+WHONET,DIT,Cefditoren,DIT,Cephems-Oral
+WHONET,DIX,Cefditoren pivoxil,DIX,Cephems-Oral
+WHONET,FEP,Cefepime,FEP,Cephems
+WHONET,CPC,Cefepime/Clavulanic acid,CPC,Beta-lactam+Inhibitors
+WHONET,FPE,Cefepime/Enmetazobactam,FPE,
+WHONET,FNC,Cefepime/Nacubactam,FNC,Beta-lactam+Inhibitors
+WHONET,FTB,Cefepime/Taniborbactam,FTB,
+WHONET,FPT,Cefepime/Tazobactam,FPT,Beta-lactam+Inhibitors
+WHONET,FPZ,Cefepime/Zidebactam,FPZ,Beta-lactam+Inhibitors
+WHONET,CAT,Cefetamet,CAT,Cephems-Oral
+WHONET,CPI,Cefetamet pivoxil,CPI,Cephems-Oral
+WHONET,CCL,Cefetecol (Cefcatacol),CCL,Cephems
+WHONET,CZL,Cefetrizole,CZL,Cephems
+WHONET,FDC,Cefiderocol,FDC,Cephems
+WHONET,CFM,Cefixime,CFM,Cephems-Oral
+WHONET,CMX,Cefmenoxime,CMX,Cephems
+WHONET,CMZ,Cefmetazole,CMZ,Cephems
+WHONET,CNX,Cefminox,CNX,Cephems
+WHONET,DIZ,Cefodizime,DIZ,Cephems
+WHONET,CID,Cefonicid,CID,Cephems
+WHONET,CFP,Cefoperazone,CFP,Cephems
+WHONET,CSL,Cefoperazone/Sulbactam,CSL,Beta-lactam+Inhibitors
+WHONET,CND,Ceforanide,CND,Cephems-Oral
+WHONET,CSE,Cefoselis,CSE,Cephems
+WHONET,CTX,Cefotaxime,CTX,Cephems
+WHONET,CTC,Cefotaxime/Clavulanic acid,CTC,Beta-lactam+Inhibitors
+WHONET,CTS,Cefotaxime/Sulbactam,CTS,Beta-lactam+Inhibitors
+WHONET,CTT,Cefotetan,CTT,Cephems
+WHONET,CTF,Cefotiam,CTF,Cephems
+WHONET,CHE,Cefotiam hexetil,CHE,Cephems-Oral
+WHONET,FOV,Cefovecin,FOV,Cephems
+WHONET,FOX,Cefoxitin,FOX,Cephems
+WHONET,ZOP,Cefozopran,ZOP,Cephems-Oral
+WHONET,CFZ,Cefpimizole,CFZ,Cephems
+WHONET,CPM,Cefpiramide,CPM,Cephems
+WHONET,CPO,Cefpirome,CPO,Cephems
+WHONET,CPD,Cefpodoxime,CPD,Cephems
+WHONET,CPX,Cefpodoxime proxetil,CPX,Cephems-Oral
+WHONET,CDC,Cefpodoxime/Clavulanic acid,CDC,Beta-lactam+Inhibitors
+WHONET,CPR,Cefprozil,CPR,Cephems-Oral
+WHONET,CEQ,Cefquinome,CEQ,Cephems
+WHONET,CRD,Cefroxadine,CRD,Cephems
+WHONET,CFS,Cefsulodin,CFS,Cephems
+WHONET,CSU,Cefsumide,CSU,Cephems
+WHONET,CPT,Ceftaroline,CPT,Cephems
+WHONET,CPA,Ceftaroline/Avibactam,CPA,Beta-lactam+Inhibitors
+WHONET,CAZ,Ceftazidime,CAZ,Cephems
+WHONET,CZA,Ceftazidime/Avibactam,CZA,Beta-lactam+Inhibitors
+WHONET,CCV,Ceftazidime/Clavulanic acid,CCV,Beta-lactam+Inhibitors
+WHONET,CEM,Cefteram,CEM,Cephems
+WHONET,CPL,Cefteram pivoxil,CPL,Cephems-Oral
+WHONET,CTL,Ceftezole,CTL,Cephems
+WHONET,CTB,Ceftibuten,CTB,Cephems-Oral
+WHONET,CBA,Ceftibuten/Avibactam,CBA,
+WHONET,CLB,Ceftibuten/Ledaborbactam,CLB,
+WHONET,CBX,Ceftibuten/Xeruborbactam,CBX,
+WHONET,TIO,Ceftiofur,TIO,Cephems
+WHONET,CZX,Ceftizoxime,CZX,Cephems
+WHONET,CZP,Ceftizoxime alapivoxil,CZP,Cephems
+WHONET,BPR,Ceftobiprole,BPR,Cephems
+WHONET,CZT,Ceftolozane/Tazobactam,CZT,Beta-lactam+Inhibitors
+WHONET,CRO,Ceftriaxone,CRO,Cephems
+WHONET,CXM,Cefuroxime,CXM,Cephems
+WHONET,CXA,Cefuroxime axetil,CXA,Cephems-Oral
+WHONET,ZON,Cefuzonam,ZON,Cephems
+WHONET,LEX,Cephalexin,LEX,Cephems-Oral
+WHONET,CEP,Cephalothin,CEP,Cephems
+WHONET,HAP,Cephapirin,HAP,Cephems
+WHONET,CED,Cephradine,CED,Cephems-Oral
+WHONET,CTO,Cetocycline,CTO,Tetracyclines
+WHONET,CHL,Chloramphenicol,CHL,Phenicols
+WHONET,CTE,Chlortetracycline,CTE,Tetracyclines
+WHONET,CIC,Ciclacillin,CIC,Penicillins
+WHONET,CIN,Cinoxacin,CIN,Quinolones
+WHONET,CIP,Ciprofloxacin,CIP,Quinolones
+WHONET,CLR,Clarithromycin,CLR,Macrolides
+WHONET,CLA,Clavulanic acid,CLA,Beta-lactamase inhibitors
+WHONET,CLX,Clinafloxacin,CLX,Quinolones
+WHONET,CLI,Clindamycin,CLI,Lincosamides
+WHONET,CLF,Clofazimine,CLF,Antimycobacterials
+WHONET,CTR,Clotrimazole,CTR,Antifungals
+WHONET,CLO,Cloxacillin,CLO,Penicillins
+WHONET,COL,Colistin,COL,Lipopeptides
+WHONET,COP,Colistin/Polysorbate,COP,Lipopeptides
+WHONET,CZD,Contezolid,CZD,
+WHONET,CYC,Cycloserine,CYC,Antimycobacterials
+WHONET,DAL,Dalbavancin,DAL,Glycopeptides
+WHONET,DAN,Danofloxacin,DAN,Quinolones
+WHONET,DAP,Daptomycin,DAP,Lipopeptides
+WHONET,DFX,Delafloxacin,DFX,Quinolones
+WHONET,DLM,Delamanid,DLM,
+WHONET,DEM,Demeclocycline,DEM,Tetracyclines
+WHONET,DKB,Dibekacin,DKB,Aminoglycosides
+WHONET,DIC,Dicloxacillin,DIC,Penicillins
+WHONET,DIF,Difloxacin,DIF,Quinolones
+WHONET,DIR,Dirithromycin,DIR,Macrolides
+WHONET,DOR,Doripenem,DOR,Penems
+WHONET,DOX,Doxycycline,DOX,Tetracyclines
+WHONET,DUR,Durlobactam,DUR,
+WHONET,ECO,Econazole,ECO,Antifungals
+WHONET,ENX,Enoxacin,ENX,Quinolones
+WHONET,ENR,Enrofloxacin,ENR,Quinolones
+WHONET,ENV,Enviomycin (Tuberactinomycin),ENV,Antimycobacterials
+WHONET,EPE,Eperozolid,EPE,Oxazolidinones
+WHONET,EPP,Epiroprim,EPP,Folate pathway inhibitors
+WHONET,ERV,Eravacycline,ERV,Fluorocyclines
+WHONET,ETP,Ertapenem,ETP,Penems
+WHONET,ERY,Erythromycin,ERY,Macrolides
+WHONET,ETH,Ethambutol,ETH,Antimycobacterials
+WHONET,ETI,Ethionamide,ETI,Antimycobacterials
+WHONET,ETO,Ethopabate,ETO,Coccidiostats
+WHONET,EXE,Exebacase,EXE,Antistaphylococcal lysin
+WHONET,FAR,Faropenem,FAR,Penems
+WHONET,FDX,Fidaxomicin,FDX,Macrolides
+WHONET,FIN,Finafloxacin,FIN,Quinolones
+WHONET,FLA,Flavomycin,FLA,Flavophospholipols
+WHONET,FLE,Fleroxacin,FLE,Quinolones
+WHONET,FLO,Flomoxef,FLO,Cephems
+WHONET,FLR,Florfenicol,FLR,Phenicols
+WHONET,FLC,Flucloxacillin,FLC,Penicillins
+WHONET,FLU,Fluconazole,FLU,Antifungals
+WHONET,FLM,Flumequine,FLM,Quinolones
+WHONET,FFL,Fosfluconazole,FFL,Antifungals
+WHONET,FOS,Fosfomycin,FOS,Fosfomycins
+WHONET,FMD,Fosmidomycin,FMD,Fosfomycins
+WHONET,FRM,Framycetin,FRM,Aminoglycosides
+WHONET,FRZ,Furazolidone,FRZ,Nitrofurans
+WHONET,FUS,Fusidic acid,FUS,Steroidals
+WHONET,GAM,Gamithromycin,GAM,Macrolides
+WHONET,GRN,Garenoxacin,GRN,Quinolones
+WHONET,GAT,Gatifloxacin,GAT,Quinolones
+WHONET,GEM,Gemifloxacin,GEM,Quinolones
+WHONET,GEN,Gentamicin,GEN,Aminoglycosides
+WHONET,GEH,Gentamicin-High,GEH,Aminoglycosides
+WHONET,GEP,Gepotidacin,GEP,Triazaacenaphylenes
+WHONET,GRX,Grepafloxacin,GRX,Quinolones
+WHONET,GRI,Griseofulvin,GRI,Antifungals
+WHONET,HAB,Habekacin,HAB,Aminoglycosides
+WHONET,HET,Hetacillin,HET,Penicillins
+WHONET,HYG,Hygromycin,HYG,Aminoglycosides
+WHONET,IBX,Ibrexafungerp,IBX,Antifungals
+WHONET,ICL,Iclaprim,ICL,Folate pathway inhibitors
+WHONET,IPM,Imipenem,IPM,Penems
+WHONET,IPE,Imipenem/EDTA,IPE,Penems
+WHONET,IMR,Imipenem/Relebactam,IMR,Beta-lactam+Inhibitors
+WHONET,ISV,Isavuconazole,ISV,Antifungals
+WHONET,ISE,Isepamicin,ISE,Aminoglycosides
+WHONET,ISO,Isoconazole,ISO,Antifungals
+WHONET,INH,Isoniazid,INH,Antimycobacterials
+WHONET,ITR,Itraconazole,ITR,Antifungals
+WHONET,JOS,Josamycin,JOS,Macrolides
+WHONET,KAN,Kanamycin,KAN,Aminoglycosides
+WHONET,KAH,Kanamycin-High,KAH,Aminoglycosides
+WHONET,KAC,Kanamycin/Cephalexin,KAC,Combinations
+WHONET,KET,Ketoconazole,KET,Antifungals
+WHONET,KIT,Kitasamycin (Leucomycin),KIT,Macrolides
+WHONET,LAS,Lasalocid,LAS,Coccidiostats
+WHONET,LMU,Lefamulin,LMU,Pleuromutilins
+WHONET,LEN,Lenampicillin,LEN,Penicillins
+WHONET,LVX,Levofloxacin,LVX,Quinolones
+WHONET,LND,Levonadifloxacin,LND,Quinolones
+WHONET,LSP,Linco-spectin (lincomycin/spectinomycin),LSP,Combinations
+WHONET,LIN,Lincomycin,LIN,Lincosamides
+WHONET,LNZ,Linezolid,LNZ,Oxazolidinones
+WHONET,LFE,Linoprist-flopristin,LFE,Streptogramins
+WHONET,LOM,Lomefloxacin,LOM,Quinolones
+WHONET,LOR,Loracarbef,LOR,Cephems-Oral
+WHONET,MGX,Manogepix,MGX,Antifungals
+WHONET,MAR,Marbofloxacin,MAR,Quinolones
+WHONET,MEC,Mecillinam (Amdinocillin),MEC,Penicillins
+WHONET,MEL,Meleumycin,MEL,Macrolides
+WHONET,MEM,Meropenem,MEM,Penems
+WHONET,MNC,Meropenem/Nacubactam,MNC,Beta-lactam+Inhibitors
+WHONET,MEV,Meropenem/Vaborbactam,MEV,Beta-lactam+Inhibitors
+WHONET,XEM,Meropenem/Xeruborbactam,XEM,Beta-lactam+Inhibitors
+WHONET,MES,Mesulfamide,MES,Folate pathway inhibitors
+WHONET,MET,Methicillin,MET,Penicillins
+WHONET,MTP,Metioprim,MTP,Folate pathway inhibitors
+WHONET,MXT,Metioxate,MXT,Quinolones
+WHONET,MTR,Metronidazole,MTR,Nitroimidazoles
+WHONET,MEZ,Mezlocillin,MEZ,Penicillins
+WHONET,MSU,Mezlocillin/Sulbactam,MSU,Beta-lactam+Inhibitors
+WHONET,MIF,Micafungin,MIF,Antifungals
+WHONET,MCZ,Miconazole,MCZ,Antifungals
+WHONET,MCR,Micronomicin,MCR,Aminoglycosides
+WHONET,MID,Midecamycin,MID,Macrolides
+WHONET,MIL,Miloxacin,MIL,Quinolones
+WHONET,MNO,Minocycline,MNO,Tetracyclines
+WHONET,MON,Monensin sodium,MON,Coccidiostats
+WHONET,MOX,Moxalactam (Latamoxef),MOX,Cephems
+WHONET,MFX,Moxifloxacin,MFX,Quinolones
+WHONET,MUP,Mupirocin,MUP,Pseudomonic acids
+WHONET,NAC,Nacubactam,NAC,Beta-lactamase inhibitors
+WHONET,NAD,Nadifloxacin,NAD,Quinolones
+WHONET,NAF,Nafcillin,NAF,Penicillins
+WHONET,ZWK,Nafithromycin,ZWK,Macrolides
+WHONET,NAL,Nalidixic acid,NAL,Quinolones
+WHONET,NAR,Narasin,NAR,Coccidiostats
+WHONET,NEO,Neomycin,NEO,Aminoglycosides
+WHONET,NET,Netilmicin,NET,Aminoglycosides
+WHONET,NIC,Nicarbazin,NIC,Coccidiostats
+WHONET,NIF,Nifuroquine,NIF,Quinolones
+WHONET,NTZ,Nitazoxanide,NTZ,Thiazolides
+WHONET,NIT,Nitrofurantoin,NIT,Nitrofurans
+WHONET,NIZ,Nitrofurazone,NIZ,Nitrofurans
+WHONET,NTR,Nitroxoline,NTR,Quinolones
+WHONET,NOR,Norfloxacin,NOR,Quinolones
+WHONET,NVA,Norvancomycin,NVA,Glycopeptides
+WHONET,NOV,Novobiocin,NOV,Polypeptides
+WHONET,NYS,Nystatin,NYS,Antifungals
+WHONET,OFX,Ofloxacin,OFX,Quinolones
+WHONET,OLE,Oleandomycin,OLE,Macrolides
+WHONET,OMC,Omadacycline,OMC,Tetracyclines
+WHONET,OPT,Optochin,OPT,Optochins
+WHONET,ORB,Orbifloxacin,ORB,Quinolones
+WHONET,ORI,Oritavancin,ORI,Glycopeptides
+WHONET,ORS,Ormetroprim/Sulfamethoxazole,ORS,Folate pathway inhibitors
+WHONET,ORN,Ornidazole,ORN,Nitroimidazoles
+WHONET,OXA,Oxacillin,OXA,Penicillins
+WHONET,OXO,Oxolinic acid,OXO,Quinolones
+WHONET,OXY,Oxytetracycline,OXY,Tetracyclines
+WHONET,OZN,Ozenoxacin,OZN,Quinolones
+WHONET,PAS,P-Aminosalicylic acid,PAS,Antimycobacterials
+WHONET,PAN,Panipenem,PAN,Penems
+WHONET,PAR,Paromomycin,PAR,Oligosaccharides
+WHONET,PAZ,Pazufloxacin,PAZ,Quinolones
+WHONET,PEF,Pefloxacin,PEF,Quinolones
+WHONET,PEN,Penicillin G,PEN,Penicillins
+WHONET,PNV,Penicillin V,PNV,Penicillins
+WHONET,PNO,Penicillin/Novobiocin,PNO,Combinations
+WHONET,PSU,Penicillin/Sulbactam,PSU,Beta-lactam+Inhibitors
+WHONET,PIM,Pentisomicin,PIM,Aminoglycosides
+WHONET,PTZ,Pentizidone,PTZ,Oxazolidinones
+WHONET,PEX,Pexiganan,PEX,Peptsides
+WHONET,PHE,Phenethicillin,PHE,Penicillins
+WHONET,PMR,Pimaricin (Natamycin),PMR,Antifungals
+WHONET,PPA,Pipemidic acid,PPA,Quinolones
+WHONET,PIP,Piperacillin,PIP,Penicillins
+WHONET,PIS,Piperacillin/Sulbactam,PIS,Beta-lactam+Inhibitors
+WHONET,TZP,Piperacillin/Tazobactam,TZP,Beta-lactam+Inhibitors
+WHONET,PRC,Piridicillin,PRC,Penicillins
+WHONET,PRL,Pirlimycin,PRL,Lincosamides
+WHONET,PIR,Piromidic acid,PIR,Quinolones
+WHONET,PME,Pivmecillinam (Amdinocillin pivoxil),PME,Penicillins
+WHONET,PLZ,Plazomicin,PLZ,Aminoglycosides
+WHONET,POL,Polymyxin B,POL,Lipopeptides
+WHONET,POP,Polymyxin B/Polysorbate 80,POP,Lipopeptides
+WHONET,POS,Posaconazole,POS,Antifungals
+WHONET,PRA,Pradofloxacin,PRA,Quinolones
+WHONET,PRX,Premafloxacin,PRX,Quinolones
+WHONET,PRM,Primycin,PRM,Macrolides
+WHONET,PRI,Pristinamycin,PRI,Streptogramins
+WHONET,PRP,Propicillin,PRP,Penicillins
+WHONET,PKA,Propikacin,PKA,Aminoglycosides
+WHONET,PTH,Prothionamide,PTH,Antimycobacterials
+WHONET,PRU,Prulifloxacin,PRU,Quinolones
+WHONET,PZA,Pyrazinamide,PZA,Antimycobacterials
+WHONET,QDA,Quinupristin/Dalfopristin,QDA,Streptogramins
+WHONET,RAC,Ractopamine,RAC,Phenethylamines
+WHONET,RAM,Ramoplanin,RAM,Glycopeptides
+WHONET,RZM,Razupenem,RZM,Penems
+WHONET,RET,Retapamulin,RET,Pleuromutilins
+WHONET,RZF,Rezafungin,RZF,Antifungals
+WHONET,RST,Ribostamycin,RST,Aminoglycosides
+WHONET,RDZ,Ridinilazole,RDZ,
+WHONET,RIB,Rifabutin,RIB,Ansamycins
+WHONET,RIF,Rifampin,RIF,Ansamycins
+WHONET,RPT,Rifapentine,RPT,Ansamycins
+WHONET,RFX,Rifaximin,RFX,Ansamycins
+WHONET,RIT,Ritipenem,RIT,Penems
+WHONET,RIA,Ritipenem acoxil,RIA,Penems
+WHONET,ROK,Rokitamycin,ROK,Macrolides
+WHONET,ROS,Rosoxacin,ROS,Quinolones
+WHONET,RXT,Roxithromicin,RXT,Macrolides
+WHONET,SAL,Salinomycin,SAL,Coccidiostats
+WHONET,SAR,Sarafloxacin,SAR,Quinolones
+WHONET,SRX,Sarmoxicillin,SRX,Penicillins
+WHONET,SEC,Secnidazole,SEC,Nitroimidazoles
+WHONET,SIS,Sisomicin,SIS,Aminoglycosides
+WHONET,SIT,Sitafloxacin,SIT,Quinolones
+WHONET,SOL,Solithromycin,SOL,Macrolides
+WHONET,SPX,Sparfloxacin,SPX,Quinolones
+WHONET,SPT,Spectinomycin,SPT,Aminocyclitols
+WHONET,SPI,Spiramycin,SPI,Macrolides
+WHONET,STR,Streptomycin,STR,Aminoglycosides
+WHONET,STH,Streptomycin-High,STH,Aminoglycosides
+WHONET,SUL,Sulbactam,SUL,Beta-lactamase inhibitors
+WHONET,SUD,Sulbactam-durlobactam,SUD,
+WHONET,SBC,Sulbenicillin,SBC,Penicillins
+WHONET,SUC,Sulconazole,SUC,Antifungals
+WHONET,SUP,Sulfachlorpyridazine,SUP,Folate pathway inhibitors
+WHONET,SDI,Sulfadiazine,SDI,Folate pathway inhibitors
+WHONET,SDM,Sulfadimethoxine,SDM,Folate pathway inhibitors
+WHONET,SZO,Sulfamazone,SZO,Folate pathway inhibitors
+WHONET,SUM,Sulfamethazine,SUM,Folate pathway inhibitors
+WHONET,SMX,Sulfamethoxazole,SMX,Folate pathway inhibitors
+WHONET,SNA,Sulfasuccinamide,SNA,Folate pathway inhibitors
+WHONET,SUT,Sulfathiazole,SUT,Folate pathway inhibitors
+WHONET,SOX,Sulfisoxazole,SOX,Folate pathway inhibitors
+WHONET,SSS,Sulfonamides,SSS,Folate pathway inhibitors
+WHONET,SLP,Sulopenem,SLP,Penems
+WHONET,SUR,Surotomycin,SUR,Lipopeptides
+WHONET,TAL,Talampicillin,TAL,Penicillins
+WHONET,TLP,Talmetoprim,TLP,Folate pathway inhibitors
+WHONET,TAZ,Tazobactam,TAZ,Beta-lactamase inhibitors
+WHONET,TBP,Tebipenem,TBP,Penems
+WHONET,TZD,Tedizolid,TZD,Oxazolidinones
+WHONET,TEC,Teicoplanin,TEC,Glycopeptides
+WHONET,TCM,Teicoplanin-Macromethod,TCM,Glycopeptides
+WHONET,TLV,Telavancin,TLV,Glycopeptides
+WHONET,TLT,Telithromycin,TLT,Macrolides
+WHONET,TMX,Temafloxacin,TMX,Quinolones
+WHONET,TEM,Temocillin,TEM,Penicillins
+WHONET,TRB,Terbinafine,TRB,Antifungals
+WHONET,TRC,Terconazole,TRC,Antifungals
+WHONET,TCY,Tetracycline,TCY,Tetracyclines
+WHONET,TET,Tetroxoprim,TET,Folate pathway inhibitors
+WHONET,THA,Thiacetazone,THA,Antimycobacterials
+WHONET,THI,Thiamphenicol,THI,Phenicols
+WHONET,TIA,Tiamulin,TIA,Pleuromutilins
+WHONET,TIC,Ticarcillin,TIC,Penicillins
+WHONET,TCC,Ticarcillin/Clavulanic acid,TCC,Beta-lactam+Inhibitors
+WHONET,TGC,Tigecycline,TGC,Tetracyclines
+WHONET,TBQ,Tilbroquinol,TBQ,Quinolones
+WHONET,TIP,Tildipirosin,TIP,Macrolides
+WHONET,TIL,Tilmicosin,TIL,Macrolides
+WHONET,TIN,Tinidazole,TIN,Nitroimidazoles
+WHONET,TDC,Tiodonium chloride,TDC,Thiophenes
+WHONET,TXC,Tioxacin,TXC,Quinolones
+WHONET,TIZ,Tizoxanide,TIZ,Thiazolides
+WHONET,TOB,Tobramycin,TOB,Aminoglycosides
+WHONET,TFX,Tosufloxacin,TFX,Quinolones
+WHONET,TMP,Trimethoprim,TMP,Folate pathway inhibitors
+WHONET,SXT,Trimethoprim/Sulfamethoxazole,SXT,Folate pathway inhibitors
+WHONET,TRL,Troleandomycin,TRL,Macrolides
+WHONET,TRO,Trospectomycin,TRO,Aminocyclitols
+WHONET,TVA,Trovafloxacin,TVA,Quinolones
+WHONET,TUL,Tulathromycin,TUL,Macrolides
+WHONET,TYL,Tylosin,TYL,Macrolides
+WHONET,TVN,Tylvalosin,TVN,Macrolides
+WHONET,VAN,Vancomycin,VAN,Glycopeptides
+WHONET,VAM,Vancomycin-Macromethod,VAM,Glycopeptides
+WHONET,VIO,Viomycin,VIO,Antimycobacterials
+WHONET,VIR,Virginiamycine,VIR,Streptogramins
+WHONET,VOR,Voriconazole,VOR,Antifungals
+WHONET,ZID,Zidebactam,ZID,Beta-lactamase inhibitors
+WHONET,ZFD,Zoliflodacin,ZFD,Spiropyrimidinetrione
+WHONET,ZAB,Zosurabalpin,ZAB,

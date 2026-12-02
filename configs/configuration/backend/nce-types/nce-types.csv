@@ -1,2 +1,63 @@
 name,displayKey,categoryName,active,localization:en,localization:fr
-
+Documentation / document control error,nce.type.documentationError,Management & support,Y,Documentation / document control error,
+Staff concern / feedback,nce.type.employeeConcern,Management & support,Y,Staff concern / feedback,
+Laboratory information system (LIMS) / IT issue,nce.type.technologyIssue,Management & support,Y,Laboratory information system (LIMS) / IT issue,Laboratory information system (LIMS) / IT issue
+Other (please describe),nce.type.otherDescribe,Management & support,Y,Other (please describe),
+Complaint from user or patient,nce.type.cphl.complaintfromuserorpatient,Management & support,Y,Complaint from user or patient,Complaint from user or patient
+Supplier or external service provider issue,nce.type.cphl.supplierorexternalserviceproviderissue,Management & support,Y,Supplier or external service provider issue,Supplier or external service provider issue
+"Referral laboratory issue (delay, lost sample, report error)",nce.type.cphl.referrallaboratoryissuedelaylostsamplere,Management & support,Y,"Referral laboratory issue (delay, lost sample, report error)","Referral laboratory issue (delay, lost sample, report error)"
+"Facility or environmental condition (temperature, power, water)",nce.type.cphl.facilityorenvironmentalconditiontemperat,Management & support,Y,"Facility or environmental condition (temperature, power, water)","Facility or environmental condition (temperature, power, water)"
+"Biosafety / WHS incident (spill exposure, needlestick)",nce.type.cphl.biosafetywhsincidentspillexposureneedles,Management & support,Y,"Biosafety / WHS incident (spill exposure, needlestick)","Biosafety / WHS incident (spill exposure, needlestick)"
+Personnel competence or training gap,nce.type.cphl.personnelcompetenceortraininggap,Management & support,Y,Personnel competence or training gap,Personnel competence or training gap
+Confidentiality or privacy breach,nce.type.cphl.confidentialityorprivacybreach,Management & support,Y,Confidentiality or privacy breach,Confidentiality or privacy breach
+Near miss – detected before any impact,nce.type.cphl.nearmissdetectedbeforeanyimpact,Management & support,Y,Near miss – detected before any impact,Near miss – detected before any impact
+Patient demographic error,nce.type.demographicError,Pre-examination – request,Y,Patient demographic error,
+Request form missing,nce.type.formMissing,Pre-examination – request,Y,Request form missing,Request form missing
+Request form incomplete or incorrect,nce.type.formIncorrect,Pre-examination – request,Y,Request form incomplete or incorrect,
+Delay in request or sample transmission,nce.type.transmissionDelay,Pre-examination – request,Y,Delay in request or sample transmission,
+Test registered incorrectly (order entry error),nce.type.cphl.testregisteredincorrectlyorderentryerror,Pre-examination – request,Y,Test registered incorrectly (order entry error),Test registered incorrectly (order entry error)
+Duplicate request,nce.type.cphl.duplicaterequest,Pre-examination – request,Y,Duplicate request,Duplicate request
+Barcode / label issue,nce.type.barcodeIssue,Pre-examination – sample,Y,Barcode / label issue,
+Broken tube or container,nce.type.brokenTubeContainer,Pre-examination – sample,Y,Broken tube or container,
+Clotted sample,nce.type.coagulatedSample,Pre-examination – sample,Y,Clotted sample,
+Contamination – before receipt (collection site),nce.type.contaminationClient,Pre-examination – sample,Y,Contamination – before receipt (collection site),
+Contamination – within the laboratory,nce.type.contaminationInternal,Pre-examination – sample,Y,Contamination – within the laboratory,
+Haemolysed sample,nce.type.haemolyticSample,Pre-examination – sample,Y,Haemolysed sample,
+Improper sample collection,nce.type.improperSpecimenCollection,Pre-examination – sample,Y,Improper sample collection,
+Inadequate sample,nce.type.inadequateSampling,Pre-examination – sample,Y,Inadequate sample,
+Insufficient volume,nce.type.insufficientAmount,Pre-examination – sample,Y,Insufficient volume,
+Leakage,nce.type.leakage,Pre-examination – sample,Y,Leakage,
+Lost sample – irreplaceable,nce.type.lostSpecimenIrreplacable,Pre-examination – sample,Y,Lost sample – irreplaceable,
+Lost sample – recollection required,nce.type.lostSpecimenRedraw,Pre-examination – sample,Y,Lost sample – recollection required,
+Mislabelled or unlabelled sample,nce.type.mislabeledUnlabeled,Pre-examination – sample,Y,Mislabelled or unlabelled sample,
+Missing sample,nce.type.missingSample,Pre-examination – sample,Y,Missing sample,
+Sample receipt delay (stability exceeded),nce.type.specimenReceiptDelay,Pre-examination – sample,Y,Sample receipt delay (stability exceeded),
+Spill,nce.type.spill,Pre-examination – sample,Y,Spill,
+Wrong sample type,nce.type.wrongSpecimen,Pre-examination – sample,Y,Wrong sample type,
+Wrong transport or storage temperature,nce.type.wrongTemperature,Pre-examination – sample,Y,Wrong transport or storage temperature,
+Insufficient patient identifiers on sample,nce.type.cphl.insufficientpatientidentifiersonsample,Pre-examination – sample,Y,Insufficient patient identifiers on sample,Insufficient patient identifiers on sample
+Wrong collection tube or container,nce.type.cphl.wrongcollectiontubeorcontainer,Pre-examination – sample,Y,Wrong collection tube or container,Wrong collection tube or container
+Lipaemic or icteric sample,nce.type.cphl.lipaemicorictericsample,Pre-examination – sample,Y,Lipaemic or icteric sample,Lipaemic or icteric sample
+Calibration issue,nce.type.calibrationIssue,Analysis,Y,Calibration issue,
+Equipment failure,nce.type.equipment_failure,Analysis,Y,Equipment failure,
+Expired reagent or material in use,nce.type.expiredReagentMaterial,Analysis,Y,Expired reagent or material in use,
+Incorrect measurement of sample or reagent,nce.type.incorrectMeasurement,Analysis,Y,Incorrect measurement of sample or reagent,
+Instrument downtime,nce.type.instrumentDowntime,Analysis,Y,Instrument downtime,
+Reagent storage condition failure,nce.type.inventoryStorage,Analysis,Y,Reagent storage condition failure,
+Reagent lot issue,nce.type.lotNumberIssue,Analysis,Y,Reagent lot issue,
+Wrong test kit used,nce.type.wrongTestKit,Analysis,Y,Wrong test kit used,
+Re-run – equipment failure,nce.type.rerunEquipmentFailure,Analysis,Y,Re-run – equipment failure,
+Re-run – inconsistent results,nce.type.rerunInconsistentResults,Analysis,Y,Re-run – inconsistent results,
+QC failure,nce.type.rerunQCFailure,Analysis,Y,Quality control failure,
+SOP deviation (please describe),nce.type.sopDeviation,Analysis,Y,SOP deviation (please describe),
+EQA / proficiency testing – unacceptable result,nce.type.cphl.eqaproficiencytestingunacceptableresult,Analysis,Y,EQA / proficiency testing – unacceptable result,EQA / proficiency testing – unacceptable result
+Analyser interface / data transfer error,nce.type.cphl.analyserinterfacedatatransfererror,Analysis,Y,Analyser interface / data transfer error,Analyser interface / data transfer error
+IVD kit defect or suspected product failure – report to manufacturer / regulator,nce.type.cphl.ivdkitdefectorsuspectedproductfailurerep,Analysis,Y,IVD kit defect or suspected product failure – report to manufacturer / regulator,IVD kit defect or suspected product failure – report to manufacturer / regulator
+Result transcription / entry error,nce.type.cphl.resulttranscriptionentryerror,Analysis,Y,Result transcription / entry error,Result transcription / entry error
+Result released when QC was out of range,nce.type.resultReported,Post-examination,Y,Result released when QC was out of range,
+Incorrect result reported,nce.type.cphl.incorrectresultreported,Post-examination,Y,Incorrect result reported,Incorrect result reported
+Result reported for the wrong patient,nce.type.cphl.resultreportedforthewrongpatient,Post-examination,Y,Result reported for the wrong patient,Result reported for the wrong patient
+Report sent to the wrong recipient,nce.type.cphl.reportsenttothewrongrecipient,Post-examination,Y,Report sent to the wrong recipient,Report sent to the wrong recipient
+Report amended after release,nce.type.cphl.reportamendedafterrelease,Post-examination,Y,Report amended after release,Report amended after release
+Turnaround time exceeded,nce.type.cphl.turnaroundtimeexceeded,Post-examination,Y,Turnaround time exceeded,Turnaround time exceeded
+Critical result not communicated within the required time,nce.type.cphl.criticalresultnotcommunicatedwithinthere,Post-examination,Y,Critical result not communicated within the required time,Critical result not communicated within the required time

@@ -1,0 +1,305 @@
+testName,sampleType,code,label,resultType,unitOfMeasure,significantDigits,displayOrder,isPrimary,showOnReport,defaultResult,allowMultipleReadings,isRequired
+Abbott Bioline HIV/Syphilis Duo – POC,,PRIMARY,Abbott Bioline HIV/Syphilis Duo – POC,D,,,0,Y,Y,,N,Y
+Abbott ABON HIV 1/2/0 Tri-line,,PRIMARY,Abbott ABON HIV 1/2/0 Tri-line,D,,0,0,Y,Y,,N,Y
+Malaria Parasite Detection,,PRIMARY,Malaria Parasite Detection,D,,,0,Y,Y,,N,Y
+Malaria Species Identification,,PRIMARY,Malaria Species Identification,D,,,0,Y,Y,,N,Y
+Malaria Density Count,,PRIMARY,Malaria Density Count,N,parasites/µL,0,0,Y,Y,,N,Y
+Determine Syphilis TP,,PRIMARY,Result,D,,,1,Y,Y,,N,Y
+Impact RPR,,PRIMARY,Result,D,,0,1,Y,Y,,N,Y
+Remel Cryptococcus Antigen,,PRIMARY,Result,D,,0,1,Y,Y,,N,Y
+Wampole ColorCard Streptozyme,,PRIMARY,Result,D,,0,1,Y,Y,,N,Y
+EUROIMMUN Measles IgM,,PRIMARY,Measles IgM,D,,,1,Y,Y,,N,Y
+EUROIMMUN Measles IgM,,RATIO,Measles IgM ratio,N,Ratio,2,2,N,N,,N,N
+EUROIMMUN Rubella IgM,,PRIMARY,Rubella IgM,D,,,1,Y,Y,,N,Y
+EUROIMMUN Rubella IgM,,RATIO,Rubella IgM ratio,N,Ratio,2,2,N,N,,N,N
+InBios JE Detect IgM,,PRIMARY,JE IgM,D,,,1,Y,Y,,N,Y
+InBios JE Detect IgM,,ISR,Immune status ratio (ISR),N,ISR,2,2,N,N,,N,N
+InBios DENV IgM,,PRIMARY,Dengue IgM,D,,,1,Y,Y,,N,Y
+InBios DENV IgM,,ISR,Immune status ratio (ISR),N,ISR,2,2,N,N,,N,N
+Ziehl-Neelsen stain,,PRIMARY,Acid-fast bacilli,D,,,1,Y,Y,,N,Y
+Capilia TB-Neo,,PRIMARY,MPT64 antigen,D,,,1,Y,Y,,N,Y
+GenoType Mycobacterium CM,,PRIMARY,Species,D,,,1,Y,Y,,N,Y
+TB DST – Isoniazid 0.1,,PRIMARY,Isoniazid 0.1 (DST),D,,,0,Y,Y,,N,Y
+TB DST – Isoniazid 0.1,,GU,Growth units (GU),N,,0,1,N,N,,N,N
+TB DST – Isoniazid 0.4,,PRIMARY,Isoniazid 0.4 (DST),D,,,0,Y,Y,,N,Y
+TB DST – Isoniazid 0.4,,GU,Growth units (GU),N,,0,1,N,N,,N,N
+TB DST – Rifampicin 0.5,,PRIMARY,Rifampicin 0.5,D,,,0,Y,Y,,N,Y
+TB DST – Rifampicin 0.5,,GU,Growth units (GU),N,,0,1,N,N,,N,N
+TB DST – Streptomycin 1.0,,PRIMARY,Streptomycin 1.0,D,,,0,Y,Y,,N,Y
+TB DST – Streptomycin 1.0,,GU,Growth units (GU),N,,0,1,N,N,,N,N
+TB DST – Ethambutol 5.0,,PRIMARY,Ethambutol 5.0,D,,,0,Y,Y,,N,Y
+TB DST – Ethambutol 5.0,,GU,Growth units (GU),N,,0,1,N,N,,N,N
+TB DST – Pyrazinamide 100.00,,PRIMARY,Pyrazinamide 100.00,D,,,0,Y,Y,,N,Y
+TB DST – Pyrazinamide 100.00,,GU,Growth units (GU),N,,0,1,N,N,,N,N
+TB DST – Amikacin 1.0,,PRIMARY,Amikacin 1.0,D,,,0,Y,Y,,N,Y
+TB DST – Amikacin 1.0,,GU,Growth units (GU),N,,0,1,N,N,,N,N
+TB DST – Capreomycin 2.5,,PRIMARY,Capreomycin 2.5,D,,,0,Y,Y,,N,Y
+TB DST – Capreomycin 2.5,,GU,Growth units (GU),N,,0,1,N,N,,N,N
+TB DST – Kanamycin 2.5,,PRIMARY,Kanamycin 2.5,D,,,0,Y,Y,,N,Y
+TB DST – Kanamycin 2.5,,GU,Growth units (GU),N,,0,1,N,N,,N,N
+TB DST – Moxifloxacin 1.0,,PRIMARY,Moxifloxacin 1.0,D,,,0,Y,Y,,N,Y
+TB DST – Moxifloxacin 1.0,,GU,Growth units (GU),N,,0,1,N,N,,N,N
+TB DST – Ethionamide 5.0,,PRIMARY,Ethionamide 5.0,D,,,0,Y,Y,,N,Y
+TB DST – Ethionamide 5.0,,GU,Growth units (GU),N,,0,1,N,N,,N,N
+TB DST – Levofloxacin 1.0,,PRIMARY,Levofloxacin 1.0,D,,,0,Y,Y,,N,Y
+TB DST – Levofloxacin 1.0,,GU,Growth units (GU),N,,0,1,N,N,,N,N
+TB DST – Clofazimine 1.0,,PRIMARY,Clofazimine 1.0,D,,,0,Y,Y,,N,Y
+TB DST – Clofazimine 1.0,,GU,Growth units (GU),N,,0,1,N,N,,N,N
+TB DST – Delamanid 0.06,,PRIMARY,Delamanid 0.06,D,,,0,Y,Y,,N,Y
+TB DST – Delamanid 0.06,,GU,Growth units (GU),N,,0,1,N,N,,N,N
+TB DST – Linezolid 1.0,,PRIMARY,Linezolid 1.0,D,,,0,Y,Y,,N,Y
+TB DST – Linezolid 1.0,,GU,Growth units (GU),N,,0,1,N,N,,N,N
+Murex HIV Ag/Ab Combination,,PRIMARY,Murex HIV Ag/Ab Combination,D,,0,0,Y,Y,,N,Y
+HIV Serology,,HIVSTAT,HIV Status,D,,,1,Y,Y,,N,Y
+Remel Cryptococcus Antigen Titre,,PRIMARY,Titre,D,,,0,Y,Y,,N,Y
+Standard Q COVID-19 Ag,,PRIMARY,Result,D,,,1,Y,Y,,N,Y
+ProSpecT Rotavirus Group A Ag,,PRIMARY,Result,D,,,1,Y,Y,,N,Y
+ProSpecT Rotavirus Group A Ag,,OD,Absorbance (450 nm),N,,3,2,N,N,,N,N
+StrongStep Cryptococcal Antigen,,PRIMARY,Result,D,,,1,Y,Y,,N,Y
+P. falciparum Gametocytes,,PRIMARY,P. falciparum Gametocytes,D,,,0,Y,Y,,N,Y
+Macroscopic Appearance,,PRIMARY,Macroscopic appearance,D,,0,1,Y,Y,,N,Y
+"Ova, Cysts and Parasites",,PRIMARY,"Ova, cysts and parasites",M,,0,1,Y,Y,,N,Y
+StrongStep Cryptococcal Antigen Titre,,PRIMARY,Titre,D,,,0,Y,Y,,N,Y
+TB DST – Bedaquiline 1.0,,PRIMARY,Bedaquiline 1.0,D,,,0,Y,Y,,N,Y
+TB DST – Bedaquiline 1.0,,GU,Growth units (GU),N,,0,1,N,N,,N,N
+TB DST – Moxifloxacin 0.25,,PRIMARY,Moxifloxacin 0.25,D,,,0,Y,Y,,N,Y
+TB DST – Moxifloxacin 0.25,,GU,Growth units (GU),N,,0,1,N,N,,N,N
+M. ulcerans PCR,,PRIMARY,M. ulcerans DNA,D,,0,1,Y,Y,,N,Y
+M. ulcerans PCR,,CT,IS2404 Ct,N,Ct,1,2,N,N,,N,N
+M. leprae PCR,,PRIMARY,M. leprae DNA,D,,,1,Y,Y,,N,Y
+M. leprae PCR,,CT,M. leprae (RLEP) Ct,N,Ct,1,2,N,N,,N,N
+TB DST – Pretomanid 1.0,,PRIMARY,Pretomanid 1.0,D,,,0,Y,Y,,N,Y
+TB DST – Pretomanid 1.0,,GU,Growth units (GU),N,,0,1,N,N,,N,N
+M. leprae Microscopy,,PRIMARY,Bacteriological Index (BI),D,,,1,Y,Y,,N,Y
+Morphological Index,,PRIMARY,Morphological Index (MI),N,%,0,0,Y,Y,,N,Y
+Truenat MTB-RIF Dx,,PRIMARY,RIF resistance,D,,,0,Y,Y,,N,Y
+Truenat MTB Plus,,PRIMARY,MTB (MTB Plus chip),D,,,1,Y,Y,,N,Y
+Mycobacterial Culture,,PRIMARY,Culture result,D,,,1,Y,Y,,N,Y
+Xpert HIV-1 Qual XC,,PRIMARY,HIV-1 (qualitative),D,,,1,Y,Y,,N,Y
+Abbott Bioline HIV 1/2 3.0,,PRIMARY,Abbott Bioline HIV 1/2 3.0,D,,0,0,Y,Y,,N,Y
+Microbiology Culture Identification,,PRIMARY,Organism,D,,0,1,Y,Y,,N,Y
+Microbiology Culture Identification,,SCORE,MALDI Biotyper log(score),N,,2,2,N,N,,N,N
+Microbiology Culture Identification,,IDMETHOD,ID method,D,,,3,N,N,,N,N
+Impact RPR Titre,,PRIMARY,Impact RPR Titre,D,,0,0,Y,Y,,N,Y
+Wampole ColorCard Streptozyme Titre,,PRIMARY,Titre,D,,0,0,Y,Y,,N,Y
+Abbott TB LAM Ag,,PRIMARY,LAM antigen,D,,0,1,Y,Y,,N,Y
+Abbott TB LAM Ag,,GRADE,Band intensity (reference scale card),D,,,2,N,N,,N,N
+Pluslife MTB Nucleic Acid Test Card,,PRIMARY,MTB result,D,,0,1,Y,Y,,N,Y
+Syphilis Serology,,PRIMARY,Syphilis Serology,D,,0,0,Y,Y,,N,Y
+Malaria Blood Film Examination,,PRIMARY,Malaria parasites,D,,,1,Y,Y,,N,Y
+Malaria Blood Film Examination,,SPECIES,Plasmodium species,D,,,2,N,Y,,N,N
+Malaria Blood Film Examination,,DENSITY,Asexual parasite density,N,parasites/µL,0,3,N,Y,,N,N
+Malaria Blood Film Examination,,PFCOUNT,P. falciparum density,N,parasites/µL,0,4,N,Y,,N,N
+Malaria Blood Film Examination,,GAMETO,P. falciparum gametocytes,D,,,5,N,Y,,N,N
+Total Coliform Quant,,PRIMARY,Total coliform count,N,CFU/100 mL,,1,Y,Y,Nil,N,Y
+Faecal Coliform Quant,,PRIMARY,Faecal coliform count,N,CFU/100 mL,,1,Y,Y,Nil,N,Y
+Escherichia coli Quant,,PRIMARY,E. coli count,N,CFU/100 mL,,1,Y,Y,Nil,N,Y
+HPC Quant,,PRIMARY,HPC count,N,CFU/mL,,1,Y,Y,Nil,N,Y
+Total Coliform,,PRIMARY,Total Coliform,D,,,0,Y,Y,,N,Y
+Faecal Coliform,,PRIMARY,Faecal Coliform,D,,,0,Y,Y,,N,Y
+Escherichia coli,,PRIMARY,Escherichia coli,D,,,0,Y,Y,,N,Y
+HPC,,PRIMARY,HPC,D,,,0,Y,Y,,N,Y
+pH,,PRIMARY,pH,N,,,1,Y,Y,Nil,N,Y
+Free Available Chlorine,,PRIMARY,Free available chlorine,N,mg/L,,1,Y,Y,Nil,N,Y
+Turbidity,,PRIMARY,Turbidity,N,NTU,,1,Y,Y,Nil,N,Y
+BioFire Respiratory Panel 2.1plus,,ADV,Adenovirus,D,,,1,Y,Y,,N,Y
+BioFire Respiratory Panel 2.1plus,,COV229E,Coronavirus 229E,D,,,2,N,Y,,N,N
+BioFire Respiratory Panel 2.1plus,,COVHKU1,Coronavirus HKU1,D,,,3,N,Y,,N,N
+BioFire Respiratory Panel 2.1plus,,COVNL63,Coronavirus NL63,D,,,4,N,Y,,N,N
+BioFire Respiratory Panel 2.1plus,,COVOC43,Coronavirus OC43,D,,,5,N,Y,,N,N
+BioFire Respiratory Panel 2.1plus,,SC2,SARS-CoV-2,D,,,6,N,Y,,N,N
+BioFire Respiratory Panel 2.1plus,,MERS,MERS-CoV,D,,,7,N,Y,,N,N
+BioFire Respiratory Panel 2.1plus,,HMPV,Human Metapneumovirus,D,,,8,N,Y,,N,N
+BioFire Respiratory Panel 2.1plus,,HRVEV,Human Rhinovirus/Enterovirus,D,,,9,N,Y,,N,N
+BioFire Respiratory Panel 2.1plus,,FLUA,Influenza A,D,,,10,N,Y,,N,N
+BioFire Respiratory Panel 2.1plus,,FLUB,Influenza B,D,,,11,N,Y,,N,N
+BioFire Respiratory Panel 2.1plus,,PIV1,Parainfluenza Virus 1,D,,,12,N,Y,,N,N
+BioFire Respiratory Panel 2.1plus,,PIV2,Parainfluenza Virus 2,D,,,13,N,Y,,N,N
+BioFire Respiratory Panel 2.1plus,,PIV3,Parainfluenza Virus 3,D,,,14,N,Y,,N,N
+BioFire Respiratory Panel 2.1plus,,PIV4,Parainfluenza Virus 4,D,,,15,N,Y,,N,N
+BioFire Respiratory Panel 2.1plus,,RSV,Respiratory Syncytial Virus,D,,,16,N,Y,,N,N
+BioFire Respiratory Panel 2.1plus,,BPAR,Bordetella parapertussis (IS1001),D,,,17,N,Y,,N,N
+BioFire Respiratory Panel 2.1plus,,BPER,Bordetella pertussis (ptxP),D,,,18,N,Y,,N,N
+BioFire Respiratory Panel 2.1plus,,CPN,Chlamydia pneumoniae,D,,,19,N,Y,,N,N
+BioFire Respiratory Panel 2.1plus,,MPN,Mycoplasma pneumoniae,D,,,20,N,Y,,N,N
+Gram stain,,NO_ORG,Gram stain findings,M,,,1,Y,Y,,N,Y
+Wet mount,,WBC,Leucocytes,D,,,1,Y,Y,,N,Y
+Wet mount,,RBC,Red blood cells,D,,,2,N,Y,,N,N
+Wet mount,,EPI,Epithelial cells,D,,,3,N,Y,,N,N
+Wet mount,,YEAST,Budding yeast cells,D,,,4,N,Y,,N,N
+Wet mount,,HYPHAE,Fungal hyphae,D,,,5,N,Y,,N,N
+Wet mount,,MOTILE,Motile bacilli,D,,,6,N,Y,,N,N
+Wet mount,,TV,Trichomonas vaginalis,D,,,7,N,Y,,N,N
+Wet mount,,CLUE,Clue cells,D,,,8,N,Y,,N,N
+Wet mount,,CASTS,Casts,D,,,9,N,Y,,N,N
+Wet mount,,CRYSTALS,Crystals,D,,,10,N,Y,,N,N
+Lactophenol cotton blue mount,,HYPHAE,Hyphae,D,,,1,Y,Y,,N,Y
+Lactophenol cotton blue mount,,CONIDIA,Conidia,D,,,2,N,Y,,N,N
+India ink stain,,ENCAP,Encapsulated yeasts,D,,,1,Y,Y,,N,Y
+Catalase,,CATALASE,Catalase,D,,,1,Y,Y,,N,Y
+Coagulase tube,,COAGULASE,Coagulase,D,,,1,Y,Y,,N,Y
+Oxidase,,OXIDASE,Oxidase,D,,,1,Y,Y,,N,Y
+Environmental Culture Identification,,PRIMARY,Organism,D,,,1,Y,Y,,N,Y
+Environmental Culture Identification,,SCORE,MALDI Biotyper log(score),N,,2,2,N,N,,N,N
+Environmental Culture Identification,,IDMETHOD,ID method,D,,,3,N,N,,N,N
+Environmental Culture Identification,,PHXCONF,Phoenix confidence value (%),N,%,0,4,N,N,,N,N
+BIOCREDIT Malaria Ag Pf – pLDH/HRPII,,PRIMARY,Malaria antigen (P. falciparum),D,,,1,Y,Y,,N,Y
+BIOCREDIT Malaria Ag Pf – pLDH/HRPII,,HRP2,HRP2 line,D,,,2,N,N,,N,N
+BIOCREDIT Malaria Ag Pf – pLDH/HRPII,,PLDH,P. falciparum LDH line,D,,,3,N,N,,N,N
+QMAL Pan-Plasmodium PCR,,PRIMARY,Plasmodium spp. PCR,D,,,1,Y,Y,,N,Y
+QMAL Pan-Plasmodium PCR,,CT,Plasmodium spp. Ct,N,Ct,1,2,N,N,,N,N
+QMAL Plasmodium Species PCR,,PF,P. falciparum PCR,D,,,1,Y,Y,,N,Y
+QMAL Plasmodium Species PCR,,PF_CT,P. falciparum Ct,N,Ct,1,2,N,N,,N,N
+QMAL Plasmodium Species PCR,,PV,P. vivax PCR,D,,,3,N,Y,,N,N
+QMAL Plasmodium Species PCR,,PV_CT,P. vivax Ct,N,Ct,1,4,N,N,,N,N
+QMAL Plasmodium Species PCR,,PM,P. malariae PCR,D,,,5,N,Y,,N,N
+QMAL Plasmodium Species PCR,,PM_CT,P. malariae Ct,N,Ct,1,6,N,N,,N,N
+QMAL Plasmodium Species PCR,,PO,P. ovale PCR,D,,,7,N,Y,,N,N
+QMAL Plasmodium Species PCR,,PO_CT,P. ovale Ct,N,Ct,1,8,N,N,,N,N
+BIOCREDIT Dengue NS1 Ag + Ab Duo – Rapigen,,NS1,Dengue NS1 Ag,D,,,1,Y,Y,,N,Y
+BIOCREDIT Dengue NS1 Ag + Ab Duo – Rapigen,,IGMIGG,Dengue IgM / IgG,D,,,2,N,Y,,N,N
+Xpert HIV-1 Viral Load XC,,PRIMARY,HIV-1 RNA,D,,,1,Y,Y,,N,Y
+Xpert HIV-1 Viral Load XC,,VL,HIV-1 RNA (copies/mL),N,copies/mL,0,2,N,Y,,N,N
+Xpert HIV-1 Viral Load XC,,VL_LOG,HIV-1 RNA (log10 copies/mL),N,log10 copies/mL,2,3,N,Y,,N,N
+Xpert HIV-1 Viral Load XC,,CT,HIV-1 Ct,N,Ct,1,4,N,N,,N,N
+HIV Drug Resistance,,PR_LVL,Protease – resistance level,D,,,1,Y,Y,,N,Y
+HIV Drug Resistance,,PR_MUT,Protease – mutations,A,,,2,N,Y,,N,N
+HIV Drug Resistance,,NRTI_LVL,NRTI – resistance level,D,,,3,N,Y,,N,N
+HIV Drug Resistance,,NRTI_MUT,NRTI – mutations,A,,,4,N,Y,,N,N
+HIV Drug Resistance,,NNRTI_LVL,NNRTI – resistance level,D,,,5,N,Y,,N,N
+HIV Drug Resistance,,NNRTI_MUT,NNRTI – mutations,A,,,6,N,Y,,N,N
+HIV Drug Resistance,,INSTI_LVL,Integrase – resistance level,D,,,7,N,Y,,N,N
+HIV Drug Resistance,,INSTI_MUT,Integrase – mutations,A,,,8,N,Y,,N,N
+BioFire Global Fever Panel,,CHIKV,Chikungunya virus,D,,,1,Y,Y,,N,Y
+BioFire Global Fever Panel,,DENV,Dengue virus (serotypes 1–4),D,,,2,N,Y,,N,N
+BioFire Global Fever Panel,,LEPTO,Leptospira spp.,D,,,3,N,Y,,N,N
+BioFire Global Fever Panel,,PF,Plasmodium falciparum,D,,,4,N,Y,,N,N
+BioFire Global Fever Panel,,PSPP,Plasmodium spp.,D,,,5,N,Y,,N,N
+BioFire Global Fever Panel,,PVO,Plasmodium vivax/ovale,D,,,6,N,Y,,N,N
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,SC2,SARS-CoV-2,D,,,1,Y,Y,,N,Y
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,SC2_S,SARS-CoV-2 S gene Ct,N,Ct,1,2,N,N,,N,N
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,SC2_RDRP,SARS-CoV-2 RdRP gene Ct,N,Ct,1,3,N,N,,N,N
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,SC2_N,SARS-CoV-2 N gene Ct,N,Ct,1,4,N,N,,N,N
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,FLUA,Influenza A,D,,,5,N,Y,,N,N
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,FLUA_CT,Influenza A Ct,N,Ct,1,6,N,N,,N,N
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,FLUB,Influenza B,D,,,7,N,Y,,N,N
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,FLUB_CT,Influenza B Ct,N,Ct,1,8,N,N,,N,N
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,RSV,RSV,D,,,9,N,Y,,N,N
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,RSV_CT,RSV Ct,N,Ct,1,10,N,N,,N,N
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,EIC_CT,Endogenous IC (RNase P) Ct,N,Ct,1,11,N,N,,N,N
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,XIC_CT,Exogenous IC Ct,N,Ct,1,12,N,N,,N,N
+CDC DENV-1-4 rRT-PCR,,PRIMARY,Dengue PCR result,D,,,1,Y,Y,,N,Y
+CDC DENV-1-4 rRT-PCR,,DENV1,DENV-1,D,,,2,N,Y,,N,N
+CDC DENV-1-4 rRT-PCR,,DENV1_CT,DENV-1 Ct,N,Ct,1,3,N,N,,N,N
+CDC DENV-1-4 rRT-PCR,,DENV2,DENV-2,D,,,4,N,Y,,N,N
+CDC DENV-1-4 rRT-PCR,,DENV2_CT,DENV-2 Ct,N,Ct,1,5,N,N,,N,N
+CDC DENV-1-4 rRT-PCR,,DENV3,DENV-3,D,,,6,N,Y,,N,N
+CDC DENV-1-4 rRT-PCR,,DENV3_CT,DENV-3 Ct,N,Ct,1,7,N,N,,N,N
+CDC DENV-1-4 rRT-PCR,,DENV4,DENV-4,D,,,8,N,Y,,N,N
+CDC DENV-1-4 rRT-PCR,,DENV4_CT,DENV-4 Ct,N,Ct,1,9,N,N,,N,N
+CDC DENV-1-4 rRT-PCR,,RP_CT,RNase P Ct,N,Ct,1,10,N,N,,N,N
+Dengue 3NC PCR,,PRIMARY,Dengue (pan-serotype) PCR,D,,,1,Y,Y,,N,Y
+Dengue 3NC PCR,,CT,Dengue 3NC Ct,N,Ct,1,2,N,N,,N,N
+Dengue 3NC PCR Serotyping,,D12,DENV-1/2,D,,,1,Y,Y,,N,Y
+Dengue 3NC PCR Serotyping,,D12_CT,DENV-1/2 Ct,N,Ct,1,2,N,N,,N,N
+Dengue 3NC PCR Serotyping,,D34,DENV-3/4,D,,,3,N,Y,,N,N
+Dengue 3NC PCR Serotyping,,D34_CT,DENV-3/4 Ct,N,Ct,1,4,N,N,,N,N
+genesig PLEX Mpox,,PRIMARY,Mpox virus,D,,,1,Y,Y,,N,Y
+genesig PLEX Mpox,,IA_CT,Clade Ia Ct,N,Ct,1,3,N,N,,N,N
+genesig PLEX Mpox,,IB_CT,Clade Ib Ct,N,Ct,1,4,N,N,,N,N
+genesig PLEX Mpox,,II_CT,Clade II Ct,N,Ct,1,5,N,N,,N,N
+genesig PLEX Mpox,,IC_CT,Internal control Ct,N,Ct,1,6,N,N,,N,N
+Measles RT-PCR,,PRIMARY,Measles virus RNA,D,,,1,Y,Y,,N,Y
+Measles RT-PCR,,MEV_CT,Measles N gene Ct,N,Ct,1,2,N,N,,N,N
+Measles RT-PCR,,RNP_CT,RNase P Ct,N,Ct,1,3,N,N,,N,N
+Measles RT-PCR,,RNP,RNase P result,D,,,4,N,N,,N,N
+Rubella RT-PCR,,PRIMARY,Rubella virus RNA,D,,,1,Y,Y,,N,Y
+Rubella RT-PCR,,RUB_CT,Rubella gene Ct,N,Ct,1,2,N,N,,N,N
+Rubella RT-PCR,,RNP_CT,RNase P Ct,N,Ct,1,3,N,N,,N,N
+Rubella RT-PCR,,RNP,RNase P result,D,,,4,N,N,,N,N
+Bioline Cholera Ag O1/O139,,PRIMARY,Vibrio cholerae O1/O139 antigen,D,,,1,Y,Y,,N,Y
+"Microscopy, Culture and Sensitivity",,PRIMARY,Culture result,D,,,1,Y,Y,,N,Y
+Blood Culture,,PRIMARY,Culture result,D,,,1,Y,Y,,N,Y
+Blood Culture,,TTP,Time to positivity,N,hours,1,2,N,N,,N,N
+Xpert MTB/RIF Ultra,,PRIMARY,MTB result,D,,,1,Y,Y,,N,Y
+Xpert MTB/RIF Ultra,,RIF,RIF resistance,D,,,2,N,Y,,N,N
+Xpert MTB/XDR,,PRIMARY,MTB result,D,,,1,Y,Y,,N,Y
+Xpert MTB/XDR,,INH,INH resistance,D,,,2,N,Y,,N,N
+Xpert MTB/XDR,,FLQ,FLQ resistance,D,,,3,N,Y,,N,N
+Xpert MTB/XDR,,AMK,AMK resistance,D,,,4,N,Y,,N,N
+Xpert MTB/XDR,,KAN,KAN resistance,D,,,5,N,Y,,N,N
+Xpert MTB/XDR,,CAP,CAP resistance,D,,,6,N,Y,,N,N
+Xpert MTB/XDR,,ETH,ETH resistance,D,,,7,N,Y,,N,N
+TB Macroscopic Appearance,,PRIMARY,Macroscopic appearance,D,,0,1,Y,Y,,N,Y
+TB Whole Genome Sequencing,,PRIMARY,Species,D,,,10,Y,Y,,N,Y
+TB Whole Genome Sequencing,,LINEAGE,Lineage,A,,,20,N,Y,,N,N
+TB Whole Genome Sequencing,,SPOLIGO,Spoligotype,A,,,30,N,Y,,N,N
+TB Whole Genome Sequencing,,GDST,gDST summary,A,,,40,N,Y,,N,N
+TB Whole Genome Sequencing,,RIF,Rifampicin,D,,,50,N,Y,,N,N
+TB Whole Genome Sequencing,,RIF_MUT,Rifampicin mutation,A,,,55,N,Y,,N,N
+TB Whole Genome Sequencing,,INH,Isoniazid,D,,,60,N,Y,,N,N
+TB Whole Genome Sequencing,,INH_MUT,Isoniazid mutation,A,,,65,N,Y,,N,N
+TB Whole Genome Sequencing,,EMB,Ethambutol,D,,,70,N,Y,,N,N
+TB Whole Genome Sequencing,,EMB_MUT,Ethambutol mutation,A,,,75,N,Y,,N,N
+TB Whole Genome Sequencing,,PZA,Pyrazinamide,D,,,80,N,Y,,N,N
+TB Whole Genome Sequencing,,PZA_MUT,Pyrazinamide mutation,A,,,85,N,Y,,N,N
+TB Whole Genome Sequencing,,LFX,Levofloxacin,D,,,90,N,Y,,N,N
+TB Whole Genome Sequencing,,LFX_MUT,Levofloxacin mutation,A,,,95,N,Y,,N,N
+TB Whole Genome Sequencing,,MFX,Moxifloxacin,D,,,100,N,Y,,N,N
+TB Whole Genome Sequencing,,MFX_MUT,Moxifloxacin mutation,A,,,105,N,Y,,N,N
+TB Whole Genome Sequencing,,BDQ,Bedaquiline,D,,,110,N,Y,,N,N
+TB Whole Genome Sequencing,,BDQ_MUT,Bedaquiline mutation,A,,,115,N,Y,,N,N
+TB Whole Genome Sequencing,,LZD,Linezolid,D,,,120,N,Y,,N,N
+TB Whole Genome Sequencing,,LZD_MUT,Linezolid mutation,A,,,125,N,Y,,N,N
+TB Whole Genome Sequencing,,CFZ,Clofazimine,D,,,130,N,Y,,N,N
+TB Whole Genome Sequencing,,CFZ_MUT,Clofazimine mutation,A,,,135,N,Y,,N,N
+TB Whole Genome Sequencing,,CS,Cycloserine,D,,,140,N,Y,,N,N
+TB Whole Genome Sequencing,,CS_MUT,Cycloserine mutation,A,,,145,N,Y,,N,N
+TB Whole Genome Sequencing,,DLM,Delamanid,D,,,150,N,Y,,N,N
+TB Whole Genome Sequencing,,DLM_MUT,Delamanid mutation,A,,,155,N,Y,,N,N
+TB Whole Genome Sequencing,,PMD,Pretomanid,D,,,160,N,Y,,N,N
+TB Whole Genome Sequencing,,PMD_MUT,Pretomanid mutation,A,,,165,N,Y,,N,N
+TB Whole Genome Sequencing,,AMK,Amikacin,D,,,170,N,Y,,N,N
+TB Whole Genome Sequencing,,AMK_MUT,Amikacin mutation,A,,,175,N,Y,,N,N
+TB Whole Genome Sequencing,,STR,Streptomycin,D,,,180,N,Y,,N,N
+TB Whole Genome Sequencing,,STR_MUT,Streptomycin mutation,A,,,185,N,Y,,N,N
+TB Whole Genome Sequencing,,ETO,Ethionamide,D,,,190,N,Y,,N,N
+TB Whole Genome Sequencing,,ETO_MUT,Ethionamide mutation,A,,,195,N,Y,,N,N
+TB Whole Genome Sequencing,,PAS,Para-aminosalicylic acid,D,,,200,N,Y,,N,N
+TB Whole Genome Sequencing,,PAS_MUT,Para-aminosalicylic acid mutation,A,,,205,N,Y,,N,N
+TB Whole Genome Sequencing,,KAN,Kanamycin,D,,,210,N,Y,,N,N
+TB Whole Genome Sequencing,,KAN_MUT,Kanamycin mutation,A,,,215,N,Y,,N,N
+TB Whole Genome Sequencing,,CAP,Capreomycin,D,,,220,N,Y,,N,N
+TB Whole Genome Sequencing,,CAP_MUT,Capreomycin mutation,A,,,225,N,Y,,N,N
+GenoType MTBDRsl VER 2.0,,PRIMARY,M. tuberculosis complex,D,,,0,Y,Y,,N,Y
+GenoType MTBDRsl VER 2.0,,LEV,Levofloxacin,D,,,1,N,Y,,N,N
+GenoType MTBDRsl VER 2.0,,MFX,Moxifloxacin,D,,,2,N,Y,,N,N
+GenoType MTBDRsl VER 2.0,,AMK,Amikacin,D,,,3,N,Y,,N,N
+GenoType MTBDRsl VER 2.0,,KAN,Kanamycin,D,,,4,N,Y,,N,N
+GenoType MTBDRsl VER 2.0,,CAP,Capreomycin,D,,,5,N,Y,,N,N
+GenoType MTBDRsl VER 2.0,,GYRA,gyrA bands,D,,,6,N,N,,N,N
+GenoType MTBDRsl VER 2.0,,GYRB,gyrB bands,D,,,7,N,N,,N,N
+GenoType MTBDRsl VER 2.0,,RRS,rrs bands,D,,,8,N,N,,N,N
+GenoType MTBDRsl VER 2.0,,EIS,eis bands,D,,,9,N,N,,N,N
+Urine Microscopy,,PRIMARY,White blood cells,N,x10^6/L,0,1,Y,Y,,N,Y
+Urine Microscopy,,RBC,Red blood cells,N,x10^6/L,0,2,N,Y,,N,Y
+Urine Microscopy,,EPI,Epithelial cells,D,,,3,N,Y,,N,N
+Urine Microscopy,,OTH,Other findings,M,,,4,N,Y,,N,N
+CSF Cell Count,,PRIMARY,White blood cells,N,x10^6/L,0,1,Y,Y,,N,Y
+CSF Cell Count,,RBC,Red blood cells,N,x10^6/L,0,2,N,Y,,N,Y
+CSF Cell Count,,POLY,Polymorphs,N,%,0,3,N,Y,,N,N
+CSF Cell Count,,LYMPH,Lymphocytes,N,%,0,4,N,Y,,N,N
+CSF Protein,,PRIMARY,Protein,N,g/L,2,1,Y,Y,,N,Y
+CSF Glucose,,PRIMARY,Glucose,N,mmol/L,1,1,Y,Y,,N,Y
+Poliovirus Isolation,,PRIMARY,Isolation result (RD / L20B),D,,,1,Y,Y,,N,Y
+Poliovirus Isolation,,MARKER,Cell line reaction,M,,,2,N,Y,,N,N
+Poliovirus ITD VDPV Screening,,PRIMARY,ITD / VDPV screening,D,,,1,Y,Y,,N,Y
+Poliovirus VP1 Sequencing,,PRIMARY,VP1 sequencing,D,,,1,Y,Y,,N,Y
+Total Coliform Food,,PRIMARY,Total coliforms,D,,,1,Y,Y,,N,Y
+Total Coliform Food Quant,,PRIMARY,Total coliforms,N,MPN/g,0,1,Y,Y,,N,Y
+Faecal Coliform Food,,PRIMARY,Faecal coliforms,D,,,1,Y,Y,,N,Y
+Faecal Coliform Food Quant,,PRIMARY,Faecal coliforms,N,MPN/g,0,1,Y,Y,,N,Y
+Escherichia coli Food,,PRIMARY,Escherichia coli,D,,,1,Y,Y,,N,Y
+Escherichia coli Food Quant,,PRIMARY,Escherichia coli,N,MPN/g,0,1,Y,Y,,N,Y
+Food Culture,,PRIMARY,Food culture,D,,,1,Y,Y,,N,Y
+Food Culture,,SAMPLE,Sample tested,D,,,2,N,N,,N,N

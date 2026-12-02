@@ -9,11 +9,45 @@
       "childMenus": [
         {
           "elementId": "menu_clinical_workflow",
-          "childMenus": ["*"]
+          "childMenus": [
+            {
+              "elementId": "menu_clinical_dashboard",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_clinical_enter",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_clinical_collect",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_clinical_qa",
+              "childMenus": []
+            }
+          ]
         },
         {
           "elementId": "menu_environmental_workflow",
-          "childMenus": ["*"]
+          "childMenus": [
+            {
+              "elementId": "menu_environmental_dashboard",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_environmental_enter",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_environmental_label",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_environmental_qa",
+              "childMenus": []
+            }
+          ]
         },
         {
           "elementId": "menu_sample_edit",
@@ -24,10 +58,6 @@
           "childMenus": []
         },
         {
-          "elementId": "menu_sample_batch_entry",
-          "childMenus": []
-        },
-        {
           "elementId": "menu_sample_print_barcode",
           "childMenus": []
         }
@@ -35,7 +65,7 @@
     },
     {
       "elementId": "menu_environmental_compliance",
-      "childMenus": ["*"]
+      "childMenus": []
     },
     {
       "elementId": "menu_patient",
@@ -59,17 +89,38 @@
       "childMenus": [
         {
           "elementId": "menu_storage_management",
-          "childMenus": ["*"]
+          "childMenus": []
         },
         {
           "elementId": "menu_freezer_monitoring",
-          "childMenus": ["*"]
+          "childMenus": [
+            {
+              "elementId": "menu_freezer_dashboard",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_freezer_corrective",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_freezer_trends",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_freezer_reports",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_freezer_settings",
+              "childMenus": []
+            }
+          ]
         }
       ]
     },
     {
       "elementId": "menu_sample_shipment",
-      "childMenus": ["*"]
+      "childMenus": []
     },
     {
       "elementId": "menu_analyzers",
@@ -93,35 +144,162 @@
         },
         {
           "elementId": "menu_qa_qc",
-          "childMenus": ["*"]
+          "childMenus": [
+            {
+              "elementId": "menu_qa_qc_dashboard",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_qa_qc_alerts",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_qa_qc_control_lots",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_qa_qc_rule_config",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_qa_qc_reagent_qc",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_qa_qc_manual_qc",
+              "childMenus": []
+            }
+          ]
         },
         {
           "elementId": "menu_eqa",
-          "childMenus": ["*"]
+          "childMenus": [
+            {
+              "elementId": "menu_eqa_mgmt",
+              "childMenus": [
+                {
+                  "elementId": "menu_eqa_mgmt_programs",
+                  "childMenus": []
+                },
+                {
+                  "elementId": "menu_eqa_mgmt_participants",
+                  "childMenus": []
+                }
+              ]
+            },
+            {
+              "elementId": "menu_eqa_my_programs",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_eqa_my_cycles",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_eqa_lab_performance",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_eqa_follow_up_queue",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_eqa_analyst_competency",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_eqa_provider",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_eqa_provider_followups",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_eqa_in_house",
+              "childMenus": []
+            }
+          ]
         },
         {
           "elementId": "menu_qa_qi",
-          "childMenus": ["*"]
+          "childMenus": [
+            {
+              "elementId": "menu_qa_qi_dashboard",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_qa_qi_config",
+              "childMenus": []
+            }
+          ]
         },
         {
           "elementId": "menu_qa_qms",
-          "childMenus": ["*"]
+          "childMenus": [
+            {
+              "elementId": "menu_nonconformity",
+              "childMenus": [
+                {
+                  "elementId": "menu_nce_dashboard",
+                  "childMenus": []
+                },
+                {
+                  "elementId": "menu_non_conforming_report",
+                  "childMenus": []
+                },
+                {
+                  "elementId": "menu_non_conforming_view",
+                  "childMenus": []
+                },
+                {
+                  "elementId": "menu_non_conforming_corrective_actions",
+                  "childMenus": []
+                }
+              ]
+            },
+            {
+              "elementId": "menu_reports_audittrail",
+              "childMenus": [
+                {
+                  "elementId": "menu_reports_audittrail_system",
+                  "childMenus": []
+                },
+                {
+                  "elementId": "menu_reports_audittrail_order",
+                  "childMenus": []
+                }
+              ]
+            },
+            {
+              "elementId": "menu_qa_qms_esig_log",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_qa_qms_capa_register",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_qa_qms_accreditation",
+              "childMenus": []
+            }
+          ]
         }
       ]
     },
     {
       "elementId": "menu_alerts_standalone",
-      "childMenus": ["*"]
+      "childMenus": []
     },
     {
       "elementId": "menu_workplan",
       "childMenus": [
         {
-          "elementId": "menu_workplan_batch",
+          "elementId": "menu_workplan_test",
           "childMenus": []
         },
         {
-          "elementId": "menu_workplan_test",
+          "elementId": "menu_workplan_batch",
           "childMenus": []
         },
         {
@@ -134,15 +312,6 @@
         },
         {
           "elementId": "menu_workplan_priority",
-          "childMenus": []
-        }
-      ]
-    },
-    {
-      "elementId": "menu_microbiology",
-      "childMenus": [
-        {
-          "elementId": "menu_microbiology_worklist",
           "childMenus": []
         }
       ]
@@ -164,19 +333,28 @@
         },
         {
           "elementId": "menu_results_analyzer",
-          "childMenus": ["*"]
+          "childMenus": []
+        }
+      ]
+    },
+    {
+      "elementId": "menu_microbiology",
+      "childMenus": [
+        {
+          "elementId": "menu_microbiology_worklist",
+          "childMenus": []
         }
       ]
     },
     {
       "elementId": "menu_resultvalidation",
-      "childMenus": ["*"]
+      "childMenus": []
     },
     {
       "elementId": "menu_reports",
       "childMenus": [
         {
-          "elementId": "menu_microbiology_whonet",
+          "elementId": "menu_reports_management_overview",
           "childMenus": []
         },
         {
@@ -185,7 +363,88 @@
         },
         {
           "elementId": "menu_reports_routine",
-          "childMenus": ["*"]
+          "childMenus": [
+            {
+              "elementId": "menu_reports_status_patient",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_reports_aggregate",
+              "childMenus": [
+                {
+                  "elementId": "menu_reports_aggregate_statistics",
+                  "childMenus": []
+                },
+                {
+                  "elementId": "menu_reports_aggregate_all",
+                  "childMenus": []
+                }
+              ]
+            },
+            {
+              "elementId": "menu_reports_printqueue",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_reports_management",
+              "childMenus": [
+                {
+                  "elementId": "menu_reports_management_rejection",
+                  "childMenus": []
+                },
+                {
+                  "elementId": "menu_reports_activity",
+                  "childMenus": [
+                    {
+                      "elementId": "menu_activity_report_test",
+                      "childMenus": []
+                    },
+                    {
+                      "elementId": "menu_activity_report_panel",
+                      "childMenus": []
+                    },
+                    {
+                      "elementId": "menu_activity_report_bench",
+                      "childMenus": []
+                    }
+                  ]
+                },
+                {
+                  "elementId": "menu_reports_referred",
+                  "childMenus": []
+                },
+                {
+                  "elementId": "menu_reports_nonconformity",
+                  "childMenus": [
+                    {
+                      "elementId": "menu_reports_nonconformity_date",
+                      "childMenus": []
+                    },
+                    {
+                      "elementId": "menu_reports_nonconformity_section",
+                      "childMenus": []
+                    }
+                  ]
+                },
+                {
+                  "elementId": "menu_reports_validation_backlog",
+                  "childMenus": []
+                },
+                {
+                  "elementId": "menu_reports_auditTrail",
+                  "childMenus": []
+                }
+              ]
+            },
+            {
+              "elementId": "menu_reports_sentmessages",
+              "childMenus": []
+            },
+            {
+              "elementId": "menu_reports_export_routine",
+              "childMenus": []
+            }
+          ]
         },
         {
           "elementId": "menu_reports_tatreport",
@@ -193,10 +452,19 @@
         },
         {
           "elementId": "menu_reports_environmental",
-          "childMenus": ["*"]
+          "childMenus": [
+            {
+              "elementId": "menu_reports_environmental_laporanhasil",
+              "childMenus": []
+            }
+          ]
         },
         {
-          "elementId": "menu_reports_whonet_export",
+          "elementId": "menu_reports_vectorsurveillance",
+          "childMenus": []
+        },
+        {
+          "elementId": "menu_microbiology_whonet",
           "childMenus": []
         }
       ]
@@ -221,22 +489,15 @@
           "childMenus": []
         }
       ]
-    },
-    {
-      "elementId": "menu_help",
-      "childMenus": [
-        {
-          "elementId": "menu_help_user_manual",
-          "childMenus": []
-        }
-      ]
     }
   ],
   "_disabled": {
     "topLevel": [
       {
         "elementId": "menu_generic_sample",
-        "childMenus": ["*"]
+        "childMenus": [
+          "*"
+        ]
       },
       {
         "elementId": "menu_pathology",
@@ -270,7 +531,9 @@
       },
       {
         "elementId": "menu_vector_workflow",
-        "childMenus": ["*"]
+        "childMenus": [
+          "*"
+        ]
       }
     ],
     "under_menu_results": [
@@ -285,41 +548,5 @@
         "childMenus": []
       }
     ]
-  },
-  "menus": [
-    {
-      "elementId": "menu_microbiology",
-      "displayKey": "sidenav.label.microbiology",
-      "presentationOrder": 6,
-      "isActive": true,
-      "hideInOldUI": true,
-      "childMenus": [
-        {
-          "elementId": "menu_microbiology_worklist",
-          "actionURL": "/Microbiology/worklist",
-          "displayKey": "sidenav.label.microbiology.worklist",
-          "toolTipKey": "sidenav.label.microbiology.worklist",
-          "presentationOrder": 1,
-          "isActive": true,
-          "hideInOldUI": true,
-          "childMenus": []
-        }
-      ]
-    },
-    {
-      "elementId": "menu_reports",
-      "childMenus": [
-        {
-          "elementId": "menu_microbiology_whonet",
-          "actionURL": "/Microbiology/whonet",
-          "displayKey": "sidenav.label.microbiology.whonet",
-          "toolTipKey": "sidenav.label.microbiology.whonet",
-          "presentationOrder": 1,
-          "isActive": true,
-          "hideInOldUI": true,
-          "childMenus": []
-        }
-      ]
-    }
-  ]
+  }
 }

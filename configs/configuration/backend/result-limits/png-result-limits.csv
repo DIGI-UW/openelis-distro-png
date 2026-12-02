@@ -1,0 +1,61 @@
+testName,sampleType,componentCode,gender,minAge,maxAge,lowNormal,highNormal,lowCritical,highCritical,lowValid,highValid
+Malaria Density Count,,,,0,,,,0,,0,
+EUROIMMUN Measles IgM,,RATIO,,0,,0,0.79,0,,0,
+EUROIMMUN Rubella IgM,,RATIO,,0,,0,0.79,0,,0,
+ProSpecT Rotavirus Group A Ag,,OD,,0,,,,0,4,0,4
+M. ulcerans PCR,,CT,,0,,40,45,0,,0,
+M. leprae PCR,,CT,,0,,40,45,0,,0,
+Malaria Blood Film Examination,,DENSITY,,0,,0,1000000,0,1000000,0,1000000
+Total Coliform Quant,Water (Treated),,,0,,0,0.1,0,,0,
+Faecal Coliform Quant,Water (Treated),,,0,,0,0.1,0,,0,
+Escherichia coli Quant,Water (Treated),,,0,,0,0.1,0,,0,
+pH,Water (Treated),,,0,,6.5,8.5,0,,0,14
+Free Available Chlorine,Water (Treated),,,0,,0.2,5,0,,0,
+Turbidity,Water (Treated),,,0,,0,5,0,,0,
+QMAL Pan-Plasmodium PCR,,CT,,0,,40,45,0,45,0,45
+QMAL Plasmodium Species PCR,,PF_CT,,0,,40,45,0,45,0,45
+QMAL Plasmodium Species PCR,,PM_CT,,0,,40,45,0,45,0,45
+QMAL Plasmodium Species PCR,,PO_CT,,0,,40,45,0,45,0,45
+QMAL Plasmodium Species PCR,,PV_CT,,0,,40,45,0,45,0,45
+Xpert HIV-1 Viral Load XC,,CT,,0,,40,45,0,45,0,45
+Xpert HIV-1 Viral Load XC,,VL,,0,,0,0.1,40,10000000,0,10000000
+Xpert HIV-1 Viral Load XC,,VL_LOG,,0,,0,0.1,1.6,7,0,7
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,EIC_CT,,0,,0,40,0,45,0,45
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,FLUA_CT,,0,,40,45,0,45,0,45
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,FLUB_CT,,0,,40,45,0,45,0,45
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,RSV_CT,,0,,40,45,0,45,0,45
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,SC2_N,,0,,40,45,0,45,0,45
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,SC2_RDRP,,0,,40,45,0,45,0,45
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,SC2_S,,0,,40,45,0,45,0,45
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,XIC_CT,,0,,0,40,0,45,0,45
+CDC DENV-1-4 rRT-PCR,,DENV1_CT,,0,,40,45,0,45,0,45
+CDC DENV-1-4 rRT-PCR,,DENV2_CT,,0,,40,45,0,45,0,45
+CDC DENV-1-4 rRT-PCR,,DENV3_CT,,0,,40,45,0,45,0,45
+CDC DENV-1-4 rRT-PCR,,DENV4_CT,,0,,40,45,0,45,0,45
+CDC DENV-1-4 rRT-PCR,,RP_CT,,0,,0,40,0,45,0,45
+Dengue 3NC PCR,,CT,,0,,40,45,0,45,0,45
+Dengue 3NC PCR Serotyping,,D12_CT,,0,,40,45,0,45,0,45
+Dengue 3NC PCR Serotyping,,D34_CT,,0,,40,45,0,45,0,45
+genesig PLEX Mpox,,IA_CT,,0,,40,45,0,45,0,45
+genesig PLEX Mpox,,IB_CT,,0,,40,45,0,45,0,45
+genesig PLEX Mpox,,IC_CT,,0,,0,40,0,45,0,45
+genesig PLEX Mpox,,II_CT,,0,,40,45,0,45,0,45
+Measles RT-PCR,,MEV_CT,,0,,40,45,0,45,0,45
+Measles RT-PCR,,RNP_CT,,0,,0,40,0,45,0,45
+Rubella RT-PCR,,RNP_CT,,0,,0,40,0,45,0,45
+Rubella RT-PCR,,RUB_CT,,0,,40,45,0,45,0,45
+Urine Microscopy,,PRIMARY,,0,,0,9,0,500,0,500
+Urine Microscopy,,RBC,,0,,0,9,0,500,0,500
+CSF Cell Count,,LYMPH,,0,,0,100,0,100,0,100
+CSF Cell Count,,POLY,,0,,0,100,0,100,0,100
+CSF Cell Count,,PRIMARY,,0,365,0,30,0,100000,0,100000
+CSF Cell Count,,PRIMARY,,365,2190,0,20,0,100000,0,100000
+CSF Cell Count,,PRIMARY,,2190,6205,0,10,0,100000,0,100000
+CSF Cell Count,,PRIMARY,,6205,,0,5,0,100000,0,100000
+CSF Cell Count,,RBC,,0,,0,5,0,1000000,0,1000000
+CSF Protein,,PRIMARY,,0,30.4045,0,1,0,20,0,20
+CSF Protein,,PRIMARY,,30.4045,6205,0,0.4,0,20,0,20
+CSF Protein,,PRIMARY,,6205,,0.15,0.45,0,20,0,20
+CSF Glucose,,PRIMARY,,0,30.4045,2,3.9,0,30,0,30
+CSF Glucose,,PRIMARY,,30.4045,6205,2.5,3.9,0,30,0,30
+CSF Glucose,,PRIMARY,,6205,,2.2,3.9,0,30,0,30
