@@ -1,0 +1,4 @@
+regulationNumber,groupName,parameterCode,displayName,thresholdType,minValue,maxValue,targetValue,units,methodReference,detectionLimit,isMandatory,sortOrder,notes
+ISBN 978-92-4-012122-5,Microbial,ECOLI,E. coli,MAXIMUM,,0.000000,,CFU/100mL,"WHO GDWQ Ch.7, Table 7.10",0.000000,true,10,"Not detectable in any 100 mL sample -- hard health-based target, no tolerance"
+ISBN 978-92-4-012122-5,Microbial,TCOLI,Total coliforms,MAXIMUM,,0.000000,,CFU/100mL,"WHO GDWQ Ch.7, Table 7.10",0.000000,false,20,"Verification/indicator parameter, not a direct health target per WHO GDWQ"
+ISBN 978-92-4-012122-5,Microbial,TTCOLI,Thermotolerant coliforms,MAXIMUM,,0.000000,,CFU/100mL,"WHO GDWQ Ch.7, Table 7.10",0.000000,false,30,Acceptable alternative indicator to E. coli where E. coli testing is unavailable

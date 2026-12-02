@@ -1,0 +1,7 @@
+code,displayName,whonetCode,isActive,sortOrder
+INPATIENT,Inpatient,INP,Y,10
+OUTPATIENT,Outpatient,OUT,Y,20
+INTENSIVE_CARE,ICU,ICU,Y,30
+EMERGENCY,Emergency,EME,Y,40
+LONG_TERM_CARE,Long-term Care,LTC,Y,50
+UNKNOWN,Unknown,UNK,Y,60

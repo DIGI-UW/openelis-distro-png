@@ -1,0 +1,1296 @@
+[
+ {
+  "code": "K2EDTA4",
+  "name": "Tube – EDTA 4 mL (lavender)",
+  "category": "Blood",
+  "additive": "K2EDTA",
+  "material": null,
+  "nominal_volume": 4.0,
+  "volume_unit": "mL",
+  "cap_colour_hex": "#B57EDC",
+  "cap_colour_name": "Lavender",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Blood",
+   "Bone Marrow",
+   "Plasma",
+   "Whole Blood"
+  ],
+  "default_for": [
+   "Blood",
+   "Bone Marrow"
+  ]
+ },
+ {
+  "code": "K2EDTA2",
+  "name": "Tube – EDTA 2 mL paediatric (lavender)",
+  "category": "Blood",
+  "additive": "K2EDTA",
+  "material": null,
+  "nominal_volume": 2.0,
+  "volume_unit": "mL",
+  "cap_colour_hex": "#B57EDC",
+  "cap_colour_name": "Lavender",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Blood",
+   "Plasma",
+   "Whole Blood"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "EDTAMICRO",
+  "name": "Tube – EDTA microtainer (lavender)",
+  "category": "Blood",
+  "additive": "K2EDTA",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#B57EDC",
+  "cap_colour_name": "Lavender",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Blood",
+   "Whole Blood"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "CITRATE",
+  "name": "Tube – Sodium citrate 3.2% (light blue)",
+  "category": "Blood",
+  "additive": "Sodium citrate",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#ADD8E6",
+  "cap_colour_name": "Light blue",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Blood"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "SERUMPLAIN",
+  "name": "Tube – Plain serum (red)",
+  "category": "Blood",
+  "additive": "Clot activator",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#D32F2F",
+  "cap_colour_name": "Red",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Blood",
+   "Serum"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "SST",
+  "name": "Tube – SST serum gel (gold)",
+  "category": "Blood",
+  "additive": "Clot activator, gel",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#D4AF37",
+  "cap_colour_name": "Gold",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Blood",
+   "Serum"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "LIHEP",
+  "name": "Tube – Lithium heparin (green)",
+  "category": "Blood",
+  "additive": "Lithium heparin",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#2E7D32",
+  "cap_colour_name": "Green",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Blood",
+   "Plasma",
+   "Whole Blood"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "PST",
+  "name": "Tube – PST plasma gel (light green)",
+  "category": "Blood",
+  "additive": "Lithium heparin, gel",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#90EE90",
+  "cap_colour_name": "Light green",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Blood",
+   "Plasma"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "NAHEP",
+  "name": "Tube – Sodium heparin (dark green)",
+  "category": "Blood",
+  "additive": "Sodium heparin",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#006400",
+  "cap_colour_name": "Dark green",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Blood",
+   "Plasma",
+   "Whole Blood"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "FLUOX",
+  "name": "Tube – Fluoride oxalate (grey)",
+  "category": "Blood",
+  "additive": "Sodium fluoride, potassium oxalate",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#808080",
+  "cap_colour_name": "Grey",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Blood",
+   "Plasma"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "TRACE",
+  "name": "Tube – Trace element (royal blue)",
+  "category": "Blood",
+  "additive": "None or K2EDTA",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#4169E1",
+  "cap_colour_name": "Royal blue",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Serum",
+   "Whole Blood"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "ACD",
+  "name": "Tube – ACD (yellow)",
+  "category": "Blood",
+  "additive": "Acid citrate dextrose",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#FFD700",
+  "cap_colour_name": "Yellow",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Whole Blood"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "ESR",
+  "name": "Tube – ESR (black)",
+  "category": "Blood",
+  "additive": "Sodium citrate",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#000000",
+  "cap_colour_name": "Black",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Blood",
+   "Whole Blood"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "DBSCARD",
+  "name": "Card – Dried blood spot",
+  "category": "Blood",
+  "additive": "None",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": null,
+  "cap_colour_name": null,
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Dried Blood Spot (DBS)"
+  ],
+  "default_for": [
+   "Dried Blood Spot (DBS)"
+  ]
+ },
+ {
+  "code": "CAPILLARY",
+  "name": "Tube – Capillary",
+  "category": "Blood",
+  "additive": "Heparin or none",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": null,
+  "cap_colour_name": null,
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Whole Blood"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "BCAERO",
+  "name": "Bottle – Blood culture – Aerobic",
+  "category": "Blood culture",
+  "additive": "Broth",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#1E88E5",
+  "cap_colour_name": "Blue",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Blood"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "BCANAERO",
+  "name": "Bottle – Blood culture – Anaerobic",
+  "category": "Blood culture",
+  "additive": "Broth",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#800080",
+  "cap_colour_name": "Purple",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Blood"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "BCPAED",
+  "name": "Bottle – Blood culture – Paediatric",
+  "category": "Blood culture",
+  "additive": "Broth",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#FFC0CB",
+  "cap_colour_name": "Pink",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Blood"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "SWABDRY",
+  "name": "Swab – Dry",
+  "category": "Swab",
+  "additive": "None",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": null,
+  "cap_colour_name": null,
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Nasal Swab",
+   "Nasopharyngeal Swab"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "SWABAMIES",
+  "name": "Swab – Amies gel",
+  "category": "Swab",
+  "additive": "Amies gel",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#1E88E5",
+  "cap_colour_name": "Blue",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Ear Swab",
+   "Eye Swab",
+   "Pus Swab",
+   "Skin Swab",
+   "Throat Swab",
+   "Ulcer Swab",
+   "Umbilical Swab",
+   "Wound Swab"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "ESWAB",
+  "name": "Swab – ESwab liquid Amies (flocked)",
+  "category": "Swab",
+  "additive": "Liquid Amies",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#FFFFFF",
+  "cap_colour_name": "White",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Pus Swab",
+   "Wound Swab"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "VTM",
+  "name": "Swab – Viral transport medium (VTM)",
+  "category": "Swab",
+  "additive": "VTM",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#D32F2F",
+  "cap_colour_name": "Red",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Nasal Swab",
+   "Nasopharyngeal Aspirate (NPA)",
+   "Nasopharyngeal Swab",
+   "Oropharyngeal Swab"
+  ],
+  "default_for": [
+   "Nasal Swab",
+   "Nasopharyngeal Swab",
+   "Oropharyngeal Swab"
+  ]
+ },
+ {
+  "code": "MTM",
+  "name": "Swab – Molecular transport",
+  "category": "Swab",
+  "additive": "Inactivating medium",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#FFA500",
+  "cap_colour_name": "Orange",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Nasopharyngeal Swab",
+   "Oropharyngeal Swab"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "URINE",
+  "name": "Container – Urine – Sterile",
+  "category": "Urine",
+  "additive": "None",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#FFFFFF",
+  "cap_colour_name": "White",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Indwelling Catheter (IDC)",
+   "Urine",
+   "Urine (In/Out)",
+   "Urine (Midstream)"
+  ],
+  "default_for": [
+   "Indwelling Catheter (IDC)",
+   "Urine",
+   "Urine (In/Out)",
+   "Urine (Midstream)"
+  ]
+ },
+ {
+  "code": "URINEBORIC",
+  "name": "Tube – Urine boric acid",
+  "category": "Urine",
+  "additive": "Boric acid",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#D32F2F",
+  "cap_colour_name": "Red",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Indwelling Catheter (IDC)",
+   "Urine",
+   "Urine (In/Out)",
+   "Urine (Midstream)"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "URINE24H",
+  "name": "Container – Urine – 24-hour",
+  "category": "Urine",
+  "additive": "None or preservative",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#FFA500",
+  "cap_colour_name": "Orange",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Urine"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "URINEMOL",
+  "name": "Tube – Urine molecular transport",
+  "category": "Urine",
+  "additive": "Preservative",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#FFD700",
+  "cap_colour_name": "Yellow",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Urine"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "STOOL",
+  "name": "Container – Stool",
+  "category": "Stool",
+  "additive": "None",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#8B4513",
+  "cap_colour_name": "Brown",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Faeces",
+   "Stool"
+  ],
+  "default_for": [
+   "Faeces"
+  ]
+ },
+ {
+  "code": "CARYBLAIR",
+  "name": "Container – Stool – Cary-Blair transport",
+  "category": "Stool",
+  "additive": "Cary-Blair",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#FFA500",
+  "cap_colour_name": "Orange",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Faeces",
+   "Rectal Swab"
+  ],
+  "default_for": [
+   "Rectal Swab"
+  ]
+ },
+ {
+  "code": "FORMALIN",
+  "name": "Container – Formalin / SAF",
+  "category": "Stool",
+  "additive": "Formalin or SAF",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#2E7D32",
+  "cap_colour_name": "Green",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Biopsy",
+   "Faeces",
+   "Lymph Node",
+   "Nerve biopsy",
+   "Skin biopsy",
+   "Tissue"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "SPUTUM",
+  "name": "Container – Sputum",
+  "category": "Respiratory",
+  "additive": "None",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#D32F2F",
+  "cap_colour_name": "Red",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Bronchial Aspirate",
+   "Sputum"
+  ],
+  "default_for": [
+   "Sputum"
+  ]
+ },
+ {
+  "code": "CSF",
+  "name": "Tube – CSF – Sterile",
+  "category": "Other",
+  "additive": "None",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#FFFFFF",
+  "cap_colour_name": "White",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Cerebrospinal Fluid (CSF)"
+  ],
+  "default_for": [
+   "Cerebrospinal Fluid (CSF)"
+  ]
+ },
+ {
+  "code": "STERILE",
+  "name": "Container – Sterile",
+  "category": "Other",
+  "additive": "None",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#FFFFFF",
+  "cap_colour_name": "White",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Abscess Aspirate",
+   "Amniotic Fluid",
+   "Ascitic Fluid",
+   "Bile",
+   "Biopsy",
+   "Bone",
+   "Bronchial Aspirate",
+   "Bronchial Lavage",
+   "Catheter Tip",
+   "Corneal Scraping",
+   "Endotracheal (ET) Aspirate",
+   "Fetal Tissue",
+   "Fine Needle Aspirate (FNA)",
+   "Gastric Aspirate",
+   "Lymph Node",
+   "Nasopharyngeal Aspirate (NPA)",
+   "Nerve biopsy",
+   "Oral Fluid",
+   "Pericardial Fluid",
+   "Peritoneal Dialysis Fluid",
+   "Peritoneal Fluid",
+   "Pleural Fluid",
+   "Pus",
+   "Saliva",
+   "Semen",
+   "Skin biopsy",
+   "Synovial Fluid",
+   "Tissue"
+  ],
+  "default_for": [
+   "Abscess Aspirate",
+   "Amniotic Fluid",
+   "Ascitic Fluid",
+   "Bile",
+   "Biopsy",
+   "Bone",
+   "Bronchial Aspirate",
+   "Bronchial Lavage",
+   "Catheter Tip",
+   "Endotracheal (ET) Aspirate",
+   "Fetal Tissue",
+   "Fine Needle Aspirate (FNA)",
+   "Gastric Aspirate",
+   "Lymph Node",
+   "Nasopharyngeal Aspirate (NPA)",
+   "Nerve biopsy",
+   "Oral Fluid",
+   "Pericardial Fluid",
+   "Peritoneal Dialysis Fluid",
+   "Peritoneal Fluid",
+   "Pleural Fluid",
+   "Pus",
+   "Saliva",
+   "Semen",
+   "Skin biopsy",
+   "Synovial Fluid",
+   "Tissue"
+  ]
+ },
+ {
+  "code": "SLIDE",
+  "name": "Slide – Microscope",
+  "category": "Other",
+  "additive": "None",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": null,
+  "cap_colour_name": null,
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Blood",
+   "Bone Marrow",
+   "Corneal Scraping",
+   "Fine Needle Aspirate (FNA)",
+   "Skin smear (Slit)"
+  ],
+  "default_for": [
+   "Corneal Scraping",
+   "Skin smear (Slit)"
+  ]
+ },
+ {
+  "code": "OTHER",
+  "name": "Other (specify)",
+  "category": "Other",
+  "additive": "None",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": null,
+  "cap_colour_name": null,
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Abscess Aspirate",
+   "Actual type will be selected by user",
+   "Amniotic Fluid",
+   "Arm",
+   "Ascitic Fluid",
+   "Bile",
+   "Biopsy",
+   "Blood",
+   "Blood Culture",
+   "Blood Film",
+   "Bone",
+   "Bone Marrow",
+   "Bronchial Aspirate",
+   "Bronchial Lavage",
+   "Catheter Tip",
+   "Cerebrospinal Fluid (CSF)",
+   "Cervical Swab",
+   "Chest",
+   "Concentrated Sediment",
+   "Cooked Food",
+   "Corneal Scraping",
+   "Direct",
+   "Dried Blood Spot (DBS)",
+   "Dry Tube",
+   "EDTA Tube",
+   "Ear Swab",
+   "Endotracheal (ET) Aspirate",
+   "Endotracheal (ET) Aspirate (retired)",
+   "Eye Swab",
+   "FNA",
+   "Faeces",
+   "Fetal Tissue",
+   "Fine Needle Aspirate (FNA)",
+   "Fluid",
+   "Food (retired)",
+   "Foot",
+   "Gastric Aspirate",
+   "Genital Swab",
+   "Hand",
+   "Head",
+   "High Vaginal Swab",
+   "Histopathology specimen",
+   "Immunohistochemistry specimen",
+   "Indirect",
+   "Indwelling Catheter (IDC)",
+   "Isolate",
+   "LJ Culture",
+   "Left",
+   "Leg",
+   "Liquid Culture",
+   "Low Vaginal Swab",
+   "Lower",
+   "Lymph Node",
+   "MGIT Culture",
+   "Nasal Swab",
+   "Nasopharyngeal Aspirate (NPA)",
+   "Nasopharyngeal Swab",
+   "Nerve biopsy",
+   "Oral Fluid",
+   "Oropharyngeal Swab",
+   "Other",
+   "Penile Swab",
+   "Pericardial Fluid",
+   "Perineal Swab",
+   "Peritoneal Dialysis Fluid",
+   "Peritoneal Fluid",
+   "Plasma",
+   "Pleural Fluid",
+   "Pus",
+   "Pus Swab",
+   "Raw Food",
+   "Rectal Swab",
+   "Respiratory Swab",
+   "Right",
+   "Saliva",
+   "Semen",
+   "Serum",
+   "Skin Swab",
+   "Skin biopsy",
+   "Skin smear",
+   "Skin smear (Slit)",
+   "Solid Culture",
+   "Sputum",
+   "Stool",
+   "Synovial Fluid",
+   "Throat Swab",
+   "Tissue",
+   "Tissue antemortem",
+   "Tissue post mortem",
+   "Tongue Swab",
+   "Ulcer Swab",
+   "Umbilical Swab",
+   "Upper",
+   "Urethral Swab",
+   "Urine",
+   "Urine (In/Out)",
+   "Urine (Midstream)",
+   "Whole Blood",
+   "Wound Swab"
+  ],
+  "default_for": [
+   "Isolate"
+  ]
+ },
+ {
+  "code": "ENV-5191",
+  "name": "Sterile Glass Bottle",
+  "category": null,
+  "additive": null,
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": null,
+  "cap_colour_name": null,
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "ENVIRONMENTAL"
+  ],
+  "sample_types": null,
+  "default_for": null
+ },
+ {
+  "code": "ENV-5192",
+  "name": "Sterile Plastic Bottle",
+  "category": null,
+  "additive": null,
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": null,
+  "cap_colour_name": null,
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "ENVIRONMENTAL"
+  ],
+  "sample_types": null,
+  "default_for": null
+ },
+ {
+  "code": "ENV-5193",
+  "name": "Plastic Bottle - Unpreserved",
+  "category": null,
+  "additive": null,
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": null,
+  "cap_colour_name": null,
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "ENVIRONMENTAL"
+  ],
+  "sample_types": null,
+  "default_for": null
+ },
+ {
+  "code": "ENV-5194",
+  "name": "Plastic Bottle - HNO3 Preserved",
+  "category": null,
+  "additive": null,
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": null,
+  "cap_colour_name": null,
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "ENVIRONMENTAL"
+  ],
+  "sample_types": null,
+  "default_for": null
+ },
+ {
+  "code": "ENV-5195",
+  "name": "Plastic Bottle - H2SO4 Preserved",
+  "category": null,
+  "additive": null,
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": null,
+  "cap_colour_name": null,
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "ENVIRONMENTAL"
+  ],
+  "sample_types": null,
+  "default_for": null
+ },
+ {
+  "code": "ENV-5196",
+  "name": "Amber Glass Bottle",
+  "category": null,
+  "additive": null,
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": null,
+  "cap_colour_name": null,
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "ENVIRONMENTAL"
+  ],
+  "sample_types": null,
+  "default_for": null
+ },
+ {
+  "code": "ENV-5197",
+  "name": "Sterile Sample Bag",
+  "category": null,
+  "additive": null,
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": null,
+  "cap_colour_name": null,
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "ENVIRONMENTAL"
+  ],
+  "sample_types": null,
+  "default_for": null
+ },
+ {
+  "code": "ENV-5198",
+  "name": "Cooler with Ice Packs (Transport)",
+  "category": null,
+  "additive": null,
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": null,
+  "cap_colour_name": null,
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "ENVIRONMENTAL"
+  ],
+  "sample_types": null,
+  "default_for": null
+ },
+ {
+  "code": "TRANSWAB-O",
+  "name": "Swab – Sigma Transwab standard (orange)",
+  "category": "Swab",
+  "additive": "Liquid Amies",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#F28C28",
+  "cap_colour_name": "Orange",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Cervical Swab",
+   "Ear Swab",
+   "Eye Swab",
+   "Genital Swab",
+   "High Vaginal Swab",
+   "Low Vaginal Swab",
+   "Nasal Swab",
+   "Oropharyngeal Swab",
+   "Perineal Swab",
+   "Pus",
+   "Pus Swab",
+   "Rectal Swab",
+   "Skin Swab",
+   "Throat Swab",
+   "Tongue Swab",
+   "Ulcer Swab",
+   "Umbilical Swab",
+   "Wound Swab"
+  ],
+  "default_for": [
+   "Cervical Swab",
+   "Ear Swab",
+   "Eye Swab",
+   "Genital Swab",
+   "High Vaginal Swab",
+   "Low Vaginal Swab",
+   "Perineal Swab",
+   "Pus Swab",
+   "Skin Swab",
+   "Throat Swab",
+   "Tongue Swab",
+   "Ulcer Swab",
+   "Umbilical Swab",
+   "Wound Swab"
+  ]
+ },
+ {
+  "code": "TRANSWAB-B",
+  "name": "Swab – Sigma Transwab thin (blue)",
+  "category": "Swab",
+  "additive": "Liquid Amies",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#1E64C8",
+  "cap_colour_name": "Blue",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Nasopharyngeal Swab",
+   "Penile Swab",
+   "Urethral Swab"
+  ],
+  "default_for": [
+   "Penile Swab",
+   "Urethral Swab"
+  ]
+ },
+ {
+  "code": "FLOCKSWAB",
+  "name": "Swab – Flocked dry (red)",
+  "category": "Swab",
+  "additive": "None",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#D32F2F",
+  "cap_colour_name": "Red",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Cervical Swab"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "COBASSWAB",
+  "name": "Swab – cobas PCR (yellow)",
+  "category": "Swab",
+  "additive": "cobas PCR media",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#F9C80E",
+  "cap_colour_name": "Yellow",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Cervical Swab",
+   "Genital Swab",
+   "High Vaginal Swab",
+   "Low Vaginal Swab",
+   "Urethral Swab"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "THINPREP",
+  "name": "Vial – ThinPrep",
+  "category": "Other",
+  "additive": "PreservCyt",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#FFFFFF",
+  "cap_colour_name": "White",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Cervical Swab"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "EDTAPINK",
+  "name": "Tube – EDTA 6 mL transfusion (pink)",
+  "category": "Blood",
+  "additive": "K2EDTA",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#F48FB1",
+  "cap_colour_name": "Pink",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Blood"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "PPT",
+  "name": "Tube – PPT plasma gel (pearl)",
+  "category": "Blood",
+  "additive": "K2EDTA, gel",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": "#EDEAE0",
+  "cap_colour_name": "Pearl",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Blood"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "QFT",
+  "name": "Tube – QuantiFERON-TB set",
+  "category": "Blood",
+  "additive": "TB antigens",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": null,
+  "cap_colour_name": "Grey/green/yellow/purple",
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Blood"
+  ],
+  "default_for": null
+ },
+ {
+  "code": "NEEDLE",
+  "name": "Syringe – Capped needle or syringe",
+  "category": "Other",
+  "additive": "None",
+  "material": null,
+  "nominal_volume": null,
+  "volume_unit": null,
+  "cap_colour_hex": null,
+  "cap_colour_name": null,
+  "standard_code": null,
+  "is_active": true,
+  "domains": [
+   "CLINICAL"
+  ],
+  "sample_types": [
+   "Bone Marrow",
+   "Corneal Scraping",
+   "Fine Needle Aspirate (FNA)"
+  ],
+  "default_for": null
+ }
+]

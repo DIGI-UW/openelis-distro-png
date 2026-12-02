@@ -1,0 +1,501 @@
+type,code,name,shortName,parentCode,parentName,parentType,active,streetAddress,city,state,zipCode,internetAddress,description,serviceType
+dept,,ART/STI Clinic,HIV,90504,Tinsley Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,90504,Tinsley Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,90504,Tinsley Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,90504,Tinsley Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,90504,Tinsley Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,90504,Tinsley Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,90504,Tinsley Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,90504,Tinsley Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,90504,Tinsley Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,90504,Tinsley Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,90504,Tinsley Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,90504,Tinsley Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Emergency,ER,80104,Tiptip Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,80104,Tiptip Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,80104,Tiptip Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,80104,Tiptip Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,80104,Tiptip Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,80104,Tiptip Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,90310,Tipulga Pung Memorial Community Health Post,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,90310,Tipulga Pung Memorial Community Health Post,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,90310,Tipulga Pung Memorial Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,90310,Tipulga Pung Memorial Community Health Post,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,90310,Tipulga Pung Memorial Community Health Post,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,90310,Tipulga Pung Memorial Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,70308,Tiri Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,70308,Tiri Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,70308,Tiri Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,70308,Tiri Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,70308,Tiri Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,70308,Tiri Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,110609,To'okena Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,110609,To'okena Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,110609,To'okena Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,110609,To'okena Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,110609,To'okena Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,110609,To'okena Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,220405,Togban Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,220405,Togban Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,220405,Togban Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,220405,Togban Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,220405,Togban Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,220405,Togban Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,ART Clinic,ART,90706,Togoba Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,90706,Togoba Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,90706,Togoba Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,90706,Togoba Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,90706,Togoba Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,90706,Togoba Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,90706,Togoba Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,90706,Togoba Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,90706,Togoba Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,90706,Togoba Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,90706,Togoba Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,90706,Togoba Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,90706,Togoba Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Bacto,,,Tokarara Area (Mountain Area),sampling site,N,,,,,,,
+dept,,Monitoring,,,Tokarara Area (Mountain Area),sampling site,N,,,,,,,
+dept,,Treatment Plant,,,Tokarara Area (Mountain Area),sampling site,N,,,,,,,
+dept,,ART/STI Clinic,,40206,Tokarara Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Child Health Clinic,,40206,Tokarara Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,40206,Tokarara Urban Clinic,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,40206,Tokarara Urban Clinic,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Health & Family Planning,,40206,Tokarara Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Minor Procedures,,40206,Tokarara Urban Clinic,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,40206,Tokarara Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Short-Stay Observation,,40206,Tokarara Urban Clinic,referring clinic,Y,,,,,,,Inpatient
+dept,,TB Clinic,,40206,Tokarara Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,90708,Tomba Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,90708,Tomba Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,90708,Tomba Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,90708,Tomba Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,90708,Tomba Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,90708,Tomba Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,220106,Tombil Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,220106,Tombil Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,220106,Tombil Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,220106,Tombil Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,220106,Tombil Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,220106,Tombil Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,ART/STI Clinic,,200215,Toniva Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Child Health Clinic,,200215,Toniva Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,200215,Toniva Urban Clinic,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,200215,Toniva Urban Clinic,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Health & Family Planning,,200215,Toniva Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Minor Procedures,,200215,Toniva Urban Clinic,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,200215,Toniva Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Short-Stay Observation,,200215,Toniva Urban Clinic,referring clinic,Y,,,,,,,Inpatient
+dept,,TB Clinic,,200215,Toniva Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,200312,Tonu Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,200312,Tonu Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,200312,Tonu Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,200312,Tonu Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,200312,Tonu Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,200312,Tonu Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,70607,Topa Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,70607,Topa Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,70607,Topa Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,70607,Topa Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,70607,Topa Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,70607,Topa Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,80508,Topaka Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,80508,Topaka Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,80508,Topaka Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,80508,Topaka Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,80508,Topaka Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,80508,Topaka Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,140505,Torembi Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,140505,Torembi Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,140505,Torembi Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,140505,Torembi Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,140505,Torembi Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,140505,Torembi Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,30207,Tororo Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,30207,Tororo Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,30207,Tororo Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,30207,Tororo Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,30207,Tororo Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,30207,Tororo Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,120803,Torowa Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,120803,Torowa Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,120803,Torowa Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,120803,Torowa Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,120803,Torowa Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,120803,Torowa Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Bacto,,,Town Area,sampling site,N,,,,,,,
+dept,,Monitoring,,,Town Area,sampling site,N,,,,,,,
+dept,,Treatment Plant,,,Town Area,sampling site,N,,,,,,,
+dept,,Emergency,ER,90510,Trolga Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,90510,Trolga Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,90510,Trolga Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,90510,Trolga Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,90510,Trolga Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,90510,Trolga Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,220406,Tsendiap Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,220406,Tsendiap Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,220406,Tsendiap Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,220406,Tsendiap Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,220406,Tsendiap Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,220406,Tsendiap Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,220102,Tsigmil/Kolamel Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,220102,Tsigmil/Kolamel Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,220102,Tsigmil/Kolamel Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,220102,Tsigmil/Kolamel Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,220102,Tsigmil/Kolamel Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,220102,Tsigmil/Kolamel Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,90710,Tsinspai Community Health Post,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,90710,Tsinspai Community Health Post,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,90710,Tsinspai Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,90710,Tsinspai Community Health Post,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,90710,Tsinspai Community Health Post,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,90710,Tsinspai Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,120603,Tsuia Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,120603,Tsuia Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,120603,Tsuia Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,120603,Tsuia Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,120603,Tsuia Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,120603,Tsuia Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,30318,Tubusereia Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,30318,Tubusereia Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,30318,Tubusereia Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,30318,Tubusereia Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,30318,Tubusereia Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,30318,Tubusereia Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,ART Clinic,ART,60111,Tufi Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,60111,Tufi Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,60111,Tufi Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,60111,Tufi Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,60111,Tufi Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,60111,Tufi Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,60111,Tufi Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,60111,Tufi Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,60111,Tufi Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,60111,Tufi Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,60111,Tufi Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,60111,Tufi Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,60111,Tufi Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Emergency,ER,70204,Tugipangi Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,70204,Tugipangi Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,70204,Tugipangi Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,70204,Tugipangi Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,70204,Tugipangi Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,70204,Tugipangi Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,80313,Tukusenda Community Health Post,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,80313,Tukusenda Community Health Post,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,80313,Tukusenda Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,80313,Tukusenda Community Health Post,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,80313,Tukusenda Community Health Post,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,80313,Tukusenda Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,140409,Tumarau Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,140409,Tumarau Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,140409,Tumarau Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,140409,Tumarau Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,140409,Tumarau Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,140409,Tumarau Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,150307,Tumobil Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,150307,Tumobil Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,150307,Tumobil Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,150307,Tumobil Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,150307,Tumobil Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,150307,Tumobil Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,200313,Turiboiru Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,200313,Turiboiru Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,200313,Turiboiru Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,200313,Turiboiru Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,200313,Turiboiru Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,200313,Turiboiru Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,190112,Turuk Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,190112,Turuk Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,190112,Turuk Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,190112,Turuk Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,190112,Turuk Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,190112,Turuk Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,110503,Ubaigubi Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,110503,Ubaigubi Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,110503,Ubaigubi Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,110503,Ubaigubi Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,110503,Ubaigubi Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,110503,Ubaigubi Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,ART/STI Clinic,,40308,Ulamagi Nazarene Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Child Health Clinic,,40308,Ulamagi Nazarene Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,40308,Ulamagi Nazarene Urban Clinic,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,40308,Ulamagi Nazarene Urban Clinic,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Health & Family Planning,,40308,Ulamagi Nazarene Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Minor Procedures,,40308,Ulamagi Nazarene Urban Clinic,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,40308,Ulamagi Nazarene Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Short-Stay Observation,,40308,Ulamagi Nazarene Urban Clinic,referring clinic,Y,,,,,,,Inpatient
+dept,,TB Clinic,,40308,Ulamagi Nazarene Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,190208,Ulamona Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,190208,Ulamona Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,190208,Ulamona Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,190208,Ulamona Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,190208,Ulamona Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,190208,Ulamona Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,150107,Ulau Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,150107,Ulau Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,150107,Ulau Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,150107,Ulau Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,150107,Ulau Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,150107,Ulau Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,50410,Ulisalolo Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,50410,Ulisalolo Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,50410,Ulisalolo Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,50410,Ulisalolo Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,50410,Ulisalolo Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,50410,Ulisalolo Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,140305,Ulupu Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,140305,Ulupu Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,140305,Ulupu Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,140305,Ulupu Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,140305,Ulupu Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,140305,Ulupu Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,70310,Uma Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,70310,Uma Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,70310,Uma Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,70310,Uma Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,70310,Uma Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,70310,Uma Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,170112,Umbukul Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,170112,Umbukul Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,170112,Umbukul Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,170112,Umbukul Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,170112,Umbukul Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,170112,Umbukul Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,80502,Unda Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,80502,Unda Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,80502,Unda Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,80502,Unda Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,80502,Unda Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,80502,Unda Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,ART Clinic,ART,190209,Unea Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,190209,Unea Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,190209,Unea Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,190209,Unea Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,190209,Unea Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,190209,Unea Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,190209,Unea Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,190209,Unea Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,190209,Unea Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,190209,Unea Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,190209,Unea Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,190209,Unea Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,190209,Unea Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Emergency,ER,110802,Unggai Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,110802,Unggai Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,110802,Unggai Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,110802,Unggai Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,110802,Unggai Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,110802,Unggai Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,ART/STI Clinic,,120509,Unitech Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Child Health Clinic,,120509,Unitech Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,120509,Unitech Urban Clinic,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,120509,Unitech Urban Clinic,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Health & Family Planning,,120509,Unitech Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Minor Procedures,,120509,Unitech Urban Clinic,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,120509,Unitech Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Short-Stay Observation,,120509,Unitech Urban Clinic,referring clinic,Y,,,,,,,Inpatient
+dept,,TB Clinic,,120509,Unitech Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Bacto,,,United Church Erima,sampling site,N,,,,,,,
+dept,,Monitoring,,,United Church Erima,sampling site,N,,,,,,,
+dept,,Treatment Plant,,,United Church Erima,sampling site,N,,,,,,,
+dept,,ART/STI Clinic,,40207,University Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Child Health Clinic,,40207,University Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,40207,University Urban Clinic,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,40207,University Urban Clinic,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Health & Family Planning,,40207,University Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Minor Procedures,,40207,University Urban Clinic,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,40207,University Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Short-Stay Observation,,40207,University Urban Clinic,referring clinic,Y,,,,,,,Inpatient
+dept,,TB Clinic,,40207,University Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,10311,Upiara Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,10311,Upiara Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,10311,Upiara Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,10311,Upiara Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,10311,Upiara Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,10311,Upiara Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Bacto,,,UPNG Campus,sampling site,N,,,,,,,
+dept,,Monitoring,,,UPNG Campus,sampling site,N,,,,,,,
+dept,,Treatment Plant,,,UPNG Campus,sampling site,N,,,,,,,
+dept,,Emergency,ER,30105,Upulima Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,30105,Upulima Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,30105,Upulima Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,30105,Upulima Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,30105,Upulima Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,30105,Upulima Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,130608,Usino Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,130608,Usino Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,130608,Usino Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,130608,Usino Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,130608,Usino Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,130608,Usino Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,150412,Utai Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,150412,Utai Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,150412,Utai Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,150412,Utai Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,150412,Utai Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,150412,Utai Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,130206,Utu Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,130206,Utu Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,130206,Utu Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,130206,Utu Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,130206,Utu Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,130206,Utu Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,180311,Uvol Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,180311,Uvol Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,180311,Uvol Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,180311,Uvol Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,180311,Uvol Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,180311,Uvol Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,ART/STI Clinic,,40305,Vabukori Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Child Health Clinic,,40305,Vabukori Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,40305,Vabukori Urban Clinic,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,40305,Vabukori Urban Clinic,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Health & Family Planning,,40305,Vabukori Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Minor Procedures,,40305,Vabukori Urban Clinic,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,40305,Vabukori Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Short-Stay Observation,,40305,Vabukori Urban Clinic,referring clinic,Y,,,,,,,Inpatient
+dept,,TB Clinic,,40305,Vabukori Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,ART Clinic,ART,190210,Valoka Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,190210,Valoka Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,190210,Valoka Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,190210,Valoka Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,190210,Valoka Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,190210,Valoka Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,190210,Valoka Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,190210,Valoka Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,190210,Valoka Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,190210,Valoka Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,190210,Valoka Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,190210,Valoka Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,190210,Valoka Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,ART/STI Clinic,,150410,Vanimo (Dapu) Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Child Health Clinic,,150410,Vanimo (Dapu) Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,150410,Vanimo (Dapu) Urban Clinic,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,150410,Vanimo (Dapu) Urban Clinic,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Health & Family Planning,,150410,Vanimo (Dapu) Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Minor Procedures,,150410,Vanimo (Dapu) Urban Clinic,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,150410,Vanimo (Dapu) Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Short-Stay Observation,,150410,Vanimo (Dapu) Urban Clinic,referring clinic,Y,,,,,,,Inpatient
+dept,,TB Clinic,,150410,Vanimo (Dapu) Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,180204,Vatanabara Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,180204,Vatanabara Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,180204,Vatanabara Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,180204,Vatanabara Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,180204,Vatanabara Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,180204,Vatanabara Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,190220,Vatukele Community Health Post,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,190220,Vatukele Community Health Post,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,190220,Vatukele Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,190220,Vatukele Community Health Post,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,190220,Vatukele Community Health Post,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,190220,Vatukele Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Bacto,,,Vavaroko Primary,sampling site,N,,,,,,,
+dept,,Monitoring,,,Vavaroko Primary,sampling site,N,,,,,,,
+dept,,Treatment Plant,,,Vavaroko Primary,sampling site,N,,,,,,,
+dept,,ART Clinic,ART,30310,Veifa'a Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,30310,Veifa'a Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,30310,Veifa'a Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,30310,Veifa'a Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,30310,Veifa'a Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,30310,Veifa'a Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,30310,Veifa'a Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,30310,Veifa'a Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,30310,Veifa'a Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,30310,Veifa'a Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,30310,Veifa'a Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,30310,Veifa'a Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,30310,Veifa'a Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,ART Clinic,ART,180313,Viosopuna Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,180313,Viosopuna Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,180313,Viosopuna Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,180313,Viosopuna Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,180313,Viosopuna Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,180313,Viosopuna Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,180313,Viosopuna Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,180313,Viosopuna Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,180313,Viosopuna Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,180313,Viosopuna Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,180313,Viosopuna Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,180313,Viosopuna Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,180313,Viosopuna Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Emergency,ER,190211,Vitu (Paruru) Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,190211,Vitu (Paruru) Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,190211,Vitu (Paruru) Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,190211,Vitu (Paruru) Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,190211,Vitu (Paruru) Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,190211,Vitu (Paruru) Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,ART Clinic,ART,180107,Vunapaka Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,180107,Vunapaka Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,180107,Vunapaka Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,180107,Vunapaka Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,180107,Vunapaka Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,180107,Vunapaka Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,180107,Vunapaka Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,180107,Vunapaka Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,180107,Vunapaka Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,180107,Vunapaka Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,180107,Vunapaka Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,180107,Vunapaka Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,180107,Vunapaka Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Antenatal/Postnatal Clinic,,180205,Vunapope Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,ART/STI Clinic,,180205,Vunapope Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,180205,Vunapope Hospital,referring clinic,Y,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,180205,Vunapope Hospital,referring clinic,N,,,,,,,Inpatient
+dept,,Maternity (Labour & Birth),,180205,Vunapope Hospital,referring clinic,Y,,,,,,,Maternity
+dept,,Medical Ward,,180205,Vunapope Hospital,referring clinic,Y,,,,,,,Inpatient
+dept,,Operating Theatre,,180205,Vunapope Hospital,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,180205,Vunapope Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,Paediatric Ward,,180205,Vunapope Hospital,referring clinic,Y,,,,,,,Inpatient
+dept,,Public Health Unit,,180205,Vunapope Hospital,referring clinic,Y,,,,,,,Other
+dept,,Surgical Ward,,180205,Vunapope Hospital,referring clinic,Y,,,,,,,Inpatient
+dept,,TB Clinic,,180205,Vunapope Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,Antenatal/Postnatal Clinic,,80405,Wabag Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,ART/STI Clinic,,80405,Wabag Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,80405,Wabag Hospital,referring clinic,Y,,,,,,,Emergency
+dept,,Eye Clinic,,80405,Wabag Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,Gynaecology Ward,,80405,Wabag Hospital,referring clinic,Y,,,,,,,Inpatient
+dept,,ICU/HDU,,80405,Wabag Hospital,referring clinic,Y,,,,,,,Intensive care
+dept,,Inpatient Ward,IPD,80405,Wabag Hospital,referring clinic,N,,,,,,,Inpatient
+dept,,Maternity (Labour & Birth),,80405,Wabag Hospital,referring clinic,Y,,,,,,,Maternity
+dept,,Medical Ward,,80405,Wabag Hospital,referring clinic,Y,,,,,,,Inpatient
+dept,,Mental Health Unit,,80405,Wabag Hospital,referring clinic,Y,,,,,,,Other
+dept,,Operating Theatre,,80405,Wabag Hospital,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,80405,Wabag Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,Paediatric Ward,,80405,Wabag Hospital,referring clinic,Y,,,,,,,Inpatient
+dept,,Public Health Unit,,80405,Wabag Hospital,referring clinic,Y,,,,,,,Other
+dept,,Special Care Nursery,,80405,Wabag Hospital,referring clinic,Y,,,,,,,Intensive care
+dept,,Specialist Outpatient Clinics,,80405,Wabag Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,Surgical Ward,,80405,Wabag Hospital,referring clinic,Y,,,,,,,Inpatient
+dept,,TB Clinic,,80405,Wabag Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,210409,Wabia Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,210409,Wabia Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,210409,Wabia Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,210409,Wabia Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,210409,Wabia Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,210409,Wabia Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,ART/STI Clinic,,120106,Wafi Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Child Health Clinic,,120106,Wafi Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,120106,Wafi Urban Clinic,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,120106,Wafi Urban Clinic,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Health & Family Planning,,120106,Wafi Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Minor Procedures,,120106,Wafi Urban Clinic,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,120106,Wafi Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Short-Stay Observation,,120106,Wafi Urban Clinic,referring clinic,Y,,,,,,,Inpatient
+dept,,TB Clinic,,120106,Wafi Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,90312,Wagbel Community Health Post,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,90312,Wagbel Community Health Post,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,90312,Wagbel Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,90312,Wagbel Community Health Post,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,90312,Wagbel Community Health Post,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,90312,Wagbel Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,ART Clinic,ART,120204,Wagezaring Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,120204,Wagezaring Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,120204,Wagezaring Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,120204,Wagezaring Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,120204,Wagezaring Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,120204,Wagezaring Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,120204,Wagezaring Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,120204,Wagezaring Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,120204,Wagezaring Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,120204,Wagezaring Health Centre,referring clinic,Y,,,,,,,Other

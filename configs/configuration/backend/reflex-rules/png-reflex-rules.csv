@@ -1,0 +1,121 @@
+ruleName,overall,active,conditionTest,conditionSampleType,conditionComponent,relation,value,value2,reflexTest,reflexSampleType,internalNote,externalNote,addNotification
+Malaria Detected,ANY,Y,Malaria Parasite Detection,Whole Blood,PRIMARY,EQUALS,Positive for malaria parasites,,Malaria Species Identification,Whole Blood,,,Y
+Malaria Detected,ANY,Y,,,,,,,Malaria Density Count,Whole Blood,,,Y
+P.falciparum Detected,ALL,Y,Malaria Species Identification,Whole Blood,PRIMARY,EQUALS,Positive for P. falciparum,,P. falciparum Gametocytes,Whole Blood,,,Y
+Malaria PCR positive → species PCR,ANY,Y,QMAL Pan-Plasmodium PCR,Blood,PRIMARY,EQUALS,Plasmodium spp. DNA Detected,,QMAL Plasmodium Species PCR,Blood,Species PCR added automatically,,N
+Dengue 3NC positive → serotyping,ANY,Y,Dengue 3NC PCR,Blood,PRIMARY,EQUALS,Detected,,Dengue 3NC PCR Serotyping,Blood,Serotyping PCR added automatically,,N
+Polio ITD after isolation Faeces,ANY,Y,Poliovirus Isolation,Faeces,PRIMARY,EQUALS,Polio enterovirus isolated,,Poliovirus ITD VDPV Screening,Faeces,,,N
+Polio ITD after isolation Faeces,ANY,Y,Poliovirus Isolation,Faeces,PRIMARY,EQUALS,Enterovirus isolated,,,,,,
+Polio VP1 after ITD Faeces,ANY,Y,Poliovirus ITD VDPV Screening,Faeces,PRIMARY,EQUALS,VDPV1,,Poliovirus VP1 Sequencing,Faeces,,,N
+Polio VP1 after ITD Faeces,ANY,Y,Poliovirus ITD VDPV Screening,Faeces,PRIMARY,EQUALS,WPV2,,,,,,
+Polio VP1 after ITD Faeces,ANY,Y,Poliovirus ITD VDPV Screening,Faeces,PRIMARY,EQUALS,WPV1,,,,,,
+Polio VP1 after ITD Faeces,ANY,Y,Poliovirus ITD VDPV Screening,Faeces,PRIMARY,EQUALS,WPV3,,,,,,
+Polio VP1 after ITD Faeces,ANY,Y,Poliovirus ITD VDPV Screening,Faeces,PRIMARY,EQUALS,Sabin-like PV2,,,,,,
+Polio VP1 after ITD Faeces,ANY,Y,Poliovirus ITD VDPV Screening,Faeces,PRIMARY,EQUALS,VDPV3,,,,,,
+Polio VP1 after ITD Faeces,ANY,Y,Poliovirus ITD VDPV Screening,Faeces,PRIMARY,EQUALS,VDPV2,,,,,,
+Polio ITD after isolation Sewage,ANY,Y,Poliovirus Isolation,Sewage,PRIMARY,EQUALS,Enterovirus isolated,,Poliovirus ITD VDPV Screening,Sewage,,,N
+Polio ITD after isolation Sewage,ANY,Y,Poliovirus Isolation,Sewage,PRIMARY,EQUALS,Polio enterovirus isolated,,,,,,
+Polio VP1 after ITD Sewage,ANY,Y,Poliovirus ITD VDPV Screening,Sewage,PRIMARY,EQUALS,VDPV2,,Poliovirus VP1 Sequencing,Sewage,,,N
+Polio VP1 after ITD Sewage,ANY,Y,Poliovirus ITD VDPV Screening,Sewage,PRIMARY,EQUALS,WPV2,,,,,,
+Polio VP1 after ITD Sewage,ANY,Y,Poliovirus ITD VDPV Screening,Sewage,PRIMARY,EQUALS,VDPV1,,,,,,
+Polio VP1 after ITD Sewage,ANY,Y,Poliovirus ITD VDPV Screening,Sewage,PRIMARY,EQUALS,Sabin-like PV2,,,,,,
+Polio VP1 after ITD Sewage,ANY,Y,Poliovirus ITD VDPV Screening,Sewage,PRIMARY,EQUALS,WPV1,,,,,,
+Polio VP1 after ITD Sewage,ANY,Y,Poliovirus ITD VDPV Screening,Sewage,PRIMARY,EQUALS,VDPV3,,,,,,
+Polio VP1 after ITD Sewage,ANY,Y,Poliovirus ITD VDPV Screening,Sewage,PRIMARY,EQUALS,WPV3,,,,,,
+Polio ITD after isolation WasteWater,ANY,Y,Poliovirus Isolation,Waste Water,PRIMARY,EQUALS,Polio enterovirus isolated,,Poliovirus ITD VDPV Screening,Waste Water,,,N
+Polio ITD after isolation WasteWater,ANY,Y,Poliovirus Isolation,Waste Water,PRIMARY,EQUALS,Enterovirus isolated,,,,,,
+Polio VP1 after ITD WasteWater,ANY,Y,Poliovirus ITD VDPV Screening,Waste Water,PRIMARY,EQUALS,VDPV3,,Poliovirus VP1 Sequencing,Waste Water,,,N
+Polio VP1 after ITD WasteWater,ANY,Y,Poliovirus ITD VDPV Screening,Waste Water,PRIMARY,EQUALS,VDPV1,,,,,,
+Polio VP1 after ITD WasteWater,ANY,Y,Poliovirus ITD VDPV Screening,Waste Water,PRIMARY,EQUALS,VDPV2,,,,,,
+Polio VP1 after ITD WasteWater,ANY,Y,Poliovirus ITD VDPV Screening,Waste Water,PRIMARY,EQUALS,WPV1,,,,,,
+Polio VP1 after ITD WasteWater,ANY,Y,Poliovirus ITD VDPV Screening,Waste Water,PRIMARY,EQUALS,WPV3,,,,,,
+Polio VP1 after ITD WasteWater,ANY,Y,Poliovirus ITD VDPV Screening,Waste Water,PRIMARY,EQUALS,Sabin-like PV2,,,,,,
+Polio VP1 after ITD WasteWater,ANY,Y,Poliovirus ITD VDPV Screening,Waste Water,PRIMARY,EQUALS,WPV2,,,,,,
+Total Coliform Food count Food (Raw),ANY,Y,Total Coliform Food,Food (Raw),PRIMARY,EQUALS,Quantified (see count),,Total Coliform Food Quant,Food (Raw),,,N
+Total Coliform Food count Food (Cooked),ANY,Y,Total Coliform Food,Food (Cooked),PRIMARY,EQUALS,Quantified (see count),,Total Coliform Food Quant,Food (Cooked),,,N
+Faecal Coliform Food count Food (Raw),ANY,Y,Faecal Coliform Food,Food (Raw),PRIMARY,EQUALS,Quantified (see count),,Faecal Coliform Food Quant,Food (Raw),,,N
+Faecal Coliform Food count Food (Cooked),ANY,Y,Faecal Coliform Food,Food (Cooked),PRIMARY,EQUALS,Quantified (see count),,Faecal Coliform Food Quant,Food (Cooked),,,N
+Escherichia coli Food count Food (Raw),ANY,Y,Escherichia coli Food,Food (Raw),PRIMARY,EQUALS,Quantified (see count),,Escherichia coli Food Quant,Food (Raw),,,N
+Escherichia coli Food count Food (Cooked),ANY,Y,Escherichia coli Food,Food (Cooked),PRIMARY,EQUALS,Quantified (see count),,Escherichia coli Food Quant,Food (Cooked),,,N
+Abbott Bioline HIV/Syphilis Duo – POC HIV-1/2 and Syphilis React,ANY,Y,Abbott Bioline HIV/Syphilis Duo – POC,Blood,PRIMARY,EQUALS,HIV-1/2 and Syphilis Reactive,,Syphilis Serology,Blood,,,N
+Abbott Bioline HIV/Syphilis Duo – POC HIV-1/2 and Syphilis React,ANY,Y,Abbott Bioline HIV/Syphilis Duo – POC,Blood,PRIMARY,EQUALS,HIV-1/2 and Syphilis Reactive,,Abbott Bioline HIV 1/2 3.0,Blood,,,N
+Abbott Bioline HIV/Syphilis Duo – POC Syphilis Reactive Blood,ANY,Y,Abbott Bioline HIV/Syphilis Duo – POC,Blood,PRIMARY,EQUALS,Syphilis Reactive,,Syphilis Serology,Blood,,,N
+Abbott Bioline HIV/Syphilis Duo – POC HIV-1/2 Reactive Blood,ANY,Y,Abbott Bioline HIV/Syphilis Duo – POC,Blood,PRIMARY,EQUALS,HIV-1/2 Reactive,,Abbott Bioline HIV 1/2 3.0,Blood,,,N
+Malaria Species Identification P. falciparum Blood,ANY,Y,Malaria Species Identification,Blood,PRIMARY,EQUALS,P. falciparum,,P. falciparum Gametocytes,Blood,,,N
+Malaria Species Identification P. falciparum and P. vivax Blood,ANY,Y,Malaria Species Identification,Blood,PRIMARY,EQUALS,P. falciparum and P. vivax,,P. falciparum Gametocytes,Blood,,,N
+Malaria Species Identification P. falciparum and P. malariae Blo,ANY,Y,Malaria Species Identification,Blood,PRIMARY,EQUALS,P. falciparum and P. malariae,,P. falciparum Gametocytes,Blood,,,N
+Malaria Species Identification P. falciparum and P. ovale Blood,ANY,Y,Malaria Species Identification,Blood,PRIMARY,EQUALS,P. falciparum and P. ovale,,P. falciparum Gametocytes,Blood,,,N
+Malaria Species Identification P. falciparum with P. vivax and P,ANY,Y,Malaria Species Identification,Blood,PRIMARY,EQUALS,P. falciparum with P. vivax and P. malariae,,P. falciparum Gametocytes,Blood,,,N
+Malaria Species Identification Mixed infection – other combinati,ANY,Y,Malaria Species Identification,Blood,PRIMARY,EQUALS,Mixed infection – other combination,,P. falciparum Gametocytes,Blood,,,N
+Impact RPR Reactive Blood,ANY,Y,Impact RPR,Blood,PRIMARY,EQUALS,Reactive,,Impact RPR Titre,Blood,,,N
+Impact RPR Reactive Blood,ANY,Y,Impact RPR,Blood,PRIMARY,EQUALS,Reactive,,Determine Syphilis TP,Blood,,,N
+Wampole ColorCard Streptozyme Positive Blood,ANY,Y,Wampole ColorCard Streptozyme,Blood,PRIMARY,EQUALS,Positive,,Wampole ColorCard Streptozyme Titre,Blood,,,N
+Murex HIV Ag/Ab Combination Reactive Blood,ANY,Y,Murex HIV Ag/Ab Combination,Blood,PRIMARY,EQUALS,Reactive,,Abbott Bioline HIV 1/2 3.0,Blood,,,N
+StrongStep Cryptococcal Antigen Positive Cerebrospinal Fluid (CS,ANY,Y,StrongStep Cryptococcal Antigen,Cerebrospinal Fluid (CSF),PRIMARY,EQUALS,Positive,,StrongStep Cryptococcal Antigen Titre,Cerebrospinal Fluid (CSF),,,N
+StrongStep Cryptococcal Antigen Positive Blood,ANY,Y,StrongStep Cryptococcal Antigen,Blood,PRIMARY,EQUALS,Positive,,StrongStep Cryptococcal Antigen Titre,Blood,,,N
+M. leprae Microscopy 1+ Skin smear (Slit),ANY,Y,M. leprae Microscopy,Skin smear (Slit),PRIMARY,EQUALS,1+,,Morphological Index,Skin smear (Slit),,,N
+M. leprae Microscopy 1+ Skin biopsy,ANY,Y,M. leprae Microscopy,Skin biopsy,PRIMARY,EQUALS,1+,,Morphological Index,Skin biopsy,,,N
+M. leprae Microscopy 1+ Nerve biopsy,ANY,Y,M. leprae Microscopy,Nerve biopsy,PRIMARY,EQUALS,1+,,Morphological Index,Nerve biopsy,,,N
+M. leprae Microscopy 2+ Skin smear (Slit),ANY,Y,M. leprae Microscopy,Skin smear (Slit),PRIMARY,EQUALS,2+,,Morphological Index,Skin smear (Slit),,,N
+M. leprae Microscopy 2+ Skin biopsy,ANY,Y,M. leprae Microscopy,Skin biopsy,PRIMARY,EQUALS,2+,,Morphological Index,Skin biopsy,,,N
+M. leprae Microscopy 2+ Nerve biopsy,ANY,Y,M. leprae Microscopy,Nerve biopsy,PRIMARY,EQUALS,2+,,Morphological Index,Nerve biopsy,,,N
+M. leprae Microscopy 3+ Skin smear (Slit),ANY,Y,M. leprae Microscopy,Skin smear (Slit),PRIMARY,EQUALS,3+,,Morphological Index,Skin smear (Slit),,,N
+M. leprae Microscopy 3+ Skin biopsy,ANY,Y,M. leprae Microscopy,Skin biopsy,PRIMARY,EQUALS,3+,,Morphological Index,Skin biopsy,,,N
+M. leprae Microscopy 3+ Nerve biopsy,ANY,Y,M. leprae Microscopy,Nerve biopsy,PRIMARY,EQUALS,3+,,Morphological Index,Nerve biopsy,,,N
+M. leprae Microscopy 4+ Skin smear (Slit),ANY,Y,M. leprae Microscopy,Skin smear (Slit),PRIMARY,EQUALS,4+,,Morphological Index,Skin smear (Slit),,,N
+M. leprae Microscopy 4+ Skin biopsy,ANY,Y,M. leprae Microscopy,Skin biopsy,PRIMARY,EQUALS,4+,,Morphological Index,Skin biopsy,,,N
+M. leprae Microscopy 4+ Nerve biopsy,ANY,Y,M. leprae Microscopy,Nerve biopsy,PRIMARY,EQUALS,4+,,Morphological Index,Nerve biopsy,,,N
+M. leprae Microscopy 5+ Skin smear (Slit),ANY,Y,M. leprae Microscopy,Skin smear (Slit),PRIMARY,EQUALS,5+,,Morphological Index,Skin smear (Slit),,,N
+M. leprae Microscopy 5+ Skin biopsy,ANY,Y,M. leprae Microscopy,Skin biopsy,PRIMARY,EQUALS,5+,,Morphological Index,Skin biopsy,,,N
+M. leprae Microscopy 5+ Nerve biopsy,ANY,Y,M. leprae Microscopy,Nerve biopsy,PRIMARY,EQUALS,5+,,Morphological Index,Nerve biopsy,,,N
+M. leprae Microscopy 6+ Skin smear (Slit),ANY,Y,M. leprae Microscopy,Skin smear (Slit),PRIMARY,EQUALS,6+,,Morphological Index,Skin smear (Slit),,,N
+M. leprae Microscopy 6+ Skin biopsy,ANY,Y,M. leprae Microscopy,Skin biopsy,PRIMARY,EQUALS,6+,,Morphological Index,Skin biopsy,,,N
+M. leprae Microscopy 6+ Nerve biopsy,ANY,Y,M. leprae Microscopy,Nerve biopsy,PRIMARY,EQUALS,6+,,Morphological Index,Nerve biopsy,,,N
+Truenat MTB Plus MTB DETECTED Sputum,ANY,Y,Truenat MTB Plus,Sputum,PRIMARY,EQUALS,MTB DETECTED,,Truenat MTB-RIF Dx,Sputum,,,N
+Truenat MTB Plus MTB DETECTED Cerebrospinal Fluid (CSF),ANY,Y,Truenat MTB Plus,Cerebrospinal Fluid (CSF),PRIMARY,EQUALS,MTB DETECTED,,Truenat MTB-RIF Dx,Cerebrospinal Fluid (CSF),,,N
+Truenat MTB Plus MTB DETECTED Gastric Aspirate,ANY,Y,Truenat MTB Plus,Gastric Aspirate,PRIMARY,EQUALS,MTB DETECTED,,Truenat MTB-RIF Dx,Gastric Aspirate,,,N
+Truenat MTB Plus MTB DETECTED Fine Needle Aspirate (FNA),ANY,Y,Truenat MTB Plus,Fine Needle Aspirate (FNA),PRIMARY,EQUALS,MTB DETECTED,,Truenat MTB-RIF Dx,Fine Needle Aspirate (FNA),,,N
+Truenat MTB Plus MTB DETECTED Lymph Node,ANY,Y,Truenat MTB Plus,Lymph Node,PRIMARY,EQUALS,MTB DETECTED,,Truenat MTB-RIF Dx,Lymph Node,,,N
+Abbott Bioline HIV 1/2 3.0 HIV-1 Positive Blood,ANY,Y,Abbott Bioline HIV 1/2 3.0,Blood,PRIMARY,EQUALS,HIV-1 Positive,,Abbott ABON HIV 1/2/0 Tri-line,Blood,,,N
+Abbott Bioline HIV 1/2 3.0 HIV-2 Positive Blood,ANY,Y,Abbott Bioline HIV 1/2 3.0,Blood,PRIMARY,EQUALS,HIV-2 Positive,,Abbott ABON HIV 1/2/0 Tri-line,Blood,,,N
+Abbott Bioline HIV 1/2 3.0 HIV-1 and HIV-2 Positive Blood,ANY,Y,Abbott Bioline HIV 1/2 3.0,Blood,PRIMARY,EQUALS,HIV-1 and HIV-2 Positive,,Abbott ABON HIV 1/2/0 Tri-line,Blood,,,N
+Syphilis Serology Reactive – RPR to follow Blood,ANY,Y,Syphilis Serology,Blood,PRIMARY,EQUALS,Reactive – RPR to follow,,Impact RPR,Blood,,,N
+Total Coliform Quantified (see count) Water (Treated),ANY,Y,Total Coliform,Water (Treated),PRIMARY,EQUALS,Quantified (see count),,Total Coliform Quant,Water (Treated),,,N
+Total Coliform Quantified (see count) Water (Untreated - Raw),ANY,Y,Total Coliform,Water (Untreated - Raw),PRIMARY,EQUALS,Quantified (see count),,Total Coliform Quant,Water (Untreated - Raw),,,N
+Total Coliform Quantified (see count) Beverage,ANY,Y,Total Coliform,Beverage,PRIMARY,EQUALS,Quantified (see count),,Total Coliform Quant,Beverage,,,N
+Total Coliform Quantified (see count) Sewage,ANY,Y,Total Coliform,Sewage,PRIMARY,EQUALS,Quantified (see count),,Total Coliform Quant,Water (Untreated - Raw),,,N
+Total Coliform Quantified (see count) Waste Water,ANY,Y,Total Coliform,Waste Water,PRIMARY,EQUALS,Quantified (see count),,Total Coliform Quant,Water (Untreated - Raw),,,N
+Faecal Coliform Quantified (see count) Water (Treated),ANY,Y,Faecal Coliform,Water (Treated),PRIMARY,EQUALS,Quantified (see count),,Faecal Coliform Quant,Water (Treated),,,N
+Faecal Coliform Quantified (see count) Water (Untreated - Raw),ANY,Y,Faecal Coliform,Water (Untreated - Raw),PRIMARY,EQUALS,Quantified (see count),,Faecal Coliform Quant,Water (Untreated - Raw),,,N
+Faecal Coliform Quantified (see count) Beverage,ANY,Y,Faecal Coliform,Beverage,PRIMARY,EQUALS,Quantified (see count),,Faecal Coliform Quant,Beverage,,,N
+Faecal Coliform Quantified (see count) Sewage,ANY,Y,Faecal Coliform,Sewage,PRIMARY,EQUALS,Quantified (see count),,Faecal Coliform Quant,Water (Untreated - Raw),,,N
+Faecal Coliform Quantified (see count) Waste Water,ANY,Y,Faecal Coliform,Waste Water,PRIMARY,EQUALS,Quantified (see count),,Faecal Coliform Quant,Water (Untreated - Raw),,,N
+Escherichia coli Quantified (see count) Water (Treated),ANY,Y,Escherichia coli,Water (Treated),PRIMARY,EQUALS,Quantified (see count),,Escherichia coli Quant,Water (Treated),,,N
+Escherichia coli Quantified (see count) Water (Untreated - Raw),ANY,Y,Escherichia coli,Water (Untreated - Raw),PRIMARY,EQUALS,Quantified (see count),,Escherichia coli Quant,Water (Untreated - Raw),,,N
+Escherichia coli Quantified (see count) Beverage,ANY,Y,Escherichia coli,Beverage,PRIMARY,EQUALS,Quantified (see count),,Escherichia coli Quant,Beverage,,,N
+Escherichia coli Quantified (see count) Sewage,ANY,Y,Escherichia coli,Sewage,PRIMARY,EQUALS,Quantified (see count),,Escherichia coli Quant,Water (Untreated - Raw),,,N
+Escherichia coli Quantified (see count) Waste Water,ANY,Y,Escherichia coli,Waste Water,PRIMARY,EQUALS,Quantified (see count),,Escherichia coli Quant,Water (Untreated - Raw),,,N
+HPC Quantified (see count) Water (Treated),ANY,Y,HPC,Water (Treated),PRIMARY,EQUALS,Quantified (see count),,HPC Quant,Water (Treated),,,N
+HPC Quantified (see count) Water (Untreated - Raw),ANY,Y,HPC,Water (Untreated - Raw),PRIMARY,EQUALS,Quantified (see count),,HPC Quant,Water (Untreated - Raw),,,N
+HPC Quantified (see count) Beverage,ANY,Y,HPC,Beverage,PRIMARY,EQUALS,Quantified (see count),,HPC Quant,Beverage,,,N
+Poliovirus Isolation Polio enterovirus isolated Faeces,ANY,Y,Poliovirus Isolation,Faeces,PRIMARY,EQUALS,Polio enterovirus isolated,,Poliovirus ITD VDPV Screening,Faeces,,,N
+Poliovirus Isolation Enterovirus isolated Sewage,ANY,Y,Poliovirus Isolation,Sewage,PRIMARY,EQUALS,Enterovirus isolated,,Poliovirus ITD VDPV Screening,Sewage,,,N
+Poliovirus Isolation Polio enterovirus isolated Waste Water,ANY,Y,Poliovirus Isolation,Waste Water,PRIMARY,EQUALS,Polio enterovirus isolated,,Poliovirus ITD VDPV Screening,Waste Water,,,N
+Poliovirus ITD VDPV Screening VDPV1 Faeces,ANY,Y,Poliovirus ITD VDPV Screening,Faeces,PRIMARY,EQUALS,VDPV1,,Poliovirus VP1 Sequencing,Faeces,,,N
+Poliovirus ITD VDPV Screening WPV2 Faeces,ANY,Y,Poliovirus ITD VDPV Screening,Faeces,PRIMARY,EQUALS,WPV2,,Poliovirus VP1 Sequencing,Faeces,,,N
+Poliovirus ITD VDPV Screening WPV1 Faeces,ANY,Y,Poliovirus ITD VDPV Screening,Faeces,PRIMARY,EQUALS,WPV1,,Poliovirus VP1 Sequencing,Faeces,,,N
+Poliovirus ITD VDPV Screening WPV3 Faeces,ANY,Y,Poliovirus ITD VDPV Screening,Faeces,PRIMARY,EQUALS,WPV3,,Poliovirus VP1 Sequencing,Faeces,,,N
+Poliovirus ITD VDPV Screening Sabin-like PV2 Faeces,ANY,Y,Poliovirus ITD VDPV Screening,Faeces,PRIMARY,EQUALS,Sabin-like PV2,,Poliovirus VP1 Sequencing,Faeces,,,N
+Poliovirus ITD VDPV Screening VDPV3 Faeces,ANY,Y,Poliovirus ITD VDPV Screening,Faeces,PRIMARY,EQUALS,VDPV3,,Poliovirus VP1 Sequencing,Faeces,,,N
+Poliovirus ITD VDPV Screening VDPV2 Sewage,ANY,Y,Poliovirus ITD VDPV Screening,Sewage,PRIMARY,EQUALS,VDPV2,,Poliovirus VP1 Sequencing,Sewage,,,N
+Poliovirus ITD VDPV Screening WPV2 Sewage,ANY,Y,Poliovirus ITD VDPV Screening,Sewage,PRIMARY,EQUALS,WPV2,,Poliovirus VP1 Sequencing,Sewage,,,N
+Poliovirus ITD VDPV Screening VDPV1 Sewage,ANY,Y,Poliovirus ITD VDPV Screening,Sewage,PRIMARY,EQUALS,VDPV1,,Poliovirus VP1 Sequencing,Sewage,,,N
+Poliovirus ITD VDPV Screening Sabin-like PV2 Sewage,ANY,Y,Poliovirus ITD VDPV Screening,Sewage,PRIMARY,EQUALS,Sabin-like PV2,,Poliovirus VP1 Sequencing,Sewage,,,N
+Poliovirus ITD VDPV Screening WPV1 Sewage,ANY,Y,Poliovirus ITD VDPV Screening,Sewage,PRIMARY,EQUALS,WPV1,,Poliovirus VP1 Sequencing,Sewage,,,N
+Poliovirus ITD VDPV Screening VDPV3 Sewage,ANY,Y,Poliovirus ITD VDPV Screening,Sewage,PRIMARY,EQUALS,VDPV3,,Poliovirus VP1 Sequencing,Sewage,,,N
+Poliovirus ITD VDPV Screening VDPV3 Waste Water,ANY,Y,Poliovirus ITD VDPV Screening,Waste Water,PRIMARY,EQUALS,VDPV3,,Poliovirus VP1 Sequencing,Waste Water,,,N
+Poliovirus ITD VDPV Screening VDPV1 Waste Water,ANY,Y,Poliovirus ITD VDPV Screening,Waste Water,PRIMARY,EQUALS,VDPV1,,Poliovirus VP1 Sequencing,Waste Water,,,N
+Poliovirus ITD VDPV Screening VDPV2 Waste Water,ANY,Y,Poliovirus ITD VDPV Screening,Waste Water,PRIMARY,EQUALS,VDPV2,,Poliovirus VP1 Sequencing,Waste Water,,,N
+Poliovirus ITD VDPV Screening WPV1 Waste Water,ANY,Y,Poliovirus ITD VDPV Screening,Waste Water,PRIMARY,EQUALS,WPV1,,Poliovirus VP1 Sequencing,Waste Water,,,N
+Poliovirus ITD VDPV Screening WPV3 Waste Water,ANY,Y,Poliovirus ITD VDPV Screening,Waste Water,PRIMARY,EQUALS,WPV3,,Poliovirus VP1 Sequencing,Waste Water,,,N
+Poliovirus ITD VDPV Screening Sabin-like PV2 Waste Water,ANY,Y,Poliovirus ITD VDPV Screening,Waste Water,PRIMARY,EQUALS,Sabin-like PV2,,Poliovirus VP1 Sequencing,Waste Water,,,N
