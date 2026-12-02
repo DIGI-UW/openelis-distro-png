@@ -1,0 +1,501 @@
+type,code,name,shortName,parentCode,parentName,parentType,active,streetAddress,city,state,zipCode,internetAddress,description,serviceType
+dept,,Emergency Department,ER,130505,Mugil Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,130505,Mugil Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,130505,Mugil Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,130505,Mugil Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,130505,Mugil Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,130505,Mugil Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,130505,Mugil Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,130505,Mugil Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,130505,Mugil Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,130505,Mugil Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,130505,Mugil Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Emergency,ER,90207,Mukapeng Community Health Post,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,90207,Mukapeng Community Health Post,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,90207,Mukapeng Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,90207,Mukapeng Community Health Post,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,90207,Mukapeng Community Health Post,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,90207,Mukapeng Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,150204,Mukili Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,150204,Mukili Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,150204,Mukili Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,150204,Mukili Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,150204,Mukili Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,150204,Mukili Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,70103,Muli Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,70103,Muli Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,70103,Muli Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,70103,Muli Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,70103,Muli Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,70103,Muli Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,ART Clinic,ART,80303,Mulitaka Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,80303,Mulitaka Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,80303,Mulitaka Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,80303,Mulitaka Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,80303,Mulitaka Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,80303,Mulitaka Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,80303,Mulitaka Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,80303,Mulitaka Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,80303,Mulitaka Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,80303,Mulitaka Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,80303,Mulitaka Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,80303,Mulitaka Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,80303,Mulitaka Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,ART Clinic,ART,120103,Mumeng Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,120103,Mumeng Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,120103,Mumeng Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,120103,Mumeng Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,120103,Mumeng Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,120103,Mumeng Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,120103,Mumeng Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,120103,Mumeng Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,120103,Mumeng Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,120103,Mumeng Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,120103,Mumeng Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,120103,Mumeng Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,120103,Mumeng Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Emergency,ER,90206,Mun Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,90206,Mun Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,90206,Mun Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,90206,Mun Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,90206,Mun Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,90206,Mun Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,ART Clinic,ART,180306,Mungou Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,180306,Mungou Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,180306,Mungou Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,180306,Mungou Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,180306,Mungou Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,180306,Mungou Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,180306,Mungou Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,180306,Mungou Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,180306,Mungou Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,180306,Mungou Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,180306,Mungou Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,180306,Mungou Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,180306,Mungou Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,ART Clinic,ART,70604,Munihu Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,70604,Munihu Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,70604,Munihu Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,70604,Munihu Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,70604,Munihu Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,70604,Munihu Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,70604,Munihu Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,70604,Munihu Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,70604,Munihu Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,70604,Munihu Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,70604,Munihu Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,70604,Munihu Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,70604,Munihu Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,ART/STI Clinic,,40203,Murray Barracks Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Child Health Clinic,,40203,Murray Barracks Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,40203,Murray Barracks Urban Clinic,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,40203,Murray Barracks Urban Clinic,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Health & Family Planning,,40203,Murray Barracks Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Minor Procedures,,40203,Murray Barracks Urban Clinic,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,40203,Murray Barracks Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Short-Stay Observation,,40203,Murray Barracks Urban Clinic,referring clinic,Y,,,,,,,Inpatient
+dept,,TB Clinic,,40203,Murray Barracks Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,20113,Murua Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,20113,Murua Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,20113,Murua Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,20113,Murua Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,20113,Murua Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,20113,Murua Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,110404,Musave Community Health Post,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,110404,Musave Community Health Post,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,110404,Musave Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,110404,Musave Community Health Post,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,110404,Musave Community Health Post,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,110404,Musave Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,ART Clinic,ART,120601,Mutzing Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,120601,Mutzing Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,120601,Mutzing Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,120601,Mutzing Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,120601,Mutzing Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,120601,Mutzing Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,120601,Mutzing Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,120601,Mutzing Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,120601,Mutzing Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,120601,Mutzing Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,120601,Mutzing Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,120601,Mutzing Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,120601,Mutzing Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Emergency,ER,140604,Naksimigel Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,140604,Naksimigel Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,140604,Naksimigel Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,140604,Naksimigel Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,140604,Naksimigel Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,140604,Naksimigel Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Antenatal/Postnatal Clinic,,170211,Namatanai District Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,ART Clinic,ART,170211,Namatanai District Hospital,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,170211,Namatanai District Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,170211,Namatanai District Hospital,referring clinic,Y,,,,,,,Emergency
+dept,,ICU,ICU,170211,Namatanai District Hospital,referring clinic,N,,,,,,,Intensive care
+dept,,Maternity (Labour & Birth),MAT,170211,Namatanai District Hospital,referring clinic,Y,,,,,,,Maternity
+dept,,Medical Ward,,170211,Namatanai District Hospital,referring clinic,Y,,,,,,,Inpatient
+dept,,Operating Theatre,,170211,Namatanai District Hospital,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,170211,Namatanai District Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,Paediatric Ward,PAEDS,170211,Namatanai District Hospital,referring clinic,Y,,,,,,,Inpatient
+dept,,Public Health Unit,,170211,Namatanai District Hospital,referring clinic,Y,,,,,,,Other
+dept,,Surgical Ward,,170211,Namatanai District Hospital,referring clinic,Y,,,,,,,Inpatient
+dept,,TB Clinic,TB,170211,Namatanai District Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,170211,Namatanai District Hospital,referring clinic,N,,,,,,,Inpatient
+dept,,Emergency,ER,180103,Napapar Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,180103,Napapar Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,180103,Napapar Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,180103,Napapar Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,180103,Napapar Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,180103,Napapar Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,140309,Naramko Community Health Post,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,140309,Naramko Community Health Post,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,140309,Naramko Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,140309,Naramko Community Health Post,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,140309,Naramko Community Health Post,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,140309,Naramko Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Bacto,,,Nari Kirakira,sampling site,N,,,,,,,
+dept,,Monitoring,,,Nari Kirakira,sampling site,N,,,,,,,
+dept,,Treatment Plant,,,Nari Kirakira,sampling site,N,,,,,,,
+dept,,Bacto,,,National Capital District Commission,sampling site,N,,,,,,,
+dept,,Monitoring,,,National Capital District Commission,sampling site,N,,,,,,,
+dept,,Treatment Plant,,,National Capital District Commission,sampling site,N,,,,,,,
+dept,,ART/STI Clinic,,190218,Navo Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Child Health Clinic,,190218,Navo Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,190218,Navo Urban Clinic,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,190218,Navo Urban Clinic,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Health & Family Planning,,190218,Navo Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Minor Procedures,,190218,Navo Urban Clinic,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,190218,Navo Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Short-Stay Observation,,190218,Navo Urban Clinic,referring clinic,Y,,,,,,,Inpatient
+dept,,TB Clinic,,190218,Navo Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Bacto,,,NCDC Flats (Gordons 05),sampling site,N,,,,,,,
+dept,,Monitoring,,,NCDC Flats (Gordons 05),sampling site,N,,,,,,,
+dept,,Treatment Plant,,,NCDC Flats (Gordons 05),sampling site,N,,,,,,,
+dept,,Emergency,ER,100302,Negabo Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,100302,Negabo Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,100302,Negabo Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,100302,Negabo Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,100302,Negabo Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,100302,Negabo Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,90514,Nengil Community Health Post,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,90514,Nengil Community Health Post,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,90514,Nengil Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,90514,Nengil Community Health Post,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,90514,Nengil Community Health Post,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,90514,Nengil Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,100404,Neragaima Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,100404,Neragaima Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,100404,Neragaima Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,100404,Neragaima Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,100404,Neragaima Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,100404,Neragaima Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Bacto,,,New Erima Primary School,sampling site,N,,,,,,,
+dept,,Monitoring,,,New Erima Primary School,sampling site,N,,,,,,,
+dept,,Treatment Plant,,,New Erima Primary School,sampling site,N,,,,,,,
+dept,,ART/STI Clinic,,90311,Newtown Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Child Health Clinic,,90311,Newtown Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,90311,Newtown Urban Clinic,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,90311,Newtown Urban Clinic,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Health & Family Planning,,90311,Newtown Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Minor Procedures,,90311,Newtown Urban Clinic,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,90311,Newtown Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Short-Stay Observation,,90311,Newtown Urban Clinic,referring clinic,Y,,,,,,,Inpatient
+dept,,TB Clinic,,90311,Newtown Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,100604,Nilguma Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,100604,Nilguma Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,100604,Nilguma Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,100604,Nilguma Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,100604,Nilguma Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,100604,Nilguma Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,50205,Nimoa Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,50205,Nimoa Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,50205,Nimoa Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,50205,Nimoa Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,50205,Nimoa Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,50205,Nimoa Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,ART Clinic,ART,10213,Ningerum Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,10213,Ningerum Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,10213,Ningerum Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,10213,Ningerum Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,10213,Ningerum Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,10213,Ningerum Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,10213,Ningerum Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,10213,Ningerum Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,10213,Ningerum Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,10213,Ningerum Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,10213,Ningerum Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,10213,Ningerum Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,10213,Ningerum Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Emergency,ER,150202,Ningil Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,150202,Ningil Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,150202,Ningil Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,150202,Ningil Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,150202,Ningil Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,150202,Ningil Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Antenatal/Postnatal Clinic,,70704,Nipa District Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,ART Clinic,ART,70704,Nipa District Hospital,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,70704,Nipa District Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,70704,Nipa District Hospital,referring clinic,Y,,,,,,,Emergency
+dept,,ICU,ICU,70704,Nipa District Hospital,referring clinic,N,,,,,,,Intensive care
+dept,,Maternity (Labour & Birth),MAT,70704,Nipa District Hospital,referring clinic,Y,,,,,,,Maternity
+dept,,Medical Ward,,70704,Nipa District Hospital,referring clinic,Y,,,,,,,Inpatient
+dept,,Operating Theatre,,70704,Nipa District Hospital,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,70704,Nipa District Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,Paediatric Ward,PAEDS,70704,Nipa District Hospital,referring clinic,Y,,,,,,,Inpatient
+dept,,Public Health Unit,,70704,Nipa District Hospital,referring clinic,Y,,,,,,,Other
+dept,,Surgical Ward,,70704,Nipa District Hospital,referring clinic,Y,,,,,,,Inpatient
+dept,,TB Clinic,TB,70704,Nipa District Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,70704,Nipa District Hospital,referring clinic,N,,,,,,,Inpatient
+dept,,ART Clinic,ART,200208,Nissan Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,200208,Nissan Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,200208,Nissan Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,200208,Nissan Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,200208,Nissan Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,200208,Nissan Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,200208,Nissan Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,200208,Nissan Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,200208,Nissan Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,200208,Nissan Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,200208,Nissan Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,200208,Nissan Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,200208,Nissan Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,ART Clinic,ART,10108,Nomad Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,10108,Nomad Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,10108,Nomad Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,10108,Nomad Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,10108,Nomad Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,10108,Nomad Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,10108,Nomad Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,10108,Nomad Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,10108,Nomad Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,10108,Nomad Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,10108,Nomad Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,10108,Nomad Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,10108,Nomad Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Emergency,ER,100303,Nomane Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,100303,Nomane Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,100303,Nomane Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,100303,Nomane Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,100303,Nomane Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,100303,Nomane Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,ART Clinic,ART,220602,Nondugl Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,220602,Nondugl Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,220602,Nondugl Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,220602,Nondugl Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,220602,Nondugl Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,220602,Nondugl Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,220602,Nondugl Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,220602,Nondugl Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,220602,Nondugl Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,220602,Nondugl Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,220602,Nondugl Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,220602,Nondugl Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,220602,Nondugl Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Antenatal/Postnatal Clinic,,180401,Nonga Base Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,ART/STI Clinic,,180401,Nonga Base Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,180401,Nonga Base Hospital,referring clinic,Y,,,,,,,Emergency
+dept,,Eye Clinic,,180401,Nonga Base Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,Gynaecology Ward,,180401,Nonga Base Hospital,referring clinic,Y,,,,,,,Inpatient
+dept,,ICU/HDU,,180401,Nonga Base Hospital,referring clinic,Y,,,,,,,Intensive care
+dept,,Inpatient Ward,IPD,180401,Nonga Base Hospital,referring clinic,N,,,,,,,Inpatient
+dept,,Maternity (Labour & Birth),,180401,Nonga Base Hospital,referring clinic,Y,,,,,,,Maternity
+dept,,Medical Ward,,180401,Nonga Base Hospital,referring clinic,Y,,,,,,,Inpatient
+dept,,Mental Health Unit,,180401,Nonga Base Hospital,referring clinic,Y,,,,,,,Other
+dept,,Operating Theatre,,180401,Nonga Base Hospital,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,180401,Nonga Base Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,Paediatric Ward,,180401,Nonga Base Hospital,referring clinic,Y,,,,,,,Inpatient
+dept,,Public Health Unit,,180401,Nonga Base Hospital,referring clinic,Y,,,,,,,Other
+dept,,Special Care Nursery,,180401,Nonga Base Hospital,referring clinic,Y,,,,,,,Intensive care
+dept,,Specialist Outpatient Clinics,,180401,Nonga Base Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,Surgical Ward,,180401,Nonga Base Hospital,referring clinic,Y,,,,,,,Inpatient
+dept,,TB Clinic,,180401,Nonga Base Hospital,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,220605,Norba Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,220605,Norba Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,220605,Norba Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,220605,Norba Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,220605,Norba Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,220605,Norba Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,ART/STI Clinic,,110203,North Goroka Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Child Health Clinic,,110203,North Goroka Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,110203,North Goroka Urban Clinic,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,110203,North Goroka Urban Clinic,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Health & Family Planning,,110203,North Goroka Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Minor Procedures,,110203,North Goroka Urban Clinic,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,110203,North Goroka Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Short-Stay Observation,,110203,North Goroka Urban Clinic,referring clinic,Y,,,,,,,Inpatient
+dept,,TB Clinic,,110203,North Goroka Urban Clinic,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency,ER,50111,Nube Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,50111,Nube Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,50111,Nube Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,50111,Nube Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,50111,Nube Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,50111,Nube Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,ART Clinic,ART,150205,Nuku Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,150205,Nuku Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,150205,Nuku Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,150205,Nuku Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,150205,Nuku Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,150205,Nuku Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,150205,Nuku Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,150205,Nuku Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,150205,Nuku Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,150205,Nuku Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,150205,Nuku Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,150205,Nuku Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,150205,Nuku Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Emergency,ER,90202,Nunga Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,90202,Nunga Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,90202,Nunga Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,90202,Nunga Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,90202,Nunga Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,90202,Nunga Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,140504,Nungwaia Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,140504,Nungwaia Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,140504,Nungwaia Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,140504,Nungwaia Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,140504,Nungwaia Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,140504,Nungwaia Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,110502,Nupuru Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,110502,Nupuru Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,110502,Nupuru Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,110502,Nupuru Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,110502,Nupuru Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,110502,Nupuru Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,180307,Nutuve Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,180307,Nutuve Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,180307,Nutuve Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,180307,Nutuve Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,180307,Nutuve Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,180307,Nutuve Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,10109,Obo Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,10109,Obo Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,10109,Obo Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,10109,Obo Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,10109,Obo Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,10109,Obo Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,110605,Obura Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,110605,Obura Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,110605,Obura Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,110605,Obura Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,110605,Obura Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,110605,Obura Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,120203,Ogeranang Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,120203,Ogeranang Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,120203,Ogeranang Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,120203,Ogeranang Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,120203,Ogeranang Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,120203,Ogeranang Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,90313,Oglebeng Community Health Post,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,90313,Oglebeng Community Health Post,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,90313,Oglebeng Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,90313,Oglebeng Community Health Post,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,90313,Oglebeng Community Health Post,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,90313,Oglebeng Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,ART Clinic,ART,110704,Okapa Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,110704,Okapa Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,110704,Okapa Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,110704,Okapa Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,110704,Okapa Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,110704,Okapa Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,110704,Okapa Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,110704,Okapa Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,110704,Okapa Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,110704,Okapa Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,110704,Okapa Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,110704,Okapa Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,110704,Okapa Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,ART Clinic,ART,150301,Oksapmin Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,150301,Oksapmin Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,150301,Oksapmin Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,150301,Oksapmin Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,150301,Oksapmin Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,150301,Oksapmin Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,150301,Oksapmin Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,150301,Oksapmin Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,150301,Oksapmin Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,150301,Oksapmin Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,150301,Oksapmin Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,150301,Oksapmin Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,150301,Oksapmin Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Emergency,ER,220403,Olna Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,220403,Olna Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,220403,Olna Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,220403,Olna Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,220403,Olna Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,220403,Olna Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,ART Clinic,ART,10214,Olsobip Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,10214,Olsobip Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,10214,Olsobip Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,10214,Olsobip Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,10214,Olsobip Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,10214,Olsobip Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,10214,Olsobip Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,10214,Olsobip Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,10214,Olsobip Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,10214,Olsobip Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,10214,Olsobip Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,10214,Olsobip Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,10214,Olsobip Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Emergency,ER,70208,Omai Community Health Post,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,70208,Omai Community Health Post,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,70208,Omai Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,70208,Omai Community Health Post,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,70208,Omai Community Health Post,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,70208,Omai Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,50306,Omarakana Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,50306,Omarakana Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,50306,Omarakana Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,50306,Omarakana Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,50306,Omarakana Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,50306,Omarakana Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,110606,Omaura Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,110606,Omaura Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,110606,Omaura Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,110606,Omaura Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,110606,Omaura Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,110606,Omaura Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,110402,Onamunga Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,110402,Onamunga Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,110402,Onamunga Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,110402,Onamunga Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,110402,Onamunga Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,110402,Onamunga Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,30203,Ononge Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,30203,Ononge Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,30203,Ononge Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,30203,Ononge Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,30203,Ononge Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,30203,Ononge Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,180104,Open Bay Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,180104,Open Bay Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,180104,Open Bay Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,180104,Open Bay Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,180104,Open Bay Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,180104,Open Bay Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,200110,Orami Community Health Post,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,200110,Orami Community Health Post,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,200110,Orami Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,200110,Orami Community Health Post,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,200110,Orami Community Health Post,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,200110,Orami Community Health Post,referring clinic,Y,,,,,,,Other
+dept,,Emergency,ER,200314,Oria Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,200314,Oria Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,200314,Oria Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),,200314,Oria Sub-Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Outpatients,OPD,200314,Oria Sub-Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,200314,Oria Sub-Health Centre,referring clinic,Y,,,,,,,Other
+dept,,ART Clinic,ART,60106,Oro Bay Health Centre,referring clinic,N,,,,,,,Outpatient
+dept,,ART/STI Clinic,HIV,60106,Oro Bay Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Emergency Department,ER,60106,Oro Bay Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,ICU,ICU,60106,Oro Bay Health Centre,referring clinic,N,,,,,,,Intensive care
+dept,,Inpatient Ward,,60106,Oro Bay Health Centre,referring clinic,Y,,,,,,,Inpatient
+dept,,Maternal Child Health,,60106,Oro Bay Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Maternity (Labour & Birth),MAT,60106,Oro Bay Health Centre,referring clinic,Y,,,,,,,Maternity
+dept,,Minor Procedures,,60106,Oro Bay Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Outpatients,OPD,60106,Oro Bay Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,Outreach,,60106,Oro Bay Health Centre,referring clinic,Y,,,,,,,Other
+dept,,Paediatric Ward,PAEDS,60106,Oro Bay Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,TB Clinic,TB,60106,Oro Bay Health Centre,referring clinic,Y,,,,,,,Outpatient
+dept,,TB Ward,TBW,60106,Oro Bay Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Emergency,ER,20208,Orokolo Sub-Health Centre,referring clinic,N,,,,,,,Emergency
+dept,,Inpatient Ward,IPD,20208,Orokolo Sub-Health Centre,referring clinic,N,,,,,,,Inpatient
+dept,,Maternal Child Health,,20208,Orokolo Sub-Health Centre,referring clinic,Y,,,,,,,Other

@@ -1,0 +1,4 @@
+standardName,regulationNumber,name,description,sortOrder,isMandatory
+WHO Guidelines for Drinking-water Quality (GDWQ),ISBN 978-92-4-012122-5,Microbial,Faecal-indicator bacteria -- WHO GDWQ health-based target: not detectable in any 100 mL sample,10,true
+WHO Guidelines for Drinking-water Quality (GDWQ),ISBN 978-92-4-012122-5,Physical/Operational,Field/operational parameters monitored routinely to verify treatment and disinfection effectiveness,20,true
+WHO Guidelines for Drinking-water Quality (GDWQ),ISBN 978-92-4-012122-5,Chemical,Health-based chemical guideline values (initial core set -- expandable),30,false

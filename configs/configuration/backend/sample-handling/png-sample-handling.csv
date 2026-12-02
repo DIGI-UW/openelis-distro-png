@@ -1,0 +1,29 @@
+testName,sampleType,storageCondition,storageConditionCustom,storageDuration,storageDurationUnit,stabilityNotes,protectFromLight,doNotFreeze,doNotRefrigerate,disposalMethod,disposalTimeframe,disposalUnit,specialInstructions
+Determine Syphilis TP,,,,,,,N,N,N,,,,"Validated specimen: Serum, plasma, whole blood (Determine Syphilis TP)"
+Impact RPR,,,,,,,N,N,N,,,,"Validated specimen: Blood products currently linked: Plasma, Serum – confirm against IFU"
+Remel Cryptococcus Antigen,,,,,,,N,N,N,,,,Validated specimen: Blood products currently linked: Serum – confirm against IFU
+Wampole ColorCard Streptozyme,,REFRIGERATED,,1,DAYS,Freeze if not tested within 24 h,N,N,N,AUTOCLAVE,,,"Validated specimen: Serum, plasma or fingerprick blood (Wampole IN-045D2-04)"
+EUROIMMUN Measles IgM,,,,,,,N,N,N,,,,"Validated specimen: Blood products currently linked: Plasma, Serum – confirm against IFU"
+EUROIMMUN Rubella IgM,,,,,,,N,N,N,,,,"Validated specimen: Blood products currently linked: Plasma, Serum – confirm against IFU"
+InBios JE Detect IgM,,,,,,,N,N,N,,,,Validated specimen: Serum; CSF diluted 1:2 (InBios JE Detect)
+InBios DENV IgM,,,,,,,N,N,N,,,,Validated specimen: Serum only (InBios 900106-07)
+HIV Serology,,,,,,,N,N,N,,,,"Validated specimen: Serum, plasma or whole blood (national HIV testing algorithm kits)"
+ProSpecT Rotavirus Group A Ag,,REFRIGERATED,,8,DAYS,Then −20 °C; no media or preservatives,N,N,N,AUTOCLAVE,,,
+StrongStep Cryptococcal Antigen,,REFRIGERATED,,3,DAYS,"Then ≤ −20 °C; whole blood 2–8 °C ≤ 2 days, do not freeze",N,N,N,AUTOCLAVE,,,"Validated specimen: Serum, plasma (EDTA/citrate/heparin), venous whole blood, CSF (StrongStep 502080)"
+Xpert HIV-1 Qual XC,,,,,,,N,N,N,,,,"Validated specimen: Venous or capillary EDTA whole blood, or DBS (Xpert HIV-1 Qual XC PI 302-3767)"
+Pluslife MTB Nucleic Acid Test Card,,REFRIGERATED,,5,days,"Raw sputum or tongue swab: room temperature up to 24 hours; 2–8 °C up to 5 days; −20 °C up to 6 months, not more than 5 freeze-thaw cycles. Transport at 2–8 °C before processing. Processed sample in Releasing Agent: 10–30 °C up to 5 hours; 2–8 °C up to 72 hours. Other storage and transport conditions were not evaluated.",N,N,N,BIOHAZARD,,,"Sputum: at least 1 mL in a sterile, leak-proof cup; caseous, purulent or mucoid quality; bloody sputum and saliva are not acceptable. Tongue swab: no tooth brushing, mouth rinsing, tobacco, food or liquids for 30 minutes before collection; swab the posterior tongue dorsum for at least 30 seconds; transport tube without preservation medium. Invalid result: repeat with leftover raw sputum or Releasing Agent-processed sample on a new Reaction Card."
+Malaria Blood Film Examination,,,,,,,N,N,N,,,,Validated specimen: Capillary (fingerprick) or EDTA venous whole blood – thick and thin films within 1 hour of EDTA collection
+BioFire Respiratory Panel 2.1plus,,REFRIGERATED,,3,DAYS,15–25 °C ≤ 4 h; ≤ −15 °C ≤ 30 days,N,N,N,AUTOCLAVE,,,NPS in ≤ 3 mL transport medium
+BIOCREDIT Malaria Ag Pf – pLDH/HRPII,,,,,,,N,N,N,,,,Validated specimen: Capillary (fingerprick) or EDTA venous whole blood (BIOCREDIT Malaria Ag Pf – pLDH/HRPII)
+QMAL Pan-Plasmodium PCR,,,,,,,N,N,N,,,,Validated specimen: EDTA whole blood or DBS (PNGIMR SOP)
+QMAL Plasmodium Species PCR,,,,,,,N,N,N,,,,Validated specimen: EDTA whole blood or DBS (PNGIMR SOP)
+BIOCREDIT Dengue NS1 Ag + Ab Duo – Rapigen,,,,,,,N,N,N,,,,"Validated specimen: Serum, plasma or whole blood (BIOCREDIT Dengue NS1 Ag + Ab Duo)"
+Xpert HIV-1 Viral Load XC,,REFRIGERATED,,7,DAYS,2–35 °C ≤ 24 h; frozen ≤ 6 weeks; ≤ 5 freeze–thaw cycles,N,N,N,AUTOCLAVE,,,"Validated specimen: EDTA or PPT plasma, minimum 1 mL (Xpert HIV-1 VL XC PI 302-4124) · EDTA/PPT plasma ≥ 1 mL"
+HIV Drug Resistance,,,,,,,N,N,N,,,,"Validated specimen: Blood products currently linked: DBS, Plasma, Whole Blood – confirm against IFU"
+BioFire Global Fever Panel,,,,,,,N,N,N,,,,Validated specimen: EDTA whole blood 0.2 mL (BioFire Global Fever DFA2-PRT-0026)
+CDC DENV-1-4 rRT-PCR,,FROZEN,,0,,Separate and freeze at −20 °C within 2 h; long term −70 °C; ship on dry ice,N,N,N,AUTOCLAVE,,,"Validated specimen: Serum (red top / SST) or sodium citrate plasma, acute phase days 1–7 (CDC KK0129)"
+Dengue 3NC PCR,,,,,,,N,N,N,,,,"Validated specimen: Blood products currently linked: Serum, Whole Blood – confirm against IFU"
+Dengue 3NC PCR Serotyping,,,,,,,N,N,N,,,,"Validated specimen: Blood products currently linked: Serum, Whole Blood – confirm against IFU"
+Rubella RT-PCR,,,,,,,N,N,N,,,,"Validated specimen: Blood products currently linked: Plasma, Whole Blood – confirm against IFU"
+Bioline Cholera Ag O1/O139,,,,,,Test fresh stool within 2 hours of collection,N,N,N,,,,Validated specimen: fresh stool – solid about 50 mg by swab or liquid 300 µL by dropper (Bioline Cholera Ag O1/O139 REF 44FK30)
+GenoType MTBDRsl VER 2.0,,REFRIGERATED,,3,days,Specimen: 2–8 °C in a sterile plastic container until decontamination; transport at 2–8 °C within 1–2 days; not older than 3 days at decontamination. Decontaminated sediment in phosphate buffer: 2–8 °C up to 7 days before DNA extraction. Cultured material: process without delay. Amplicons: −20 °C to +8 °C.,N,N,N,BIOHAZARD,,,NALC-NaOH-decontaminated sputum (smear-positive or smear-negative) or cultured isolate (solid or liquid medium). Pellet resuspended in no more than 1–1.5 mL phosphate buffer. Other specimen types are not validated. Handle at Biosafety Level 2 or higher.

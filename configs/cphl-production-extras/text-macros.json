@@ -1,0 +1,463 @@
+[
+ {
+  "code": ".amr-esbl",
+  "expansionText": "Extended-spectrum beta-lactamase (ESBL) production detected (double-disc synergy test positive). Antibiotic results are reported as tested.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-esbl-neg",
+  "expansionText": "ESBL confirmation test negative.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-ampc",
+  "expansionText": "Possible AmpC beta-lactamase production (cefoxitin resistant, ESBL confirmation negative). Antibiotic results are reported as tested.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-cpe",
+  "expansionText": "Carbapenemase production detected (carbapenem inactivation method positive). Isolate referred to the reference laboratory for confirmation. Infection prevention and control notified.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-cpe-scr",
+  "expansionText": "Reduced susceptibility to carbapenems. Carbapenemase testing in progress; further report to follow.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-crab",
+  "expansionText": "Carbapenem-resistant Acinetobacter baumannii complex (CRAB). Infection prevention and control notified.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-crpa",
+  "expansionText": "Carbapenem-resistant Pseudomonas aeruginosa (CRPA). Infection prevention and control notified.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-mrsa",
+  "expansionText": "Methicillin-resistant Staphylococcus aureus (MRSA): cefoxitin screen resistant. Resistant to all beta-lactam antibiotics except agents with specific anti-MRSA activity. Infection prevention and control notified.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-mssa",
+  "expansionText": "Methicillin-susceptible Staphylococcus aureus (MSSA): cefoxitin screen susceptible.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-mrcons",
+  "expansionText": "Methicillin-resistant coagulase-negative staphylococcus: cefoxitin screen resistant.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-dtest",
+  "expansionText": "Inducible clindamycin resistance detected (D-test positive). Report clindamycin as resistant.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-vre",
+  "expansionText": "Vancomycin-resistant enterococcus (VRE). Infection prevention and control notified.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-hlar",
+  "expansionText": "High-level aminoglycoside resistance detected: gentamicin will not act synergistically with a penicillin or glycopeptide.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-visa",
+  "expansionText": "Reduced susceptibility to vancomycin. Isolate referred to the reference laboratory for confirmation; vancomycin result to follow.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-blac",
+  "expansionText": "Beta-lactamase positive: resistant to ampicillin and amoxicillin.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-blnar",
+  "expansionText": "Beta-lactamase negative, ampicillin-resistant Haemophilus influenzae (BLNAR).",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-pnsp",
+  "expansionText": "Penicillin non-susceptible Streptococcus pneumoniae (oxacillin screen positive). Penicillin and cefotaxime/ceftriaxone MICs to follow; meningitis breakpoints applied.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-col",
+  "expansionText": "Colistin resistance detected. Isolate referred to the reference laboratory for confirmation.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-mdr",
+  "expansionText": "Multidrug-resistant organism (MDR): not susceptible to at least one agent in three or more antimicrobial categories.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-xdr",
+  "expansionText": "Extensively drug-resistant organism (XDR): susceptible to agents in two or fewer antimicrobial categories. Infection prevention and control notified.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-intr",
+  "expansionText": "This organism is naturally (intrinsically) resistant to {antibiotic}; it has not been tested.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-rest",
+  "expansionText": "Further antibiotic results are available on request from the laboratory.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".amr-ref",
+  "expansionText": "Isolate referred to {laboratory} for confirmation / further testing. Report to follow.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".mic-01",
+  "expansionText": "Organisms seen. Result telephoned to {name} at {time} and read back.",
+  "category": "GRAM_STAIN",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".mic-02",
+  "expansionText": "Many squamous epithelial cells present: the specimen consists mainly of saliva and may not reflect lower respiratory tract infection. A repeat specimen is requested.",
+  "category": "GRAM_STAIN",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".mic-03",
+  "expansionText": "No growth after 48 hours.",
+  "category": "CULTURE",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE",
+   "MICROBIOLOGY_CULTURE_READING"
+  ],
+  "active": true
+ },
+ {
+  "code": ".mic-04",
+  "expansionText": "Mixed growth of three or more organisms, suggestive of contamination. A repeat, correctly collected specimen is requested if clinically indicated.",
+  "category": "CULTURE",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE",
+   "MICROBIOLOGY_CULTURE_READING"
+  ],
+  "active": true
+ },
+ {
+  "code": ".mic-05",
+  "expansionText": "Normal {site} flora only. No pathogens isolated.",
+  "category": "CULTURE",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE",
+   "MICROBIOLOGY_CULTURE_READING"
+  ],
+  "active": true
+ },
+ {
+  "code": ".mic-06",
+  "expansionText": "No growth after 5 days of incubation.",
+  "category": "CULTURE",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE",
+   "MICROBIOLOGY_CULTURE_READING"
+  ],
+  "active": true
+ },
+ {
+  "code": ".mic-07",
+  "expansionText": "Coagulase-negative staphylococcus (or other skin organism) in one set only; likely contaminant. Susceptibility available on request.",
+  "category": "CULTURE",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE",
+   "MICROBIOLOGY_CULTURE_READING"
+  ],
+  "active": true
+ },
+ {
+  "code": ".mic-08",
+  "expansionText": "No ova, cysts or parasites seen. Intermittent shedding is common; three specimens on separate days are recommended if symptoms persist.",
+  "category": "REPORTING",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".mic-09",
+  "expansionText": "Encapsulated yeasts seen, consistent with Cryptococcus. Cryptococcal antigen test recommended.",
+  "category": "ORGANISMS",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".tb-09",
+  "expansionText": "MPT64 antigen detected: M. tuberculosis complex.",
+  "category": "ORGANISMS",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".tb-10",
+  "expansionText": "MPT64 antigen not detected: non-tuberculous mycobacterium likely; identification to follow.",
+  "category": "ORGANISMS",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".tb-11",
+  "expansionText": "No mycobacteria isolated after 42 days of incubation.",
+  "category": "CULTURE",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE",
+   "MICROBIOLOGY_CULTURE_READING"
+  ],
+  "active": true
+ },
+ {
+  "code": ".tb-12",
+  "expansionText": "Culture contaminated; mycobacteria cannot be excluded. A repeat specimen is requested.",
+  "category": "CULTURE",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE",
+   "MICROBIOLOGY_CULTURE_READING"
+  ],
+  "active": true
+ },
+ {
+  "code": ".tb-13",
+  "expansionText": "Resistant at the WHO critical concentration. TB programme notified.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".tb-17",
+  "expansionText": "Specimen referred to the Queensland Mycobacterium Reference Laboratory. Report to follow.",
+  "category": "REPORTING",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".tb-18",
+  "expansionText": "This isolate has been referred to the Queensland Mycobacterium Reference Laboratory for further testing.",
+  "category": "REPORTING",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".tb-19",
+  "expansionText": "Acid-fast organisms grown on culture were not confirmed as Mycobacterium tuberculosis complex.",
+  "category": "CULTURE",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE",
+   "MICROBIOLOGY_CULTURE_READING"
+  ],
+  "active": true
+ },
+ {
+  "code": ".tb-20",
+  "expansionText": "Culture contaminated with non-acid-fast organisms. A repeat specimen is requested.",
+  "category": "CULTURE",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE",
+   "MICROBIOLOGY_CULTURE_READING"
+  ],
+  "active": true
+ },
+ {
+  "code": ".tb-21",
+  "expansionText": "Insufficient specimen received to perform culture. A repeat specimen is requested.",
+  "category": "CULTURE",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE",
+   "MICROBIOLOGY_CULTURE_READING"
+  ],
+  "active": true
+ },
+ {
+  "code": ".tb-26",
+  "expansionText": "Additional testing was performed on another isolate from this patient (laboratory number {laboratory number}).",
+  "category": "REPORTING",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".tb-29",
+  "expansionText": "This specimen was received more than 7 days after collection. Recovery of mycobacteria may be compromised by this delay.",
+  "category": "CULTURE",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE",
+   "MICROBIOLOGY_CULTURE_READING"
+  ],
+  "active": true
+ },
+ {
+  "code": ".tb-33",
+  "expansionText": "Rifampicin-resistant TB (RR-TB).",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".tb-34",
+  "expansionText": "Isoniazid-resistant, rifampicin-susceptible TB (Hr-TB).",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".tb-35",
+  "expansionText": "Multidrug-resistant TB (MDR-TB): resistant to at least rifampicin and isoniazid.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".tb-36",
+  "expansionText": "Pre-extensively drug-resistant TB (pre-XDR-TB): MDR/RR-TB with resistance to a fluoroquinolone (levofloxacin and/or moxifloxacin).",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".tb-37",
+  "expansionText": "Extensively drug-resistant TB (XDR-TB): MDR/RR-TB with resistance to a fluoroquinolone and to at least one of bedaquiline or linezolid.",
+  "category": "AST",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ },
+ {
+  "code": ".tb-22",
+  "expansionText": "No further testing will be performed on this isolate.",
+  "category": "REPORTING",
+  "contexts": [
+   "MICROBIOLOGY_CASE_NOTE"
+  ],
+  "active": true
+ }
+]

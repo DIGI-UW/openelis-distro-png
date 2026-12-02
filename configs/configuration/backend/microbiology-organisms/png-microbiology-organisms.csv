@@ -1,0 +1,2378 @@
+source,code,displayName,whonetCode,organism_group,gramStain
+WHONET,sdf,Abiotrophia defectiva,sdf,Abiotrophia [ABI],Gram-positive
+WHONET,abi,Abiotrophia sp.,abi,Abiotrophia [ABI],Gram-positive
+WHONET,abs,Absidia sp.,abs,Absidia [ABS],Fungus
+WHONET,acn,Acanthamoeba sp.,acn,Acanthamoeba [ACN],Parasite
+WHONET,avb,Acetivibrio sp.,avb,Acetivibrio [AVB],Parasite
+WHONET,ace,Acetobacterium sp.,ace,Acetobacterium [ACE],Parasite
+WHONET,acp,Acholeplasma sp.,acp,Acholeplasma [ACP],Bacterium
+WHONET,ade,Achromobacter denitrificans,ade,Achromobacter [ACH],Gram-negative
+WHONET,api,Achromobacter piechaudii (Alcaligenes piechaudii),api,Achromobacter [ACH],Gram-negative
+WHONET,ach,Achromobacter sp.,ach,Achromobacter [ACH],Gram-negative
+WHONET,axy,Achromobacter xylosoxidans ss. xylosoxidans (Alcaligenes xylosoxidans),axy,Achromobacter [ACH],Gram-negative
+WHONET,afb,Acid fast bacilli,afb,Acid fast bacilli [afb],Mycobacterium
+WHONET,afe,Acidaminococcus fermentans,afe,Acidaminococcus [ACD],Parasite
+WHONET,acd,Acidaminococcus sp.,acd,Acidaminococcus [ACD],Parasite
+WHONET,adf,Acidovorax delafieldii,adf,Acidovorax [ACX],Gram-negative
+WHONET,afc,Acidovorax facilis,afc,Acidovorax [ACX],Gram-negative
+WHONET,acx,Acidovorax sp.,acx,Acidovorax [ACX],Gram-negative
+WHONET,atm,Acidovorax temperans,atm,Acidovorax [ACX],Gram-negative
+WHONET,aan,Acinetobacter anitratus,aan,Acinetobacter [AC-],Gram-negative
+WHONET,aba,Acinetobacter baumannii,aba,Acinetobacter [AC-],Gram-negative
+WHONET,aby,Acinetobacter baylyi,aby,Acinetobacter [AC-],Gram-negative
+WHONET,acz,Acinetobacter bereziniae,acz,Acinetobacter [AC-],Gram-negative
+WHONET,aca,Acinetobacter calcoaceticus,aca,Acinetobacter [AC-],Gram-negative
+WHONET,abx,Acinetobacter calcoaceticus-baumannii complex,abx,Acinetobacter [AC-],Gram-negative
+WHONET,adi,Acinetobacter dijkshoorniae,adi,Acinetobacter [AC-],Gram-negative
+WHONET,acg,Acinetobacter guillouiae,acg,Acinetobacter [AC-],Gram-negative
+WHONET,aha,Acinetobacter haemolyticus,aha,Acinetobacter [AC-],Gram-negative
+WHONET,ajo,Acinetobacter johnsonii,ajo,Acinetobacter [AC-],Gram-negative
+WHONET,aju,Acinetobacter junii,aju,Acinetobacter [AC-],Gram-negative
+WHONET,anl,Acinetobacter lactucae,anl,Acinetobacter [AC-],Gram-negative
+WHONET,alw,Acinetobacter lwoffii,alw,Acinetobacter [AC-],Gram-negative
+WHONET,ano,Acinetobacter nosocomialis,ano,Acinetobacter [AC-],Gram-negative
+WHONET,apa,Acinetobacter parvus,apa,Acinetobacter [AC-],Gram-negative
+WHONET,apt,Acinetobacter pittii,apt,Acinetobacter [AC-],Gram-negative
+WHONET,aro,Acinetobacter radioresistens,aro,Acinetobacter [AC-],Gram-negative
+WHONET,asd,Acinetobacter schindleri,asd,Acinetobacter [AC-],Gram-negative
+WHONET,ase,Acinetobacter seifertti,ase,Acinetobacter [AC-],Gram-negative
+WHONET,ac-,Acinetobacter sp.,ac-,Acinetobacter [AC-],Gram-negative
+WHONET,aug,Acinetobacter ursingii,aug,Acinetobacter [AC-],Gram-negative
+WHONET,acr,Acremonium sp.,acr,Acremonium [ACR],Fungus
+WHONET,aeq,Actinobacillus equuli,aeq,Actinobacillus [ACB],Gram-negative
+WHONET,ali,Actinobacillus lignieresii,ali,Actinobacillus [ACB],Gram-negative
+WHONET,apl,Actinobacillus pleuropneumoniae,apl,Actinobacillus [ACB],Gram-negative
+WHONET,ats,Actinobacillus seminis,ats,Actinobacillus [ACB],Gram-negative
+WHONET,acb,Actinobacillus sp.,acb,Actinobacillus [ACB],Gram-negative
+WHONET,asu,Actinobacillus suis,asu,Actinobacillus [ACB],Gram-negative
+WHONET,aur,Actinobacillus ureae,aur,Actinobacillus [ACB],Gram-negative
+WHONET,aam,Actinobaculum sp.,aam,Actinobaculum [AAM],Bacterium
+WHONET,ati,Actinobaculum suis,ati,Actinobaculum [AAM],Bacterium
+WHONET,amu,Actinomadura madurae,amu,Actinomadura [ACM],Gram-positive
+WHONET,acm,Actinomadura sp.,acm,Actinomadura [ACM],Gram-positive
+WHONET,abe,Actinomyces bernardiae,abe,Actinomyces [ACT],Parasite
+WHONET,abo,Actinomyces bovis,abo,Actinomyces [ACT],Parasite
+WHONET,agg,Actinomyces georgiae,agg,Actinomyces [ACT],Parasite
+WHONET,age,Actinomyces gerencseriae,age,Actinomyces [ACT],Parasite
+WHONET,ais,Actinomyces israelii,ais,Actinomyces [ACT],Parasite
+WHONET,ame,Actinomyces meyeri,ame,Actinomyces [ACT],Parasite
+WHONET,ane,Actinomyces naeslundii,ane,Actinomyces [ACT],Parasite
+WHONET,aat,Actinomyces neuii ss. anitratus,aat,Actinomyces [ACT],Parasite
+WHONET,anu,Actinomyces neuii ss. neuii,anu,Actinomyces [ACT],Parasite
+WHONET,aod,Actinomyces odontolyticus,aod,Actinomyces [ACT],Parasite
+WHONET,act,Actinomyces sp.,act,Actinomyces [ACT],Parasite
+WHONET,atc,Actinomyces turicensis,atc,Actinomyces [ACT],Gram-positive
+WHONET,avs,Actinomyces viscosus,avs,Actinomyces [ACT],Parasite
+WHONET,adv,Adenovirus,adv,Adenovirus [adv],Virus
+WHONET,aes,Aerococcus sanguinicola,aes,Aerococcus [AEC],Gram-positive
+WHONET,aec,Aerococcus sp.,aec,Aerococcus [AEC],Gram-positive
+WHONET,aun,Aerococcus urinae,aun,Aerococcus [AEC],Gram-positive
+WHONET,avi,Aerococcus viridans,avi,Aerococcus [AEC],Gram-positive
+WHONET,avh,Aerococcus viridans var. homari,avh,Aerococcus [AEC],Gram-positive
+WHONET,acv,Aeromonas caviae,acv,Aeromonas [AER],Gram-negative
+WHONET,adh,Aeromonas dhakensis,adh,Aeromonas [AER],Gram-negative
+WHONET,atr,Aeromonas enteropelogenes (Aeromonas trota),atr,Aeromonas [AER],Gram-negative
+WHONET,aeu,Aeromonas eucrenophila,aeu,Aeromonas [AER],Gram-negative
+WHONET,aeh,Aeromonas hydrophila,aeh,Aeromonas [AER],Gram-negative
+WHONET,aja,Aeromonas jandaei,aja,Aeromonas [AER],Gram-negative
+WHONET,amd,Aeromonas media,amd,Aeromonas [AER],Gram-negative
+WHONET,apn,Aeromonas punctata,apn,Aeromonas [AER],Gram-negative
+WHONET,asa,Aeromonas salmonicida,asa,Aeromonas [AER],Gram-negative
+WHONET,ash,Aeromonas schubertii,ash,Aeromonas [AER],Gram-negative
+WHONET,aso,Aeromonas sobria,aso,Aeromonas [AER],Gram-negative
+WHONET,aer,Aeromonas sp.,aer,Aeromonas [AER],Gram-negative
+WHONET,ave,Aeromonas veronii,ave,Aeromonas [AER],Gram-negative
+WHONET,asb,Aeromonas veronii biovar sobria,asb,Aeromonas [AER],Gram-negative
+WHONET,avv,Aeromonas veronii biovar veronii,avv,Aeromonas [AER],Gram-negative
+WHONET,afo,Afipia broomeae,afo,Afipia [AFI],Gram-negative
+WHONET,afd,Afipia clevelandensis,afd,Afipia [AFI],Gram-negative
+WHONET,apf,Afipia felis,apf,Afipia [AFI],Gram-negative
+WHONET,afi,Afipia sp.,afi,Afipia [AFI],Gram-negative
+WHONET,adu,Agchylostoma duodenale (Ancylostoma duodenale),adu,Agchylostoma [AGC],Parasite
+WHONET,hac,Aggregatibacter actinomycetemcomitans (Haemophilus actinomycetemcomitans),hac,Aggregatibacter [AGT],Gram-negative
+WHONET,hap,Aggregatibacter aphrophilus (Haemophilus aphrophilus),hap,Aggregatibacter [AGT],Gram-negative
+WHONET,hse,Aggregatibacter segnis (Haemophilus segnis),hse,Aggregatibacter [AGT],Gram-negative
+WHONET,agt,Aggregatibacter sp.,agt,Aggregatibacter [AGT],Gram-negative
+WHONET,agr,Agrobacterium sp.,agr,Agrobacterium [AGR],Gram-negative
+WHONET,ajc,Ajellomyces capsulatus,ajc,Ajellomyces [AJE],Fungus
+WHONET,cpr,Ajellomyces crescens,cpr,Ajellomyces [AJE],Fungus
+WHONET,aje,Ajellomyces sp.,aje,Ajellomyces [AJE],Fungus
+WHONET,afa,Alcaligenes faecalis (odorans),afa,Alcaligenes [ALC],Gram-negative
+WHONET,alc,Alcaligenes sp.,alc,Alcaligenes [ALC],Gram-negative
+WHONET,ail,Aliivibrio salmonicida,ail,Aliivibrio [AII],Gram-negative
+WHONET,aii,Aliivibrio sp.,aii,Aliivibrio [AII],Gram-negative
+WHONET,bpu,Alistipes putredinis (Bacteroides putredinis),bpu,Alistipes [ALI],Parasite
+WHONET,aoi,Alloiococcus otitis,aoi,Alloiococcus [ALO],Gram-positive
+WHONET,alo,Alloiococcus sp.,alo,Alloiococcus [ALO],Gram-positive
+WHONET,aal,Alternaria alternata,aal,Alternaria [ALT],Fungus
+WHONET,alt,Alternaria sp.,alt,Alternaria [ALT],Fungus
+WHONET,alm,Alteromonas sp.,alm,Alteromonas [ALM],Gram-negative
+WHONET,aly,Alysiella sp.,aly,Alysiella [ALY],Gram-negative
+WHONET,anc,Anaerobic Gram negative cocci,anc,Anaerobic Gram negative cocci [anc],Parasite
+WHONET,anb,Anaerobic Gram negative coccobacilli,anb,Anaerobic Gram negative coccobacilli [anb],Parasite
+WHONET,an-,Anaerobic Gram negative organisms,an-,Anaerobic Gram negative organisms [an-],Parasite
+WHONET,anr,Anaerobic Gram negative rods,anr,Anaerobic Gram negative rods [anr],Parasite
+WHONET,apc,Anaerobic Gram positive cocci,apc,Anaerobic Gram positive cocci [apc],Parasite
+WHONET,apb,Anaerobic Gram positive coccobacilli,apb,Anaerobic Gram positive coccobacilli [apb],Parasite
+WHONET,an+,Anaerobic Gram positive organisms,an+,Anaerobic Gram positive organisms [an+],Parasite
+WHONET,apr,Anaerobic Gram positive rods,apr,Anaerobic Gram positive rods [apr],Parasite
+WHONET,avc,Anaerobic Gram variable cocci,avc,Anaerobic Gram variable cocci [avc],Parasite
+WHONET,agb,Anaerobic Gram variable coccobacilli,agb,Anaerobic Gram variable coccobacilli [agb],Parasite
+WHONET,avr,Anaerobic Gram variable rods,avr,Anaerobic Gram variable rods [avr],Parasite
+WHONET,ana,Anaerobic organisms,ana,Anaerobic organisms [ana],Parasite
+WHONET,ans,Anaerobic streptococci,ans,Anaerobic streptococci [ans],Parasite
+WHONET,anp,Anaerobiospirillum sp.,anp,Anaerobiospirillum [ANP],Parasite
+WHONET,asn,Anaerobiospirillum succiniciproducens,asn,Anaerobiospirillum [ANP],Parasite
+WHONET,aad,Anaerococcus degeneri,aad,Anaerococcus [ANC],Parasite
+WHONET,phy,Anaerococcus hydrogenalis (Peptostreptococcus hydrogenalis),phy,Anaerococcus [ANC],Parasite
+WHONET,plt,Anaerococcus lactolyticus,plt,Anaerococcus [ANC],Parasite
+WHONET,ppp,Anaerococcus prevotii,ppp,Anaerococcus [ANC],Parasite
+WHONET,nrc,Anaerococcus sp.,nrc,Anaerococcus [ANC],Parasite
+WHONET,pte,Anaerococcus tetradius (Peptostreptococcus tetradius),pte,Anaerococcus [ANC],Parasite
+WHONET,pva,Anaerococcus vaginalis (Peptostreptococcus vaginalis),pva,Anaerococcus [ANC],Parasite
+WHONET,afr,Anaerorhabdus furcosa,afr,Anaerorhabdus [ARH],Parasite
+WHONET,arh,Anaerorhabdus sp.,arh,Anaerorhabdus [ARH],Parasite
+WHONET,anv,Anaerovibrio sp.,anv,Anaerovibrio [ANV],Parasite
+WHONET,amc,Anaplasma centrale,amc,Anaplasma [ANA],Gram-negative
+WHONET,ama,Anaplasma marginale,ama,Anaplasma [ANA],Gram-negative
+WHONET,apm,Anaplasma mesaeterum,apm,Anaplasma [ANA],Gram-negative
+WHONET,apo,Anaplasma ovis,apo,Anaplasma [ANA],Gram-negative
+WHONET,aap,Anaplasma phagocytophilum,aap,Anaplasma [ANA],Gram-negative
+WHONET,aas,Anaplasma sp.,aas,Anaplasma [ANA],Gram-negative
+WHONET,abr,Ancylostoma braziliense,abr,Ancylostoma [ANY],Parasite
+WHONET,acu,Ancylostoma caninum,acu,Ancylostoma [ANY],Parasite
+WHONET,any,Ancylostoma sp.,any,Ancylostoma [ANY],Parasite
+WHONET,acs,Angiostrongylus cantonensis,acs,Angiostrongylus [ANG],Parasite
+WHONET,aco,Angiostrongylus costaricensis,aco,Angiostrongylus [ANG],Parasite
+WHONET,ang,Angiostrongylus sp.,ang,Angiostrongylus [ANG],Parasite
+WHONET,ank,Anisakis sp.,ank,Anisakis [ANK],Parasite
+WHONET,afn,Aphanoascus fulvescens,afn,Aphanoascus [APH],Fungus
+WHONET,aph,Aphanoascus sp.,aph,Aphanoascus [APH],Fungus
+WHONET,aim,Apiotrichum montevideense,aim,Apiotrichum [AIT],Fungus
+WHONET,ait,Apiotrichum sp.,ait,Apiotrichum [AIT],Fungus
+WHONET,ahe,Arcanobacterium haemolyticum,ahe,Arcanobacterium [ARB],Gram-positive
+WHONET,arb,Arcanobacterium sp.,arb,Arcanobacterium [ARB],Gram-positive
+WHONET,abu,Arcobacter butzleri,abu,Arcobacter [ARC],Gram-negative
+WHONET,acy,Arcobacter cryaerophilus,acy,Arcobacter [ARC],Gram-negative
+WHONET,ant,Arcobacter nitrofigilis,ant,Arcobacter [ARC],Gram-negative
+WHONET,ask,Arcobacter skirrowii,ask,Arcobacter [ARC],Gram-negative
+WHONET,arc,Arcobacter sp.,arc,Arcobacter [ARC],Gram-negative
+WHONET,arr,Arthrinium sp.,arr,Arthrinium [ARR],Fungus
+WHONET,atb,Arthrobacter sp.,atb,Arthrobacter [ATB],Gram-positive
+WHONET,abl,Arthroderma borellii,abl,Arthroderma [ARD],Fungus
+WHONET,agu,Arthroderma grubyi,agu,Arthroderma [ARD],Fungus
+WHONET,agy,Arthroderma gypseum,agy,Arthroderma [ARD],Fungus
+WHONET,ape,Arthroderma persicolor,ape,Arthroderma [ARD],Fungus
+WHONET,ard,Arthroderma sp.,ard,Arthroderma [ARD],Fungus
+WHONET,aka,Arthrographis kalrae,aka,Arthrographis [ART],Fungus
+WHONET,art,Arthrographis sp.,art,Arthrographis [ART],Fungus
+WHONET,arx,Arxiozyma sp.,arx,Arxiozyma [ARX],Fungus
+WHONET,cig,Asaccharospora irregularis,cig,Asaccharospora [ASA],Parasite
+WHONET,alu,Ascaris lumbricoides,alu,Ascaris [ASC],Parasite
+WHONET,asc,Ascaris sp.,asc,Ascaris [ASC],Parasite
+WHONET,acl,Aspergillus clavatus,acl,Aspergillus [ASP],Fungus
+WHONET,afs,Aspergillus fischerianus,afs,Aspergillus [ASP],Fungus
+WHONET,afv,Aspergillus flavipes,afv,Aspergillus [ASP],Fungus
+WHONET,afl,Aspergillus flavus,afl,Aspergillus [ASP],Fungus
+WHONET,afu,Aspergillus fumigatus,afu,Aspergillus [ASP],Fungus
+WHONET,afp,Aspergillus fumigatus var. phialiseptus,afp,Aspergillus [ASP],Fungus
+WHONET,agl,Aspergillus glaucus complex,agl,Aspergillus [ASP],Fungus
+WHONET,and,Aspergillus nidulans,and,Aspergillus [ASP],Fungus
+WHONET,ani,Aspergillus niger,ani,Aspergillus [ASP],Fungus
+WHONET,ars,Aspergillus restrictus,ars,Aspergillus [ASP],Fungus
+WHONET,asp,Aspergillus sp.,asp,Aspergillus [ASP],Fungus
+WHONET,asy,Aspergillus sydowii,asy,Aspergillus [ASP],Fungus
+WHONET,ate,Aspergillus terreus,ate,Aspergillus [ASP],Fungus
+WHONET,avl,Aspergillus versicolor,avl,Aspergillus [ASP],Fungus
+WHONET,asv,Astrovirus,asv,Astrovirus [asv],Virus
+WHONET,lmi,Atopobium minutum (Lactobacillus minutus),lmi,Atopobium [ATO],Parasite
+WHONET,apv,Atopobium parvulum,apv,Atopobium [ATO],Parasite
+WHONET,arm,Atopobium rimae,arm,Atopobium [ATO],Parasite
+WHONET,ato,Atopobium sp.,ato,Atopobium [ATO],Parasite
+WHONET,aub,Aureobacterium sp.,aub,Aureobacterium [AUB],Gram-positive
+WHONET,apu,Aureobasidium pullulans (H. dematioides),apu,Aureobasidium [AUS],Fungus
+WHONET,are,Aureobasidium sp.,are,Aureobasidium [AUS],Fungus
+WHONET,pav,Avibacterium avium (Pasteurella avium),pav,Avibacterium [AVA],Gram-negative
+WHONET,pgl,Avibacterium gallinarum,pgl,Avibacterium [AVA],Gram-negative
+WHONET,hpg,Avibacterium paragallinarum,hpg,Avibacterium [AVA],Gram-negative
+WHONET,ava,Avibacterium sp.,ava,Avibacterium [AVA],Gram-negative
+WHONET,pvo,Avibacterium volantium (Pasteurella volantium),pvo,Avibacterium [AVA],Gram-negative
+WHONET,rfa,Azospirillum brasilense (Roseomonas fauriae),rfa,Azospirillum [AZO],Gram-negative
+WHONET,bkv,BK virus,bkv,BK virus [bkv],Virus
+WHONET,bbb,Babesia bigemina,bbb,Babesia [BBS],Parasite
+WHONET,bbo,Babesia bovis,bbo,Babesia [BBS],Parasite
+WHONET,bbd,Babesia divergens,bbd,Babesia [BBS],Parasite
+WHONET,bbs,Babesia sp.,bbs,Babesia [BBS],Parasite
+WHONET,ban,Bacillus anthracis,ban,Bacillus [BCS],Gram-positive
+WHONET,bce,Bacillus cereus,bce,Bacillus [BCS],Gram-positive
+WHONET,bci,Bacillus circulans,bci,Bacillus [BCS],Gram-positive
+WHONET,bcg,Bacillus coagulans,bcg,Bacillus [BCS],Gram-positive
+WHONET,bfi,Bacillus firmus,bfi,Bacillus [BCS],Gram-positive
+WHONET,bln,Bacillus lentus,bln,Bacillus [BCS],Gram-positive
+WHONET,bli,Bacillus licheniformis,bli,Bacillus [BCS],Gram-positive
+WHONET,bmg,Bacillus megaterium,bmg,Bacillus [BCS],Gram-positive
+WHONET,bmy,Bacillus mycoides,bmy,Bacillus [BCS],Gram-positive
+WHONET,bpm,Bacillus pumilus,bpm,Bacillus [BCS],Gram-positive
+WHONET,bcs,Bacillus sp.,bcs,Bacillus [BCS],Gram-positive
+WHONET,bsl,Bacillus subtilis,bsl,Bacillus [BCS],Gram-positive
+WHONET,btu,Bacillus thuringiensis,btu,Bacillus [BCS],Gram-positive
+WHONET,bcc,Bacteroides caccae,bcc,Bacteroides [BAC],Parasite
+WHONET,bco,Bacteroides coagulans,bco,Bacteroides [BAC],Parasite
+WHONET,beg,Bacteroides eggerthii,beg,Bacteroides [BAC],Parasite
+WHONET,bfr,Bacteroides fragilis,bfr,Bacteroides [BAC],Parasite
+WHONET,bfg,Bacteroides fragilis group,bfg,Bacteroides [BAC],Parasite
+WHONET,btn,Bacteroides nordii,btn,Bacteroides [BAC],Parasite
+WHONET,bov,Bacteroides ovatus,bov,Bacteroides [BAC],Parasite
+WHONET,bte,Bacteroides pyogenes (Bacteroides tectum),bte,Bacteroides [BAC],Parasite
+WHONET,bac,Bacteroides sp.,bac,Bacteroides [BAC],Parasite
+WHONET,bst,Bacteroides stercoris,bst,Bacteroides [BAC],Parasite
+WHONET,bth,Bacteroides thetaiotaomicron,bth,Bacteroides [BAC],Parasite
+WHONET,bun,Bacteroides uniformis,bun,Bacteroides [BAC],Parasite
+WHONET,bcl,Balantidium coli,bcl,Balantidium [BAT],Parasite
+WHONET,bat,Balantidium sp.,bat,Balantidium [BAT],Parasite
+WHONET,bba,Bartonella bacilliformis,bba,Bartonella [BAR],Gram-negative
+WHONET,bez,Bartonella elizabethae,bez,Bartonella [BAR],Gram-negative
+WHONET,bhe,Bartonella henselae,bhe,Bartonella [BAR],Gram-negative
+WHONET,bqu,Bartonella quintana,bqu,Bartonella [BAR],Gram-negative
+WHONET,bar,Bartonella sp.,bar,Bartonella [BAR],Gram-negative
+WHONET,bvi,Bartonella vinsonii,bvi,Bartonella [BAR],Gram-negative
+WHONET,bra,Basidiobolus ranarum,bra,Basidiobolus [BAS],Fungus
+WHONET,bas,Basidiobolus sp.,bas,Basidiobolus [BAS],Fungus
+WHONET,bea,Beauveria sp.,bea,Beauveria [BEA],Fungus
+WHONET,nde,Bergeriella denitrificans (Neisseria denitrificans),nde,Bergeriella [BGE],Gram-negative
+WHONET,ber,Bergeyella sp.,ber,Bergeyella [BER],Gram-negative
+WHONET,wzo,Bergeyella zoohelcum (Weeksella zoohelcum),wzo,Bergeyella [BER],Gram-negative
+WHONET,ptr,Bibersteinia trehalosi (Pasteurella trehalosi),ptr,Bibersteinia [BIB],Gram-negative
+WHONET,bad,Bifidobacterium adolescentis,bad,Bifidobacterium [BIF],Parasite
+WHONET,bbf,Bifidobacterium bifidum,bbf,Bifidobacterium [BIF],Parasite
+WHONET,bbv,Bifidobacterium breve,bbv,Bifidobacterium [BIF],Parasite
+WHONET,bct,Bifidobacterium catenulatum,bct,Bifidobacterium [BIF],Parasite
+WHONET,bcr,Bifidobacterium coryneforme,bcr,Bifidobacterium [BIF],Parasite
+WHONET,bdn,Bifidobacterium dentium,bdn,Bifidobacterium [BIF],Parasite
+WHONET,blo,Bifidobacterium longum,blo,Bifidobacterium [BIF],Parasite
+WHONET,bin,Bifidobacterium longum infantis (Bifidobacterium infantis),bin,Bifidobacterium [BIF],Parasite
+WHONET,bmn,Bifidobacterium magnum,bmn,Bifidobacterium [BIF],Parasite
+WHONET,bps,Bifidobacterium pseudolongum,bps,Bifidobacterium [BIF],Parasite
+WHONET,bif,Bifidobacterium sp.,bif,Bifidobacterium [BIF],Parasite
+WHONET,bil,Bilophila sp.,bil,Bilophila [BIL],Parasite
+WHONET,bwa,Bilophila wadsworthia,bwa,Bilophila [BIL],Parasite
+WHONET,bip,Bipolaris sp.,bip,Bipolaris [BIP],Fungus
+WHONET,fdi,Bisifusarium dimerum (Fusarium dimerum),fdi,Bisifusarium [BIS],Fungus
+WHONET,bho,Blastocystis hominis,bho,Blastocystis [BLS],Parasite
+WHONET,bls,Blastocystis sp.,bls,Blastocystis [BLS],Fungus
+WHONET,bdr,Blastomyces dermatitidis,bdr,Blastomyces [BLA],Fungus
+WHONET,bla,Blastomyces sp.,bla,Blastomyces [BLA],Fungus
+WHONET,bsz,Blastoschizomyces sp.,bsz,Blastoschizomyces [BSZ],Fungus
+WHONET,rha,Blautia hansenii (Ruminococcus hansenii),rha,Blautia [BLT],Parasite
+WHONET,rpr,Blautia producta (Ruminococcus productus),rpr,Blautia [BLT],Parasite
+WHONET,bav,Bordetella avium,bav,Bordetella [BD-],Gram-negative
+WHONET,bbr,Bordetella bronchiseptica,bbr,Bordetella [BD-],Gram-negative
+WHONET,bhz,Bordetella hinzii,bhz,Bordetella [BD-],Gram-negative
+WHONET,bhm,Bordetella holmesii,bhm,Bordetella [BD-],Gram-negative
+WHONET,bpa,Bordetella parapertussis,bpa,Bordetella [BD-],Gram-negative
+WHONET,bpe,Bordetella pertussis,bpe,Bordetella [BD-],Gram-negative
+WHONET,bd-,Bordetella sp.,bd-,Bordetella [BD-],Gram-negative
+WHONET,e26,Bordetella-like species,e26,Bordetella [BD-],Gram-negative
+WHONET,baf,Borrelia afzelii,baf,Borrelia [BOL],Bacterium
+WHONET,boa,Borrelia anserina,boa,Borrelia [BOL],Bacterium
+WHONET,bbu,Borrelia burgdorferi,bbu,Borrelia [BOL],Bacterium
+WHONET,bdu,Borrelia duttonii,bdu,Borrelia [BOL],Bacterium
+WHONET,bga,Borrelia garinii,bga,Borrelia [BOL],Bacterium
+WHONET,bhr,Borrelia hermsii,bhr,Borrelia [BOL],Bacterium
+WHONET,bpk,Borrelia parkeri,bpk,Borrelia [BOL],Bacterium
+WHONET,brc,Borrelia recurrentis,brc,Borrelia [BOL],Bacterium
+WHONET,bol,Borrelia sp.,bol,Borrelia [BOL],Bacterium
+WHONET,bos,Borrelia suilla,bos,Borrelia [BOL],Bacterium
+WHONET,btr,Borrelia turicatae,btr,Borrelia [BOL],Bacterium
+WHONET,seu,Brachyspira,seu,Brachyspira [BRS],Parasite
+WHONET,baa,Brachyspira aalborgi,baa,Brachyspira [BRS],Bacterium
+WHONET,brl,Brachyspira alvinipulli,brl,Brachyspira [BRS],Bacterium
+WHONET,brh,Brachyspira hyodysenteriae,brh,Brachyspira [BRS],Bacterium
+WHONET,bri,Brachyspira intermedia,bri,Brachyspira [BRS],Bacterium
+WHONET,byp,Brachyspira pilosicoli,byp,Brachyspira [BRS],Bacterium
+WHONET,brs,Brachyspira sp.,brs,Brachyspira [BRS],Bacterium
+WHONET,bbe,Brevibacillus brevis,bbe,Brevibacillus [BRI],Gram-positive
+WHONET,blt,Brevibacillus laterosporus,blt,Brevibacillus [BRI],Gram-positive
+WHONET,bvc,Brevibacterium casei,bvc,Brevibacterium [BRE],Gram-positive
+WHONET,bep,Brevibacterium epidermidis,bep,Brevibacterium [BRE],Gram-positive
+WHONET,bmb,Brevibacterium mcbrellneri,bmb,Brevibacterium [BRE],Gram-positive
+WHONET,bre,Brevibacterium sp.,bre,Brevibacterium [BRE],Gram-positive
+WHONET,pdi,Brevundimonas diminuta (Pseudomonas diminuta),pdi,Brevundimonas [BRV],Gram-negative
+WHONET,brv,Brevundimonas sp.,brv,Brevundimonas [BRV],Gram-negative
+WHONET,pve,Brevundimonas vesicularis (Pseudomonas vesicularis),pve,Brevundimonas [BRV],Gram-negative
+WHONET,bro,Brochothrix sp.,bro,Brochothrix [BRO],Gram-positive
+WHONET,bmt,Brucella melitensis,bmt,Brucella [BR-],Gram-negative
+WHONET,bab,Brucella melitensis biovar abortus,bab,Brucella [BR-],Gram-negative
+WHONET,bcn,Brucella melitensis biovar canis,bcn,Brucella [BR-],Gram-negative
+WHONET,boi,Brucella melitensis biovar ovis,boi,Brucella [BR-],Gram-negative
+WHONET,bsu,Brucella melitensis biovar suis,bsu,Brucella [BR-],Gram-negative
+WHONET,br-,Brucella sp.,br-,Brucella [BR-],Gram-negative
+WHONET,bml,Brugia malayi,bml,Brugia [BRG],Parasite
+WHONET,brg,Brugia sp.,brg,Brugia [BRG],Parasite
+WHONET,bti,Brugia timori,bti,Brugia [BRG],Parasite
+WHONET,baq,Budvicia aquatica,baq,Enterobacteriaceae [EBC],Gram-negative
+WHONET,bud,Budvicia sp.,bud,Enterobacteriaceae [EBC],Gram-negative
+WHONET,bam,Burkholderia ambifaria (genomovar VII),bam,Burkholderia [BUK],Gram-negative
+WHONET,bah,Burkholderia anthina (genomovar VIII),bah,Burkholderia [BUK],Gram-negative
+WHONET,bnc,Burkholderia cenocepacia (genomovar III),bnc,Burkholderia [BUK],Gram-negative
+WHONET,pce,Burkholderia cepacia (Pseudomonas cepacia),pce,Burkholderia [BUK],Gram-negative
+WHONET,bcx,Burkholderia cepacia complex,bcx,Burkholderia [BUK],Gram-negative
+WHONET,bdo,Burkholderia dolosa (genomovar VI),bdo,Burkholderia [BUK],Gram-negative
+WHONET,bgl,Burkholderia gladioli,bgl,Burkholderia [BUK],Gram-negative
+WHONET,bma,Burkholderia mallei,bma,Burkholderia [BUK],Gram-negative
+WHONET,bmu,Burkholderia multivorans (genomovar II),bmu,Burkholderia [BUK],Gram-negative
+WHONET,ppm,Burkholderia pseudomallei,ppm,Burkholderia [BUK],Gram-negative
+WHONET,bpy,Burkholderia pyrrocinia (genomovar IX),bpy,Burkholderia [BUK],Gram-negative
+WHONET,buk,Burkholderia sp.,buk,Burkholderia [BUK],Gram-negative
+WHONET,btb,Burkholderia stabilis (genomovar IV),btb,Burkholderia [BUK],Gram-negative
+WHONET,bub,Burkholderia ubonensis (genomovar X),bub,Burkholderia [BUK],Gram-negative
+WHONET,bvt,Burkholderia vietnamiensis (genomovar V),bvt,Burkholderia [BUK],Gram-negative
+WHONET,c63,Buttiauxella ferragutiae,c63,Buttiauxella [BUA],Gram-negative
+WHONET,c64,Buttiauxella gaviniae,c64,Buttiauxella [BUA],Gram-negative
+WHONET,c59,Buttiauxella noackiae,c59,Buttiauxella [BUA],Gram-negative
+WHONET,bua,Buttiauxella sp.,bua,Enterobacteriaceae [EBC],Gram-negative
+WHONET,but,Butyrivibrio sp.,but,Butyrivibrio [BUT],Parasite
+WHONET,cf1,CDC Coryneform Group F-1,cf1,CDC Coryneform Group F-1 [cf1],Gram-positive
+WHONET,cg2,CDC Coryneform Group G-2,cg2,CDC Coryneform Group G-2 [cg2],Gram-positive
+WHONET,ci1,CDC Coryneform Group I-1,ci1,CDC Coryneform Group I-1 [ci1],Gram-positive
+WHONET,e4a,CDC EF-4a,e4a,CDC EF-4a [e4a],Gram-negative
+WHONET,e4b,CDC EF-4b,e4b,CDC EF-4b [e4b],Gram-negative
+WHONET,eo3,CDC EO-3,eo3,CDC EO-3 [eo3],Gram-negative
+WHONET,c58,CDC Enteric Group 58,c58,CDC Enteric Group 58 [c58],Gram-negative
+WHONET,c60,CDC Enteric Group 60,c60,CDC Enteric Group 60 [c60],Gram-negative
+WHONET,c68,CDC Enteric Group 68,c68,CDC Enteric Group 68 [c68],Gram-negative
+WHONET,c69,CDC Enteric Group 69,c69,CDC Enteric Group 69 [c69],Gram-negative
+WHONET,4c2,CDC IVc-2,4c2,CDC IVc-2 [4c2],Gram-negative
+WHONET,cvb,CDC Vb-3,cvb,Pseudomonas [PS-],Gram-negative
+WHONET,chp,Calodium hepaticum,chp,Calodium [CAL],Parasite
+WHONET,cmb,Calymmatobacterium sp.,cmb,Calymmatobacterium [CMB],Gram-negative
+WHONET,cco,Campylobacter coli,cco,Campylobacter [CAM],Gram-negative
+WHONET,ccn,Campylobacter concisus,ccn,Campylobacter [CAM],Parasite
+WHONET,ccu,Campylobacter curvus,ccu,Campylobacter [CAM],Parasite
+WHONET,cfe,Campylobacter fetus ss. fetus,cfe,Campylobacter [CAM],Gram-negative
+WHONET,cfv,Campylobacter fetus ss. venerealis,cfv,Campylobacter [CAM],Gram-negative
+WHONET,bgr,Campylobacter gracilis (Bacteroides gracilis),bgr,Campylobacter [CAM],Parasite
+WHONET,chy,Campylobacter hyointestinalis,chy,Campylobacter [CAM],Gram-negative
+WHONET,cj1,Campylobacter jejuni biotype 1,cj1,Campylobacter [CAM],Gram-negative
+WHONET,cj2,Campylobacter jejuni biotype 2,cj2,Campylobacter [CAM],Gram-negative
+WHONET,cjd,Campylobacter jejuni ss. doylei,cjd,Campylobacter [CAM],Gram-negative
+WHONET,caj,Campylobacter jejuni ss. jejuni,caj,Campylobacter [CAM],Gram-negative
+WHONET,clr,Campylobacter lari,clr,Campylobacter [CAM],Gram-negative
+WHONET,cmu,Campylobacter mucosalis,cmu,Campylobacter [CAM],Gram-negative
+WHONET,cre,Campylobacter rectus,cre,Campylobacter [CAM],Parasite
+WHONET,csh,Campylobacter showae,csh,Campylobacter [CAM],Parasite
+WHONET,cam,Campylobacter sp.,cam,Campylobacter [CAM],Gram-negative
+WHONET,cbb,Campylobacter sputorum ss. bubulus,cbb,Campylobacter [CAM],Gram-negative
+WHONET,csp,Campylobacter sputorum ss. sputorum,csp,Campylobacter [CAM],Parasite
+WHONET,cup,Campylobacter upsaliensis,cup,Campylobacter [CAM],Gram-negative
+WHONET,bur,Campylobacter ureolyticus (Bacteroides ureolyticus),bur,Campylobacter [CAM],Parasite
+WHONET,cfn,Candida africana,cfn,Candida [CAN],Fungus
+WHONET,cal,Candida albicans,cal,Candida [CAN],Fungus
+WHONET,cax,Candida albicans complex,cax,Candida [CAN],Fungus
+WHONET,crs,Candida auris,crs,Candida [CAN],Fungus
+WHONET,kii,Candida blankii,kii,Candida [CAN],Fungus
+WHONET,cui,Candida bracarensis,cui,Candida [CAN],Fungus
+WHONET,col,Candida colliculosa,col,Candida [CAN],Fungus
+WHONET,cdu,Candida dubliniensis,cdu,Candida [CAN],Fungus
+WHONET,cdh,Candida duobushaemulonii,cdh,Candida [CAN],Fungus
+WHONET,yzb,Candida fermentati,yzb,Candida [CAN],Fungus
+WHONET,cgl,Candida glabrata,cgl,Candida [CAN],Fungus
+WHONET,cgx,Candida glabrata complex,cgx,Candida [CAN],Fungus
+WHONET,thx,Candida haemulonii complex,thx,Candida [CAN],Fungus
+WHONET,tha,Candida haemulonis,tha,Candida [CAN],Fungus
+WHONET,tin,Candida inconspicua (Torulopsis inconspicua),tin,Candida [CAN],Fungus
+WHONET,cin,Candida intermedia,cin,Candida [CAN],Fungus
+WHONET,cps,Candida kefyr,cps,Candida [CAN],Fungus
+WHONET,clm,Candida lambica,clm,Candida [CAN],Fungus
+WHONET,cmn,Candida magnoliae,cmn,Candida [CAN],Fungus
+WHONET,cta,Candida metapsilosis,cta,Candida [CAN],Fungus
+WHONET,cnr,Candida nivariensis,cnr,Candida [CAN],Fungus
+WHONET,cth,Candida orthopsilosis,cth,Candida [CAN],Fungus
+WHONET,mio,Candida palmioleophila,mio,Candida [CAN],Fungus
+WHONET,cpa,Candida parapsilosis,cpa,Candida [CAN],Fungus
+WHONET,cpx,Candida parapsilosis complex,cpx,Candida [CAN],Fungus
+WHONET,crp,Candida pararugosa,crp,Candida [CAN],Fungus
+WHONET,ths,Candida pseudohaemulonii,ths,Candida [CAN],Fungus
+WHONET,sak,Candida sake,sak,Candida [CAN],Fungus
+WHONET,can,Candida sp.,can,Candida [CAN],Fungus
+WHONET,csl,Candida stellatoidea,csl,Candida [CAN],Fungus
+WHONET,ctr,Candida tropicalis,ctr,Candida [CAN],Fungus
+WHONET,cvn,Candida vini,cvn,Candida [CAN],Fungus
+WHONET,cvw,Candida viswanathii,cvw,Candida [CAN],Fungus
+WHONET,cze,Candida zeylanoides,cze,Candida [CAN],Fungus
+WHONET,cxa,"Candida, not albicans",cxa,Candida [CAN],Fungus
+WHONET,hpn,Candidatus Hepatobacter penaei,hpn,Candidatus [HEP],Gram-negative
+WHONET,hep,Candidatus Hepatobacter sp.,hep,Candidatus [HEP],Gram-negative
+WHONET,xcl,Candidatus Xenohaliotis californiensis,xcl,Candidatus [XEN],Gram-negative
+WHONET,xen,Candidatus Xenohaliotis sp.,xen,Candidatus [XEN],Gram-negative
+WHONET,czy,Candidozyma sp.,czy,Candidozyma [CZY],Fungus
+WHONET,cph,Capillaria philippinensis,cph,Capillaria [CAI],Parasite
+WHONET,cai,Capillaria sp.,cai,Capillaria [CAI],Parasite
+WHONET,ccm,Capnocytophaga canimorsus,ccm,Capnocytophaga [CAP],Gram-negative
+WHONET,ccy,Capnocytophaga cynodegmi,ccy,Capnocytophaga [CAP],Gram-negative
+WHONET,cgi,Capnocytophaga gingivalis,cgi,Capnocytophaga [CAP],Gram-negative
+WHONET,cgn,Capnocytophaga granulosa,cgn,Capnocytophaga [CAP],Gram-negative
+WHONET,chc,Capnocytophaga haemolytica,chc,Capnocytophaga [CAP],Gram-negative
+WHONET,boc,Capnocytophaga ochracea (Bacteroides ochraceus),boc,Capnocytophaga [CAP],Gram-negative
+WHONET,cap,Capnocytophaga sp.,cap,Capnocytophaga [CAP],Gram-negative
+WHONET,cas,Capnocytophaga sputigena,cas,Capnocytophaga [CAP],Gram-negative
+WHONET,cho,Cardiobacterium hominis,cho,Cardiobacterium [CAR],Gram-negative
+WHONET,car,Cardiobacterium sp.,car,Cardiobacterium [CAR],Gram-negative
+WHONET,cbm,Carnobacterium maltaromaticum,cbm,Carnobacterium [ARN],Gram-positive
+WHONET,arn,Carnobacterium sp.,arn,Carnobacterium [ARN],Gram-positive
+WHONET,cay,Caryophanon sp.,cay,Caryophanon [CAY],Gram-positive
+WHONET,cmo,Catonella morbi,cmo,Catonella [CAT],Parasite
+WHONET,cat,Catonella sp.,cat,Catonella [CAT],Parasite
+WHONET,cda,Cedecea davisae,cda,Enterobacteriaceae [EBC],Gram-negative
+WHONET,cle,Cedecea lapagei,cle,Enterobacteriaceae [EBC],Gram-negative
+WHONET,cnt,Cedecea neteri,cnt,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ced,Cedecea sp.,ced,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ce3,Cedecea sp. 3,ce3,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ce5,Cedecea sp. 5,ce5,Enterobacteriaceae [EBC],Gram-negative
+WHONET,cel,Cellulomonas sp.,cel,Cellulomonas [CEL],Gram-positive
+WHONET,cce,Cellulosimicrobium cellulans (Cellulomonas cellulans),cce,Cellulosimicrobium [CEM],Gram-positive
+WHONET,cem,Cellulosimicrobium sp.,cem,Cellulosimicrobium [CEM],Gram-positive
+WHONET,cpo,Centipeda periodontii,cpo,Centipeda [CEN],Parasite
+WHONET,cen,Centipeda sp.,cen,Centipeda [CEN],Parasite
+WHONET,ces,Cestode,ces,Cestode [ces],Parasite
+WHONET,ceo,Cetobacterium somerae,ceo,Cetobacterium [CET],Gram-negative
+WHONET,cet,Cetobacterium sp.,cet,Cetobacterium [CET],Gram-negative
+WHONET,cha,Chaetomium sp.,cha,Chaetomium [CHA],Fungus
+WHONET,cky,Chikungunya virus,cky,Chikungunya virus [cky],Virus
+WHONET,cme,Chilomastix mesnili,cme,Chilomastix [CHX],Parasite
+WHONET,chx,Chilomastix sp.,chx,Chilomastix [CHX],Parasite
+WHONET,chl,Chlamydia sp.,chl,Chlamydia [CHL],Gram-negative
+WHONET,cht,Chlamydia trachomatis,cht,Chlamydia [CHL],Gram-negative
+WHONET,cya,Chlamydophila abortus,cya,Chlamydophila [CHD],Gram-negative
+WHONET,cfl,Chlamydophila felis,cfl,Chlamydophila [CHD],Gram-negative
+WHONET,cpm,Chlamydophila pecorum,cpm,Chlamydophila [CHD],Gram-negative
+WHONET,cpn,Chlamydophila pneumoniae (Chlamydia pneumoniae),cpn,Chlamydophila [CHD],Gram-negative
+WHONET,cpt,Chlamydophila psittaci,cpt,Chlamydophila [CHD],Gram-negative
+WHONET,chd,Chlamydophila sp.,chd,Chlamydophila [CHD],Gram-negative
+WHONET,chm,Chromobacterium sp.,chm,Chromobacterium [CHM],Gram-negative
+WHONET,cvi,Chromobacterium violaceum,cvi,Chromobacterium [CHM],Gram-negative
+WHONET,crt,Chryseobacterium arthrosphaerae,crt,Chryseobacterium [CHB],Gram-negative
+WHONET,fgl,Chryseobacterium gleum (Flavobacterium gleum),fgl,Chryseobacterium [CHB],Gram-negative
+WHONET,fin,Chryseobacterium indologenes (Flavobacterium indologenes),fin,Chryseobacterium [CHB],Gram-negative
+WHONET,chb,Chryseobacterium sp.,chb,Chryseobacterium [CHB],Gram-negative
+WHONET,chr,Chryseomonas sp.,chr,Chryseomonas [CHR],Gram-negative
+WHONET,ccr,Chrysosporium parvum var. crescens,ccr,Chrysosporium [CHS],Fungus
+WHONET,chs,Chrysosporium sp.,chs,Chrysosporium [CHS],Fungus
+WHONET,cmx,Cimex (bed bugs) sp.,cmx,Cimex [CMX],Other
+WHONET,cir,Circinella sp.,cir,Circinella [CIR],Fungus
+WHONET,cml,Citrobacter amalonaticus,cml,Enterobacteriaceae [EBC],Gram-negative
+WHONET,cix,Citrobacter amalonaticus group,cix,Enterobacteriaceae [EBC],Gram-negative
+WHONET,cbk,Citrobacter braakii,cbk,Enterobacteriaceae [EBC],Gram-negative
+WHONET,cdl,Citrobacter diversus-levinea,cdl,Enterobacteriaceae [EBC],Gram-negative
+WHONET,cfa,Citrobacter farmeri,cfa,Enterobacteriaceae [EBC],Gram-negative
+WHONET,cfr,Citrobacter freundii,cfr,Enterobacteriaceae [EBC],Gram-negative
+WHONET,c10,Citrobacter gillenii,c10,Enterobacteriaceae [EBC],Gram-negative
+WHONET,cdi,Citrobacter koseri (Citrobacter diversus),cdi,Enterobacteriaceae [EBC],Gram-negative
+WHONET,c11,Citrobacter murliniae,c11,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ci9,Citrobacter rodentium,ci9,Enterobacteriaceae [EBC],Gram-negative
+WHONET,csk,Citrobacter sedlakii,csk,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ci-,Citrobacter sp.,ci-,Enterobacteriaceae [EBC],Gram-negative
+WHONET,cwe,Citrobacter werkmanii,cwe,Enterobacteriaceae [EBC],Gram-negative
+WHONET,cyo,Citrobacter youngae,cyo,Enterobacteriaceae [EBC],Gram-negative
+WHONET,cdn,Cittotaenia denticulata,cdn,Cittotaenia [CTO],Parasite
+WHONET,cto,Cittotaenia sp.,cto,Cittotaenia [CTO],Parasite
+WHONET,cbn,Cladophialophora bantiana,cbn,Cladophialophora [CLD],Fungus
+WHONET,cbp,Cladophialophora boppii,cbp,Cladophialophora [CLD],Fungus
+WHONET,crr,Cladophialophora carrionii,crr,Cladophialophora [CLD],Fungus
+WHONET,cde,Cladophialophora devriesii,cde,Cladophialophora [CLD],Fungus
+WHONET,xem,Cladophialophora emmonsii (Xylohypha emmonsii),xem,Cladophialophora [CLD],Fungus
+WHONET,cld,Cladophialophora sp.,cld,Cladophialophora [CLD],Fungus
+WHONET,cla,Cladosporium sp.,cla,Cladosporium [CLA],Fungus
+WHONET,cmg,Clavibacter michiganensis michiganensis,cmg,Clavibacter [CLV],Gram-positive
+WHONET,clv,Clavibacter sp.,clv,Clavibacter [CLV],Gram-positive
+WHONET,clu,Clavispora lusitaniae (Candida lusitaniae),clu,Clavispora [CVS],Fungus
+WHONET,cvs,Clavispora sp.,cvs,Clavispora [CVS],Fungus
+WHONET,csi,Clonorchis sinensis,csi,Clonorchis [CLC],Parasite
+WHONET,clc,Clonorchis sp.,clc,Clonorchis [CLC],Parasite
+WHONET,cdf,Clostridioides difficile,cdf,Clostridioides [CLS],Parasite
+WHONET,cd-,"Clostridioides difficile, toxin-nonproducing",cd-,Clostridioides [CLS],Parasite
+WHONET,cd+,"Clostridioides difficile, toxin-producing",cd+,Clostridioides [CLS],Parasite
+WHONET,cls,Clostridioides sp.,cls,Clostridioides [CLS],Parasite
+WHONET,cab,Clostridium acetobutylicum,cab,Clostridium [CLO],Parasite
+WHONET,cav,Clostridium aminovalericum,cav,Clostridium [CLO],Parasite
+WHONET,cag,Clostridium argentinense,cag,Clostridium [CLO],Parasite
+WHONET,cba,Clostridium baratii,cba,Clostridium [CLO],Parasite
+WHONET,cbe,Clostridium beijerinckii,cbe,Clostridium [CLO],Parasite
+WHONET,cbi,Clostridium bifermentans,cbi,Clostridium [CLO],Parasite
+WHONET,cbo,Clostridium botulinum,cbo,Clostridium [CLO],Parasite
+WHONET,cbu,Clostridium butyricum,cbu,Clostridium [CLO],Parasite
+WHONET,ccd,Clostridium cadaveris,ccd,Clostridium [CLO],Parasite
+WHONET,cca,Clostridium carnis,cca,Clostridium [CLO],Parasite
+WHONET,cch,Clostridium chauvoei,cch,Clostridium [CLO],Parasite
+WHONET,ccl,Clostridium clostridioforme (Clostridium clostridiiforme),ccl,Clostridium [CLO],Parasite
+WHONET,ccc,Clostridium cochlearium,ccc,Clostridium [CLO],Parasite
+WHONET,cdc,Clostridium colinum,cdc,Clostridium [CLO],Parasite
+WHONET,cfx,Clostridium fallax,cfx,Clostridium [CLO],Parasite
+WHONET,cgh,Clostridium ghoni,cgh,Clostridium [CLO],Parasite
+WHONET,cgc,Clostridium glycolicum,cgc,Clostridium [CLO],Parasite
+WHONET,che,Clostridium haemolyticum,che,Clostridium [CLO],Parasite
+WHONET,chf,Clostridium hastiforme,chf,Clostridium [CLO],Parasite
+WHONET,chi,Clostridium histolyticum,chi,Clostridium [CLO],Parasite
+WHONET,cid,Clostridium indolis,cid,Clostridium [CLO],Parasite
+WHONET,cic,Clostridium innocuum,cic,Clostridium [CLO],Parasite
+WHONET,cma,Clostridium malenominatum,cma,Clostridium [CLO],Parasite
+WHONET,cnx,Clostridium nexile,cnx,Clostridium [CLO],Parasite
+WHONET,cno,Clostridium novyi,cno,Clostridium [CLO],Parasite
+WHONET,cna,Clostridium novyi type A,cna,Clostridium [CLO],Parasite
+WHONET,cnb,Clostridium novyi type B,cnb,Clostridium [CLO],Parasite
+WHONET,cou,Clostridium oroticum,cou,Clostridium [CLO],Parasite
+WHONET,cpp,Clostridium paraputrificum,cpp,Clostridium [CLO],Parasite
+WHONET,cpe,Clostridium perfringens,cpe,Clostridium [CLO],Parasite
+WHONET,cpf,Clostridium piliforme,cpf,Clostridium [CLO],Parasite
+WHONET,clf,Clostridium putrefaciens,clf,Clostridium [CLO],Parasite
+WHONET,cpu,Clostridium putrificum,cpu,Clostridium [CLO],Parasite
+WHONET,cra,Clostridium ramosum,cra,Clostridium [CLO],Parasite
+WHONET,cau,Clostridium sardiniense,cau,Clostridium [CLO],Parasite
+WHONET,csa,Clostridium sartagoforme (Clostridium sartagoformum),csa,Clostridium [CLO],Parasite
+WHONET,csc,Clostridium scatologenes,csc,Clostridium [CLO],Parasite
+WHONET,cse,Clostridium septicum,cse,Clostridium [CLO],Parasite
+WHONET,cso,Clostridium sordellii,cso,Clostridium [CLO],Parasite
+WHONET,clo,Clostridium sp.,clo,Clostridium [CLO],Parasite
+WHONET,csn,Clostridium sphenoides,csn,Clostridium [CLO],Parasite
+WHONET,csg,Clostridium sporogenes,csg,Clostridium [CLO],Parasite
+WHONET,css,Clostridium sporosphaeroides,css,Clostridium [CLO],Parasite
+WHONET,csu,Clostridium subterminale,csu,Clostridium [CLO],Parasite
+WHONET,csy,Clostridium symbiosum,csy,Clostridium [CLO],Parasite
+WHONET,ctt,Clostridium tertium,ctt,Clostridium [CLO],Parasite
+WHONET,cte,Clostridium tetani,cte,Clostridium [CLO],Parasite
+WHONET,cim,Coccidioides immitis,cim,Coccidioides [COC],Fungus
+WHONET,coc,Coccidioides sp.,coc,Coccidioides [COC],Fungus
+WHONET,eaf,Collinsella aerofaciens,eaf,Collinsella [COL],Parasite
+WHONET,com,Comamonas sp.,com,Comamonas [COM],Gram-negative
+WHONET,ctg,Comamonas terrigena,ctg,Comamonas [COM],Gram-negative
+WHONET,cts,Comamonas testosteroni,cts,Comamonas [COM],Gram-negative
+WHONET,cbc,Conidiobolus coronatus,cbc,Conidiobolus [COD],Fungus
+WHONET,cod,Conidiobolus sp.,cod,Conidiobolus [COD],Fungus
+WHONET,lho,Coniochaeta hoffmannii (Lecythophora hoffmannii),lho,Coniochaeta [CON],Fungus
+WHONET,lmu,Coniochaeta mutabilis (Lecythophora mutabilis),lmu,Coniochaeta [CON],Fungus
+WHONET,cot,Contracaecum sp.,cot,Contracaecum [COT],Parasite
+WHONET,cpc,Coprococcus sp.,cpc,Coprococcus [CPC],Gram-positive
+WHONET,cov,Coronavirus,cov,Coronavirus [cov],Virus
+WHONET,cao,Corynebacterium accolens,cao,Corynebacterium [COR],Gram-positive
+WHONET,caf,Corynebacterium afermentans,caf,Corynebacterium [COR],Gram-positive
+WHONET,ci2,Corynebacterium amycolatum,ci2,Corynebacterium [COR],Gram-positive
+WHONET,crg,Corynebacterium argentoratense,crg,Corynebacterium [COR],Gram-positive
+WHONET,crm,Corynebacterium aurimucosum,crm,Corynebacterium [COR],Gram-positive
+WHONET,aus,Corynebacterium auris,aus,Corynebacterium [COR],Gram-positive
+WHONET,cbv,Corynebacterium bovis,cbv,Corynebacterium [COR],Gram-positive
+WHONET,cye,Corynebacterium coyleae,cye,Corynebacterium [COR],Gram-positive
+WHONET,crc,Corynebacterium cystitidis,crc,Corynebacterium [COR],Gram-positive
+WHONET,cdt,Corynebacterium diphtheriae,cdt,Corynebacterium [COR],Gram-positive
+WHONET,cgy,Corynebacterium glucuronolyticum,cgy,Corynebacterium [COR],Gram-positive
+WHONET,cgm,Corynebacterium glutamicum,cgm,Corynebacterium [COR],Gram-positive
+WHONET,cjk,Corynebacterium jeikeium,cjk,Corynebacterium [COR],Gram-positive
+WHONET,cku,Corynebacterium kutscheri,cku,Corynebacterium [COR],Gram-positive
+WHONET,cmc,Corynebacterium macginleyi,cmc,Corynebacterium [COR],Gram-positive
+WHONET,cmt,Corynebacterium matruchotii,cmt,Corynebacterium [COR],Gram-positive
+WHONET,cmi,Corynebacterium minutissimum,cmi,Corynebacterium [COR],Gram-positive
+WHONET,cmf,Corynebacterium mucifaciens,cmf,Corynebacterium [COR],Gram-positive
+WHONET,cmy,Corynebacterium mycetoides,cmy,Corynebacterium [COR],Gram-positive
+WHONET,cni,Corynebacterium nigricans,cni,Corynebacterium [COR],Gram-positive
+WHONET,cpi,Corynebacterium pilosum,cpi,Corynebacterium [COR],Gram-positive
+WHONET,cpq,Corynebacterium propinquum,cpq,Corynebacterium [COR],Gram-positive
+WHONET,cpd,Corynebacterium pseudodiphtheriticum,cpd,Corynebacterium [COR],Gram-positive
+WHONET,cpb,Corynebacterium pseudotuberculosis,cpb,Corynebacterium [COR],Gram-positive
+WHONET,crn,Corynebacterium renale,crn,Corynebacterium [COR],Gram-positive
+WHONET,cor,Corynebacterium sp.,cor,Corynebacterium [COR],Gram-positive
+WHONET,cdp,Corynebacterium sp. (diphtheroids),cdp,Corynebacterium [COR],Gram-positive
+WHONET,cst,Corynebacterium striatum,cst,Corynebacterium [COR],Gram-positive
+WHONET,cul,Corynebacterium ulcerans,cul,Corynebacterium [COR],Gram-positive
+WHONET,cd2,Corynebacterium urealyticum,cd2,Corynebacterium [COR],Gram-positive
+WHONET,cxe,Corynebacterium xerosis,cxe,Corynebacterium [COR],Gram-positive
+WHONET,pmy,Cosenzaea myxofaciens (Proteus myxofaciens),pmy,Enterobacteriaceae [EBC],Gram-negative
+WHONET,cbt,Coxiella burnetii,cbt,Coxiella [COX],Gram-negative
+WHONET,cox,Coxiella sp.,cox,Coxiella [COX],Gram-negative
+WHONET,cxv,Coxsackievirus,cxv,Coxsackievirus [cxv],Virus
+WHONET,cri,Cristispira sp.,cri,Cristispira [CRI],Parasite
+WHONET,esa,Cronobacter sakazakii (Enterobacter sakazakii),esa,Enterobacteriaceae [EBC],Gram-negative
+WHONET,cro,Cronobacter sp.,cro,Enterobacteriaceae [EBC],Gram-negative
+WHONET,cyd,Cryptococcus deuterogattii,cyd,Cryptococcus [CRY],Fungus
+WHONET,cgt,Cryptococcus gattii,cgt,Cryptococcus [CRY],Fungus
+WHONET,cln,Cryptococcus laurentii,cln,Cryptococcus [CRY],Fungus
+WHONET,cne,Cryptococcus neoformans,cne,Cryptococcus [CRY],Fungus
+WHONET,cry,Cryptococcus sp.,cry,Cryptococcus [CRY],Fungus
+WHONET,cug,Cryptococcus uniguttulatus,cug,Cryptococcus [CRY],Fungus
+WHONET,cpv,Cryptosporidium parvum,cpv,Cryptosporidium [COO],Parasite
+WHONET,coo,Cryptosporidium sp.,coo,Cryptosporidium [COO],Parasite
+WHONET,cbr,Cunninghamella elegans,cbr,Cunninghamella [CUN],Fungus
+WHONET,cun,Cunninghamella sp.,cun,Cunninghamella [CUN],Fungus
+WHONET,c4c,Cupriavidus pauculus,c4c,Cupriavidus [CUV],Gram-negative
+WHONET,cuv,Cupriavidus sp.,cuv,Cupriavidus [CUV],Gram-negative
+WHONET,bau,Curvularia australiensis (Bipolaris australiensis),bau,Curvularia [CUR],Fungus
+WHONET,bha,Curvularia hawaiiensis (Bipolaris hawaiiensis),bha,Curvularia [CUR],Fungus
+WHONET,cur,Curvularia sp.,cur,Curvularia [CUR],Fungus
+WHONET,bsi,Curvularia spicifera,bsi,Curvularia [CUR],Fungus
+WHONET,tmu,Cutaneotrichosporon mucoides (Trichosporon mucoides),tmu,Cutaneotrichosporon [CUT],Fungus
+WHONET,pro,Cutibacterium acnes,pro,Cutibacterium [CUB],Parasite
+WHONET,cub,Cutibacterium sp.,cub,Cutibacterium [CUB],Parasite
+WHONET,cfb,Cyberlindnera fabianii,cfb,Cyberlindnera [CYB],Fungus
+WHONET,cut,Cyberlindnera jadinii (Candida utilis),cut,Cyberlindnera [CYB],Fungus
+WHONET,cyb,Cyberlindnera sp.,cyb,Cyberlindnera [CYB],Fungus
+WHONET,ccs,Cyclospora cayetanensis,ccs,Cyclospora [CYC],Parasite
+WHONET,cyc,Cyclospora sp.,cyc,Cyclospora [CYC],Parasite
+WHONET,clh,Cylindrocarpon lichenicola,clh,Cylindrocarpon [CYL],Fungus
+WHONET,cyl,Cylindrocarpon sp.,cyl,Cylindrocarpon [CYL],Fungus
+WHONET,rmi,Cystobasidium minutum (Rhodotorula minuta),rmi,Cystobasidium [CYS],Fungus
+WHONET,cmv,Cytomegalovirus,cmv,Cytomegalovirus [cmv],Virus
+WHONET,tca,Debaryomyces hansenii,tca,Debaryomyces [DBY],Fungus
+WHONET,dby,Debaryomyces sp.,dby,Debaryomyces [DBY],Fungus
+WHONET,dei,Deinococcus sp.,dei,Deinococcus [DEI],Gram-negative
+WHONET,cac,Delftia acidovorans (Comamonas acidovorans),cac,Delftia [DEF],Gram-negative
+WHONET,def,Delftia sp.,def,Delftia [DEF],Gram-negative
+WHONET,den,Dendrostilbella sp.,den,Dendrostilbella [DEN],Fungus
+WHONET,dgv,Dengue virus,dgv,Dengue virus [dgv],Virus
+WHONET,dho,Dermabacter hominis,dho,Dermabacter [DER],Gram-positive
+WHONET,der,Dermabacter sp.,der,Dermabacter [DER],Gram-positive
+WHONET,drm,Dermacentor sp.,drm,Dermacentor [DRM],Other
+WHONET,dni,Dermacoccus nishinomiyaensis,dni,Dermacoccus [DCC],Gram-positive
+WHONET,dcc,Dermacoccus sp.,dcc,Dermacoccus [DCC],Gram-positive
+WHONET,dco,Dermatophilus congolensis,dco,Dermatophilus [DET],Gram-positive
+WHONET,det,Dermatophilus sp.,det,Dermatophilus [DET],Gram-positive
+WHONET,dep,Dermatophyte,dep,Dermatophyte [dep],Fungus
+WHONET,deb,Desulfobacter sp.,deb,Desulfobacter [DEB],Parasite
+WHONET,del,Desulfobulbus sp.,del,Desulfobulbus [DEL],Parasite
+WHONET,dec,Desulfococcus sp.,dec,Desulfococcus [DEC],Parasite
+WHONET,des,Desulfosarcina sp.,des,Desulfosarcina [DES],Parasite
+WHONET,dem,Desulfovibrio,dem,Desulfovibrio [DEV],Parasite
+WHONET,dae,Desulfovibrio desulfuricans ss. aestuarii,dae,Desulfovibrio [DEV],Parasite
+WHONET,dde,Desulfovibrio desulfuricans ss. desulfuricans,dde,Desulfovibrio [DEV],Parasite
+WHONET,dpg,Desulfovibrio piger,dpg,Desulfovibrio [DEV],Parasite
+WHONET,dev,Desulfovibrio sp.,dev,Desulfovibrio [DEV],Parasite
+WHONET,dpn,Dialister pneumosintes,dpn,Dialister [DIA],Parasite
+WHONET,dia,Dialister sp.,dia,Dialister [DIA],Parasite
+WHONET,dno,Dichelobacter nodosus,dno,Dichelobacter [DIC],Parasite
+WHONET,dic,Dichelobacter sp.,dic,Dichelobacter [DIC],Parasite
+WHONET,dfr,Dientamoeba fragilis,dfr,Dientamoeba [DIE],Parasite
+WHONET,die,Dientamoeba sp.,die,Dientamoeba [DIE],Parasite
+WHONET,dip,Dipetalonema sp.,dip,Dipetalonema [DIP],Parasite
+WHONET,dla,Diphyllobothrium latum,dla,Diphyllobothrium [DPB],Parasite
+WHONET,dpb,Diphyllobothrium sp.,dpb,Diphyllobothrium [DPB],Parasite
+WHONET,gcn,Dipodascus geotrichum,gcn,Dipodascus [DID],Fungus
+WHONET,gpe,Dipodascus klebahnii (Geotrichum penicillatum),gpe,Dipodascus [DID],Fungus
+WHONET,dpd,Dipylidium sp.,dpd,Dipylidium [DPD],Parasite
+WHONET,dim,Dirofilaria immitis,dim,Dirofilaria [DIR],Parasite
+WHONET,dir,Dirofilaria sp.,dir,Dirofilaria [DIR],Parasite
+WHONET,cct,Diutina catenulata,cct,Diutina [DIU],Fungus
+WHONET,cgo,Diutina pseudorugosa,cgo,Diutina [DIU],Fungus
+WHONET,cru,Diutina rugosa (Candida rugosa),cru,Diutina [DIU],Fungus
+WHONET,diu,Diutina sp.,diu,Diutina [DIU],Fungus
+WHONET,dpi,Dolosigranulum pigrum,dpi,Dolosigranulum [DOL],Gram-positive
+WHONET,dol,Dolosigranulum sp.,dol,Dolosigranulum [DOL],Gram-positive
+WHONET,dra,Dracunculus sp.,dra,Dracunculus [DRA],Parasite
+WHONET,dre,Drechslera sp.,dre,Drechslera [DRE],Fungus
+WHONET,cd3,Dysgonomonas capnocytophagoides,cd3,Dysgonomonas [DYS],Gram-negative
+WHONET,emu,Echinococcus multilocularis,emu,Echinococcus [ECH],Parasite
+WHONET,ech,Echinococcus sp.,ech,Echinococcus [ECH],Parasite
+WHONET,eil,Echinostoma ilocanum,eil,Echinostoma [ECS],Parasite
+WHONET,ecs,Echinostoma sp.,ecs,Echinostoma [ECS],Parasite
+WHONET,ecv,Echovirus,ecv,Echovirus [ecv],Virus
+WHONET,eda,Edwardsiella anguillarum,eda,Enterobacteriaceae [EBC],Gram-negative
+WHONET,eho,Edwardsiella hoshinae,eho,Enterobacteriaceae [EBC],Gram-negative
+WHONET,eic,Edwardsiella ictaluri,eic,Enterobacteriaceae [EBC],Gram-negative
+WHONET,edc,Edwardsiella piscicida,edc,Enterobacteriaceae [EBC],Gram-negative
+WHONET,edw,Edwardsiella sp.,edw,Enterobacteriaceae [EBC],Gram-negative
+WHONET,eta,Edwardsiella tarda,eta,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ele,Eggerthella lenta (Eubacterium lentum),ele,Eggerthella [EGT],Parasite
+WHONET,egt,Eggerthella sp.,egt,Eggerthella [EGT],Parasite
+WHONET,lca,Eggerthia catenaformis (Lactobacillus catenaformis),lca,Eggerthia [EGG],Parasite
+WHONET,ehc,Ehrlichia canis,ehc,Ehrlichia [EHR],Gram-negative
+WHONET,ehf,Ehrlichia chaffeensis,ehf,Ehrlichia [EHR],Gram-negative
+WHONET,eru,Ehrlichia ruminantium,eru,Ehrlichia [EHR],Gram-negative
+WHONET,ehr,Ehrlichia sp.,ehr,Ehrlichia [EHR],Gram-negative
+WHONET,ecr,Eikenella corrodens,ecr,Eikenella [EIK],Gram-negative
+WHONET,eik,Eikenella sp.,eik,Eikenella [EIK],Gram-negative
+WHONET,eim,Eimeria sp.,eim,Eimeria [EIM],Parasite
+WHONET,ela,Elizabethkingia anophelis,ela,Elizabethkingia [ELZ],Gram-negative
+WHONET,fme,Elizabethkingia meningoseptica (Flavobacterium meningosepticum),fme,Elizabethkingia [ELZ],Gram-negative
+WHONET,elz,Elizabethkingia sp.,elz,Elizabethkingia [ELZ],Gram-negative
+WHONET,ebr,Empedobacter brevis,ebr,Empedobacter [EMP],Gram-negative
+WHONET,emp,Empedobacter sp.,emp,Empedobacter [EMP],Gram-negative
+WHONET,set,Encephalitozoon,set,Encephalitozoon [ENC],Parasite
+WHONET,ebi,Encephalitozoon bieneusi (Enterocytozoon bieneusi),ebi,Encephalitozoon [ENC],Parasite
+WHONET,sie,Encephalitozoon intestinalis,sie,Encephalitozoon [ENC],Parasite
+WHONET,enc,Encephalitozoon sp.,enc,Encephalitozoon [ENC],Parasite
+WHONET,ena,Endolimax nana,ena,Endolimax [END],Parasite
+WHONET,end,Endolimax sp.,end,Endolimax [END],Parasite
+WHONET,eci,Entamoeba coli,eci,Entamoeba [ENW],Parasite
+WHONET,edp,Entamoeba dispar,edp,Entamoeba [ENW],Parasite
+WHONET,egi,Entamoeba gingivalis,egi,Entamoeba [ENW],Parasite
+WHONET,eha,Entamoeba hartmanni,eha,Entamoeba [ENW],Parasite
+WHONET,ehi,Entamoeba histolytica,ehi,Entamoeba [ENW],Parasite
+WHONET,epo,Entamoeba polecki,epo,Entamoeba [ENW],Parasite
+WHONET,enm,Entamoeba sp.,enm,Entamoeba [ENW],Parasite
+WHONET,eam,Enterobacter amnigenus,eam,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ea1,Enterobacter amnigenus 1,ea1,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ea2,Enterobacter amnigenus 2,ea2,Enterobacteriaceae [EBC],Gram-negative
+WHONET,eas,Enterobacter asburiae,eas,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ebg,Enterobacter bugandensis,ebg,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ecg,Enterobacter cancerogenus (taylorae),ecg,Enterobacteriaceae [EBC],Gram-negative
+WHONET,eat,Enterobacter catenibacterium,eat,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ecl,Enterobacter cloacae,ecl,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ecx,Enterobacter cloacae complex,ecx,Enterobacteriaceae [EBC],Gram-negative
+WHONET,edi,Enterobacter cloacae ss. dissolvens (Enterobacter dissolvens),edi,Enterobacteriaceae [EBC],Gram-negative
+WHONET,egg,Enterobacter gergoviae,egg,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ehm,Enterobacter hormaechei,ehm,Enterobacteriaceae [EBC],Gram-negative
+WHONET,enk,Enterobacter kobei,enk,Enterobacteriaceae [EBC],Gram-negative
+WHONET,enl,Enterobacter ludwigii,enl,Enterobacteriaceae [EBC],Gram-negative
+WHONET,enp,Enterobacter nimipressuralis,enp,Enterobacteriaceae [EBC],Gram-negative
+WHONET,enn,Enterobacter roggenkampii,enn,Enterobacteriaceae [EBC],Gram-negative
+WHONET,en-,Enterobacter sp.,en-,Enterobacteriaceae [EBC],Gram-negative
+WHONET,enx,Enterobacter xiangfangensis,enx,Enterobacteriaceae [EBC],Gram-negative
+WHONET,enb,Enterobius sp.,enb,Enterobius [ENB],Parasite
+WHONET,eve,Enterobius vermicularis,eve,Enterobius [ENB],Parasite
+WHONET,enq,Enterococcus aquimarinus,enq,Enterococcus [ENT],Gram-positive
+WHONET,ean,Enterococcus asini,ean,Enterococcus [ENT],Gram-positive
+WHONET,eav,Enterococcus avium,eav,Enterococcus [ENT],Gram-positive
+WHONET,eca,Enterococcus casseliflavus,eca,Enterococcus [ENT],Gram-positive
+WHONET,ecc,Enterococcus cecorum,ecc,Enterococcus [ENT],Gram-positive
+WHONET,ecb,Enterococcus columbae,ecb,Enterococcus [ENT],Gram-positive
+WHONET,eds,Enterococcus dispar,eds,Enterococcus [ENT],Gram-positive
+WHONET,edu,Enterococcus durans,edu,Enterococcus [ENT],Gram-positive
+WHONET,efa,Enterococcus faecalis,efa,Enterococcus [ENT],Gram-positive
+WHONET,efm,Enterococcus faecium,efm,Enterococcus [ENT],Gram-positive
+WHONET,efv,Enterococcus flavescens,efv,Enterococcus [ENT],Gram-positive
+WHONET,ega,Enterococcus gallinarum,ega,Enterococcus [ENT],Gram-positive
+WHONET,egv,Enterococcus gilvus,egv,Enterococcus [ENT],Gram-positive
+WHONET,enh,Enterococcus hirae,enh,Enterococcus [ENT],Gram-positive
+WHONET,ema,Enterococcus malodoratus,ema,Enterococcus [ENT],Gram-positive
+WHONET,emn,Enterococcus mundtii,emn,Enterococcus [ENT],Gram-positive
+WHONET,epa,Enterococcus pallens,epa,Enterococcus [ENT],Gram-positive
+WHONET,eps,Enterococcus pseudoavium,eps,Enterococcus [ENT],Gram-positive
+WHONET,era,Enterococcus raffinosus,era,Enterococcus [ENT],Gram-positive
+WHONET,esh,Enterococcus saccharolyticus,esh,Enterococcus [ENT],Gram-positive
+WHONET,ent,Enterococcus sp.,ent,Enterococcus [ENT],Gram-positive
+WHONET,esu,Enterococcus sulfureus,esu,Enterococcus [ENT],Gram-positive
+WHONET,enu,Enterococcus thailandicus,enu,Enterococcus [ENT],Gram-positive
+WHONET,evi,Enterococcus villorum,evi,Enterococcus [ENT],Gram-positive
+WHONET,enz,Enterocytozoon sp.,enz,Enterocytozoon [ENZ],Parasite
+WHONET,ehn,Enteromonas hominis,ehn,Enteromonas [ENR],Parasite
+WHONET,enr,Enteromonas sp.,enr,Enteromonas [ENR],Parasite
+WHONET,env,Enterovirus,env,Enterovirus [env],Virus
+WHONET,epc,Epicoccum sp.,epc,Epicoccum [EPC],Fungus
+WHONET,efl,Epidermophyton floccosum,efl,Epidermophyton [EPI],Fungus
+WHONET,epi,Epidermophyton sp.,epi,Epidermophyton [EPI],Fungus
+WHONET,est,Epidermophyton stockdaleae,est,Epidermophyton [EPI],Fungus
+WHONET,ebv,Epstein-Barr virus,ebv,Epstein-Barr virus [ebv],Virus
+WHONET,eal,Erwinia amylovora,eal,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ece,Erwinia carnegieana,ece,Enterobacteriaceae [EBC],Gram-negative
+WHONET,erw,Erwinia sp.,erw,Enterobacteriaceae [EBC],Gram-negative
+WHONET,erh,Erysipelothrix rhusiopathiae,erh,Erysipelothrix [ERY],Gram-positive
+WHONET,ery,Erysipelothrix sp.,ery,Erysipelothrix [ERY],Gram-positive
+WHONET,eco,Escherichia coli,eco,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ead,Escherichia coli (alkalescens-dispar),ead,Enterobacteriaceae [EBC],Gram-negative
+WHONET,k99,Escherichia coli K99,k99,Enterobacteriaceae [EBC],Gram-negative
+WHONET,103,Escherichia coli O103,103,Enterobacteriaceae [EBC],Gram-negative
+WHONET,111,Escherichia coli O111,111,Enterobacteriaceae [EBC],Gram-negative
+WHONET,145,Escherichia coli O145,145,Enterobacteriaceae [EBC],Gram-negative
+WHONET,149,Escherichia coli O149,149,Enterobacteriaceae [EBC],Gram-negative
+WHONET,of4,Escherichia coli O149:F4,of4,Enterobacteriaceae [EBC],Gram-negative
+WHONET,157,Escherichia coli O157:H7,157,Enterobacteriaceae [EBC],Gram-negative
+WHONET,1k1,Escherichia coli O1:K1,1k1,Enterobacteriaceae [EBC],Gram-negative
+WHONET,o1k,Escherichia coli O1K1,o1k,Enterobacteriaceae [EBC],Gram-negative
+WHONET,o26,Escherichia coli O26,o26,Enterobacteriaceae [EBC],Gram-negative
+WHONET,2k2,Escherichia coli O2:K2,2k2,Enterobacteriaceae [EBC],Gram-negative
+WHONET,o2k,Escherichia coli O2K2,o2k,Enterobacteriaceae [EBC],Gram-negative
+WHONET,788,Escherichia coli O78:K80,788,Enterobacteriaceae [EBC],Gram-negative
+WHONET,o78,Escherichia coli O78K80,o78,Enterobacteriaceae [EBC],Gram-negative
+WHONET,aee,"Escherichia coli, attaching and effacing (AEEC)",aee,Enterobacteriaceae [EBC],Gram-negative
+WHONET,eaa,"Escherichia coli, enteroaggregative (EAEC)",eaa,Enterobacteriaceae [EBC],Gram-negative
+WHONET,eeh,"Escherichia coli, enterohemorrhagic (EHEC)",eeh,Enterobacteriaceae [EBC],Gram-negative
+WHONET,eei,"Escherichia coli, enteroinvasive (EIEC)",eei,Enterobacteriaceae [EBC],Gram-negative
+WHONET,eep,"Escherichia coli, enteropathogenic (EPEC)",eep,Enterobacteriaceae [EBC],Gram-negative
+WHONET,eet,"Escherichia coli, enterotoxigenic (ETEC)",eet,Enterobacteriaceae [EBC],Gram-negative
+WHONET,vec,"Escherichia coli, verocytotoxigenic (VTEC)",vec,Enterobacteriaceae [EBC],Gram-negative
+WHONET,efe,Escherichia fergusonii,efe,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ehe,Escherichia hermannii,ehe,Enterobacteriaceae [EBC],Gram-negative
+WHONET,esc,Escherichia sp.,esc,Enterobacteriaceae [EBC],Gram-negative
+WHONET,evu,Escherichia vulneris,evu,Enterobacteriaceae [EBC],Gram-negative
+WHONET,eby,Eubacterium brachy,eby,Eubacterium [EUB],Parasite
+WHONET,ecm,Eubacterium combesii,ecm,Eubacterium [EUB],Parasite
+WHONET,ecn,Eubacterium contortum,ecn,Eubacterium [EUB],Parasite
+WHONET,ecy,Eubacterium cylindroides,ecy,Eubacterium [EUB],Parasite
+WHONET,eli,Eubacterium limosum,eli,Eubacterium [EUB],Parasite
+WHONET,emo,Eubacterium moniliforme,emo,Eubacterium [EUB],Parasite
+WHONET,eni,Eubacterium nitritogenes,eni,Eubacterium [EUB],Parasite
+WHONET,eno,Eubacterium nodatum,eno,Eubacterium [EUB],Parasite
+WHONET,ere,Eubacterium rectale,ere,Eubacterium [EUB],Parasite
+WHONET,esb,Eubacterium saburreum,esb,Eubacterium [EUB],Parasite
+WHONET,esn,Eubacterium saphenum,esn,Eubacterium [EUB],Parasite
+WHONET,eub,Eubacterium sp.,eub,Eubacterium [EUB],Parasite
+WHONET,fsu,Eubacterium sulci (Fusobacterium sulci),fsu,Eubacterium [EUB],Parasite
+WHONET,ete,Eubacterium tenue,ete,Eubacterium [EUB],Parasite
+WHONET,emg,Eubacterium yurii ss. margaretiae,emg,Eubacterium [EUB],Parasite
+WHONET,esk,Eubacterium yurii ss. schtitka,esk,Eubacterium [EUB],Parasite
+WHONET,eyu,Eubacterium yurii ss. yurii,eyu,Eubacterium [EUB],Parasite
+WHONET,ear,Ewingella americana,ear,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ewi,Ewingella sp.,ewi,Enterobacteriaceae [EBC],Gram-negative
+WHONET,bay,Exiguobacterium acetylicum,bay,Exiguobacterium [EXI],Gram-positive
+WHONET,exi,Exiguobacterium sp.,exi,Exiguobacterium [EXI],Gram-positive
+WHONET,wde,Exophiala dermatitidis (Wangiella dermatitidis),wde,Exophiala [EXO],Fungus
+WHONET,pex,Exophiala exophialae,pex,Exophiala [EXO],Fungus
+WHONET,eje,Exophiala jeanselmei,eje,Exophiala [EXO],Fungus
+WHONET,ero,Exophiala rostratum,ero,Exophiala [EXO],Fungus
+WHONET,exo,Exophiala sp.,exo,Exophiala [EXO],Fungus
+WHONET,esp,Exophiala spinifera,esp,Exophiala [EXO],Fungus
+WHONET,exs,Exserohilum sp.,exs,Exserohilum [EXS],Fungus
+WHONET,fpr,Faecalibacterium prausnitzii (Fusobacterium prausnitzii),fpr,Faecalibacterium [FAE],Parasite
+WHONET,fhe,Fasciola hepatica,fhe,Fasciola [FAS],Parasite
+WHONET,fas,Fasciola sp.,fas,Fasciola [FAS],Parasite
+WHONET,fbu,Fasciolopsis buski,fbu,Fasciolopsis [FAC],Parasite
+WHONET,fac,Fasciolopsis sp.,fac,Fasciolopsis [FAC],Parasite
+WHONET,fib,Fibrobacter sp.,fib,Fibrobacter [FIB],Parasite
+WHONET,fal,Filifactor alocis (Fusobacterium alocis),fal,Filifactor [FIL],Parasite
+WHONET,fil,Filifactor sp.,fil,Filifactor [FIL],Parasite
+WHONET,fvl,Filifactor villosus,fvl,Filifactor [FIL],Parasite
+WHONET,fnf,Filobasidiella neoformans,fnf,Filobasidiella [FBD],Fungus
+WHONET,fba,Filobasidiella neoformans var. bacillispora,fba,Filobasidiella [FBD],Fungus
+WHONET,fbd,Filobasidiella sp.,fbd,Filobasidiella [FBD],Fungus
+WHONET,pmg,Finegoldia magna,pmg,Finegoldia [FIG],Parasite
+WHONET,fig,Finegoldia sp.,fig,Finegoldia [FIG],Parasite
+WHONET,for,Flavimonas oryzihabitans,for,Flavimonas [FLV],Gram-negative
+WHONET,flv,Flavimonas sp.,flv,Flavimonas [FLV],Gram-negative
+WHONET,flb,Flavobacterium branchiophilum,flb,Flavobacterium [FLA],Gram-negative
+WHONET,flc,Flavobacterium columnare,flc,Flavobacterium [FLA],Gram-negative
+WHONET,c2c,Flavobacterium group IIc,c2c,Flavobacterium [FLA],Gram-negative
+WHONET,c2e,Flavobacterium group IIe,c2e,Flavobacterium [FLA],Gram-negative
+WHONET,c2h,Flavobacterium group IIh,c2h,Flavobacterium [FLA],Gram-negative
+WHONET,c2i,Flavobacterium group IIi,c2i,Flavobacterium [FLA],Gram-negative
+WHONET,flp,Flavobacterium psychrophilum,flp,Flavobacterium [FLA],Gram-negative
+WHONET,fla,Flavobacterium sp.,fla,Flavobacterium [FLA],Gram-negative
+WHONET,lbo,Fluoribacter bozemanae (Legionella bozemanii),lbo,Fluoribacter [FLU],Gram-negative
+WHONET,ldu,Fluoribacter dumoffii (Legionella dumoffii),ldu,Fluoribacter [FLU],Gram-negative
+WHONET,lgo,Fluoribacter gormanii (Legionella gormanii),lgo,Fluoribacter [FLU],Gram-negative
+WHONET,flu,Fluoribacter sp.,flu,Fluoribacter [FLU],Gram-negative
+WHONET,fco,Fonsecaea compacta,fco,Fonsecaea [FON],Fungus
+WHONET,fpd,Fonsecaea pedrosoi,fpd,Fonsecaea [FON],Fungus
+WHONET,fon,Fonsecaea sp.,fon,Fonsecaea [FON],Fungus
+WHONET,frn,Francisella noatunensis,frn,Francisella [FRA],Gram-negative
+WHONET,fph,Francisella philomiragia,fph,Francisella [FRA],Gram-negative
+WHONET,fra,Francisella sp.,fra,Francisella [FRA],Gram-negative
+WHONET,fpl,Francisella tularensis biovar palearctica,fpl,Francisella [FRA],Gram-negative
+WHONET,fnv,Francisella tularensis novicida,fnv,Francisella [FRA],Gram-negative
+WHONET,fho,Francisella tularensis ss. holarctica,fho,Francisella [FRA],Gram-negative
+WHONET,fmd,Francisella tularensis ss. mediasiatica,fmd,Francisella [FRA],Gram-negative
+WHONET,ftu,Francisella tularensis ss. tularensis,ftu,Francisella [FRA],Gram-negative
+WHONET,fun,Fungus,fun,Fungus [FUN],Fungus
+WHONET,fcr,Fusarium coeruleum,fcr,Fusarium [FUS],Fungus
+WHONET,fmn,Fusarium fujikuroi,fmn,Fusarium [FUS],Fungus
+WHONET,fuo,Fusarium oxysporum,fuo,Fusarium [FUS],Fungus
+WHONET,fpa,Fusarium pallidoroseum,fpa,Fusarium [FUS],Fungus
+WHONET,fus,Fusarium sp.,fus,Fusarium [FUS],Fungus
+WHONET,fcf,Fusobacterium canifelinum,fcf,Fusobacterium [FU-],Parasite
+WHONET,fgo,Fusobacterium gonidiaformans,fgo,Fusobacterium [FU-],Parasite
+WHONET,fmo,Fusobacterium mortiferum,fmo,Fusobacterium [FU-],Parasite
+WHONET,fna,Fusobacterium naviforme,fna,Fusobacterium [FU-],Parasite
+WHONET,fng,Fusobacterium necrogenes,fng,Fusobacterium [FU-],Parasite
+WHONET,ffu,Fusobacterium necrophorum ss. funduliforme,ffu,Fusobacterium [FU-],Parasite
+WHONET,fne,Fusobacterium necrophorum ss. necrophorum,fne,Fusobacterium [FU-],Parasite
+WHONET,ffs,Fusobacterium nucleatum ss. fusiforme,ffs,Fusobacterium [FU-],Parasite
+WHONET,fnu,Fusobacterium nucleatum ss. nucleatum,fnu,Fusobacterium [FU-],Parasite
+WHONET,fpo,Fusobacterium nucleatum ss. polymorphum,fpo,Fusobacterium [FU-],Parasite
+WHONET,fvi,Fusobacterium nucleatum ss. vincentii,fvi,Fusobacterium [FU-],Parasite
+WHONET,fpe,Fusobacterium periodonticum,fpe,Fusobacterium [FU-],Parasite
+WHONET,fru,Fusobacterium russii,fru,Fusobacterium [FU-],Parasite
+WHONET,fu-,Fusobacterium sp.,fu-,Fusobacterium [FU-],Parasite
+WHONET,ful,Fusobacterium ulcerans,ful,Fusobacterium [FU-],Parasite
+WHONET,fva,Fusobacterium varium,fva,Fusobacterium [FU-],Parasite
+WHONET,gbc,GB virus C,gbc,GB virus C [gbc],Virus
+WHONET,gge,Galactomyces geotrichum,gge,Galactomyces [GAL],Fungus
+WHONET,gal,Galactomyces sp.,gal,Galactomyces [GAL],Fungus
+WHONET,pat,Gallibacterium anatis,pat,Gallibacterium [GLL],Gram-negative
+WHONET,glh,Gallibacterium anatis biovar haemolytica,glh,Gallibacterium [GLL],Gram-negative
+WHONET,gll,Gallibacterium sp.,gll,Gallibacterium [GLL],Gram-negative
+WHONET,gar,Gardnerella sp.,gar,Gardnerella [GAR],Gram-positive
+WHONET,gva,Gardnerella vaginalis,gva,Gardnerella [GAR],Gram-positive
+WHONET,gha,Gemella haemolysans,gha,Gemella [GEM],Parasite
+WHONET,gmo,Gemella morbillorum,gmo,Gemella [GEM],Parasite
+WHONET,gem,Gemella sp.,gem,Gemella [GEM],Parasite
+WHONET,bsr,Geobacillus stearothermophilus,bsr,Geobacillus [GEB],Gram-positive
+WHONET,gec,Geomyces sp.,gec,Geomyces [GEC],Fungus
+WHONET,tbe,Geotrichum beigelii,tbe,Geotrichum [GEO],Fungus
+WHONET,geo,Geotrichum sp.,geo,Geotrichum [GEO],Fungus
+WHONET,gla,Giardia lamblia,gla,Giardia [GIA],Parasite
+WHONET,gia,Giardia sp.,gia,Giardia [GIA],Parasite
+WHONET,gil,Gilmaniella sp.,gil,Gilmaniella [GIL],Fungus
+WHONET,hpr,Glaesserella parasuis,hpr,Glaesserella [GLS],Gram-negative
+WHONET,gls,Glaesserella sp.,gls,Glaesserella [GLS],Gram-negative
+WHONET,glc,Gliocladium sp.,glc,Gliocladium [GLC],Fungus
+WHONET,gli,Gliomastix sp.,gli,Gliomastix [GLI],Fungus
+WHONET,gsa,Globicatella sanguinis (Globicatella sanguis),gsa,Globicatella [GLO],Gram-positive
+WHONET,glo,Globicatella sp.,glo,Globicatella [GLO],Gram-positive
+WHONET,gna,Gnathostoma sp.,gna,Gnathostoma [GNA],Parasite
+WHONET,gsp,Gnathostoma spinigerum,gsp,Gnathostoma [GNA],Parasite
+WHONET,cga,Goffeauzyma gastrica (Cryptococcus gastricus),cga,Goffeauzyma [GOF],Fungus
+WHONET,dme,Gordius medinensis,dme,Gordius [GRD],Parasite
+WHONET,gai,Gordonia aichiensis,gai,Gordonia [GOR],Gram-positive
+WHONET,gbr,Gordonia bronchialis,gbr,Gordonia [GOR],Gram-positive
+WHONET,gbp,Gordonia rubripertincta,gbp,Gordonia [GOR],Gram-positive
+WHONET,gor,Gordonia sp.,gor,Gordonia [GOR],Gram-positive
+WHONET,gsu,Gordonia sputi,gsu,Gordonia [GOR],Gram-positive
+WHONET,gte,Gordonia terrae,gte,Gordonia [GOR],Gram-positive
+WHONET,gm-,Gram negative bacteria,gm-,Gram negative bacteria [gm-],Gram-negative
+WHONET,gnc,Gram negative cocci,gnc,Gram negative cocci [gnc],Gram-negative
+WHONET,ncb,Gram negative coccobacilli,ncb,Gram negative coccobacilli [ncb],Gram-negative
+WHONET,gne,Gram negative enteric organism,gne,Enterobacteriaceae [EBC],Gram-negative
+WHONET,gnr,Gram negative rods,gnr,Gram negative rods [gnr],Gram-negative
+WHONET,gm+,Gram positive bacteria,gm+,Gram positive bacteria [gm+],Gram-positive
+WHONET,gpc,Gram positive cocci,gpc,Gram positive cocci [gpc],Gram-positive
+WHONET,pcb,Gram positive coccobacilli,pcb,Gram positive coccobacilli [pcb],Gram-positive
+WHONET,gpr,Gram positive rods,gpr,Gram positive rods [gpr],Gram-positive
+WHONET,gvc,Gram variable cocci,gvc,Gram variable cocci [gvc],Bacterium
+WHONET,gvb,Gram variable coccobacilli,gvb,Gram variable coccobacilli [gvb],Bacterium
+WHONET,gvr,Gram variable rods,gvr,Gram variable rods [gvr],Bacterium
+WHONET,saj,Granulicatella adiacens,saj,Granulicatella [GCT],Gram-positive
+WHONET,gct,Granulicatella sp.,gct,Granulicatella [GCT],Gram-positive
+WHONET,vho,Grimontia hollisae (Vibrio hollisae),vho,Grimontia [GRI],Gram-negative
+WHONET,hco,Haemonchus contortus,hco,Haemonchus [HAU],Parasite
+WHONET,hau,Haemonchus sp.,hau,Haemonchus [HAU],Parasite
+WHONET,hag,Haemophilus aegyptius,hag,Haemophilus [HA-],Gram-negative
+WHONET,hdu,Haemophilus ducreyi,hdu,Haemophilus [HA-],Gram-negative
+WHONET,hha,Haemophilus haemoglobinophilus,hha,Haemophilus [HA-],Gram-negative
+WHONET,hhe,Haemophilus haemolyticus,hhe,Haemophilus [HA-],Gram-negative
+WHONET,hin,Haemophilus influenzae,hin,Haemophilus [HA-],Gram-negative
+WHONET,hxt,Haemophilus influenzae (not typable),hxt,Haemophilus [HA-],Gram-negative
+WHONET,hxb,Haemophilus influenzae (not type b),hxb,Haemophilus [HA-],Gram-negative
+WHONET,hib,Haemophilus influenzae (type b),hib,Haemophilus [HA-],Gram-negative
+WHONET,hpc,Haemophilus paracuniculus,hpc,Haemophilus [HA-],Gram-negative
+WHONET,hph,Haemophilus parahaemolyticus,hph,Haemophilus [HA-],Gram-negative
+WHONET,hpi,Haemophilus parainfluenzae,hpi,Haemophilus [HA-],Gram-negative
+WHONET,hpl,Haemophilus paraphrohaemolyticus,hpl,Haemophilus [HA-],Gram-negative
+WHONET,ha-,Haemophilus sp.,ha-,Haemophilus [HA-],Gram-negative
+WHONET,hal,Hafnia alvei,hal,Enterobacteriaceae [EBC],Gram-negative
+WHONET,hfv,Hafnia paralvei,hfv,Enterobacteriaceae [EBC],Gram-negative
+WHONET,haf,Hafnia sp.,haf,Enterobacteriaceae [EBC],Gram-negative
+WHONET,hsr,Hallella seregens,hsr,Hallella [HAA],Parasite
+WHONET,haa,Hallella sp.,haa,Hallella [HAA],Parasite
+WHONET,hai,Hamigera insecticola,hai,Hamigera [HAM],Fungus
+WHONET,cll,Hannaella luteola,cll,Hannaella [HNN],Fungus
+WHONET,hsp,Hanseniaspora sp.,hsp,Hanseniaspora [HSP],Fungus
+WHONET,huv,Hanseniaspora uvarum,huv,Hanseniaspora [HSP],Fungus
+WHONET,ham,Hansenula anomala,ham,Hansenula [HAN],Fungus
+WHONET,han,Hansenula sp.,han,Hansenula [HAN],Fungus
+WHONET,har,Hartmannella sp.,har,Hartmannella [HAR],Parasite
+WHONET,cli,Hathewaya limosa (Clostridium limosum),cli,Hathewaya [HAT],Parasite
+WHONET,hat,Hathewaya sp.,hat,Hathewaya [HAT],Parasite
+WHONET,hku,Helcococcus kunzii,hku,Helcococcus [HEC],Gram-positive
+WHONET,hec,Helcococcus sp.,hec,Helcococcus [HEC],Gram-positive
+WHONET,hci,Helicobacter cinaedi (CLO-1),hci,Helicobacter [HEL],Gram-negative
+WHONET,hfe,Helicobacter felis,hfe,Helicobacter [HEL],Gram-negative
+WHONET,hfn,Helicobacter fennelliae (CLO-2),hfn,Helicobacter [HEL],Gram-negative
+WHONET,hmu,Helicobacter mustelae,hmu,Helicobacter [HEL],Gram-negative
+WHONET,hne,Helicobacter nemestrinae,hne,Helicobacter [HEL],Gram-negative
+WHONET,hpu,Helicobacter pullorum,hpu,Helicobacter [HEL],Gram-negative
+WHONET,hpy,Helicobacter pylori,hpy,Helicobacter [HEL],Gram-negative
+WHONET,hel,Helicobacter sp.,hel,Helicobacter [HEL],Gram-negative
+WHONET,hem,Helminthosporium sp.,hem,Helminthosporium [HEM],Fungus
+WHONET,hav,Hepatitis A virus,hav,Hepatitis A virus [hav],Virus
+WHONET,hbv,Hepatitis B virus,hbv,Hepatitis B virus [hbv],Virus
+WHONET,hcv,Hepatitis C virus,hcv,Hepatitis C virus [hcv],Virus
+WHONET,hdv,Hepatitis D virus,hdv,Hepatitis D virus [hdv],Virus
+WHONET,hev,Hepatitis E virus,hev,Hepatitis E virus [hev],Virus
+WHONET,hrb,Herbaspirillum sp.,hrb,Herbaspirillum [HRB],Gram-negative
+WHONET,hsv,Herpes simplex virus,hsv,Herpes simplex virus [hsv],Virus
+WHONET,hs1,Herpes simplex virus 1,hs1,Herpes simplex virus 1 [hs1],Virus
+WHONET,hs2,Herpes simplex virus 2,hs2,Herpes simplex virus 2 [hs2],Virus
+WHONET,hht,Heterophyes heterophyes,hht,Heterophyes [HET],Parasite
+WHONET,het,Heterophyes sp.,het,Heterophyes [HET],Parasite
+WHONET,hso,Histophilus somni,hso,Histophilus [HIT],Gram-negative
+WHONET,hit,Histophilus sp.,hit,Histophilus [HIT],Gram-negative
+WHONET,hca,Histoplasma capsulatum,hca,Histoplasma [HIS],Fungus
+WHONET,hfa,Histoplasma capsulatum var. farciminosum,hfa,Histoplasma [HIS],Fungus
+WHONET,hdb,Histoplasma duboisii,hdb,Histoplasma [HIS],Fungus
+WHONET,his,Histoplasma sp.,his,Histoplasma [HIS],Fungus
+WHONET,hoo,Hookworm,hoo,Hookworm [hoo],Parasite
+WHONET,hor,Hormonema sp.,hor,Hormonema [HOR],Fungus
+WHONET,hot,Hortaea sp.,hot,Hortaea [HOT],Fungus
+WHONET,pwr,Hortaea werneckii,pwr,Hortaea [HOT],Fungus
+WHONET,htv,Human T-lymphotropic virus,htv,Human T-lymphotropic virus [htv],Virus
+WHONET,hhv,Human herpesvirus,hhv,Human herpesvirus [hhv],Virus
+WHONET,mpv,Human metapneumovirus,mpv,Human metapneumovirus [mpv],Virus
+WHONET,hpv,Human papillomavirus,hpv,Human papillomavirus [hpv],Virus
+WHONET,egr,Hydatigena granulosa (Echinococcus granulosus),egr,Hydatigena [HYD],Parasite
+WHONET,hym,Hymenolepis sp.,hym,Hymenolepis [HYM],Parasite
+WHONET,ily,Ilyobacter sp.,ily,Ilyobacter [ILY],Parasite
+WHONET,iva,Influenza A virus,iva,Influenza A virus [iva],Virus
+WHONET,ivb,Influenza B virus,ivb,Influenza B virus [ivb],Virus
+WHONET,ivc,Influenza C virus,ivc,Influenza C virus [ivc],Virus
+WHONET,inv,Influenza virus,inv,Influenza virus [inv],Virus
+WHONET,ins,Insect,ins,Insect [ins],Other
+WHONET,ibu,Iodamoeba buetschlii,ibu,Iodamoeba [IOD],Parasite
+WHONET,iod,Iodamoeba sp.,iod,Iodamoeba [IOD],Parasite
+WHONET,ibe,Isospora belli,ibe,Isospora [ISO],Parasite
+WHONET,iso,Isospora sp.,iso,Isospora [ISO],Parasite
+WHONET,iss,Isospora suis,iss,Isospora [ISO],Parasite
+WHONET,ckr,Issatchenkia orientalis (Candida krusei),ckr,Issatchenkia [ISS],Fungus
+WHONET,ixo,Ixodes sp.,ixo,Ixodes [IXO],Other
+WHONET,jcv,JC virus,jcv,JC virus [jcv],Virus
+WHONET,jig,Johnsonella ignava,jig,Johnsonella [JOH],Parasite
+WHONET,joh,Johnsonella sp.,joh,Johnsonella [JOH],Parasite
+WHONET,tpi,Kazachstania telluris,tpi,Kazachstania [KAZ],Fungus
+WHONET,kde,Kingella denitrificans,kde,Kingella [KIN],Gram-negative
+WHONET,kki,Kingella kingae,kki,Kingella [KIN],Gram-negative
+WHONET,kol,Kingella oralis,kol,Kingella [KIN],Gram-negative
+WHONET,kin,Kingella sp.,kin,Kingella [KIN],Gram-negative
+WHONET,eae,Klebsiella aerogenes (Enterobacter aerogenes),eae,Enterobacteriaceae [EBC],Gram-negative
+WHONET,cgr,Klebsiella granulomatis (Lympho. granul.) (Calymmatobacterium granulomatis),cgr,Enterobacteriaceae [EBC],Gram-negative
+WHONET,kox,Klebsiella oxytoca,kox,Enterobacteriaceae [EBC],Gram-negative
+WHONET,koz,Klebsiella pneumoniae ss. ozaenae (Klebsiella ozaenae),koz,Enterobacteriaceae [EBC],Gram-negative
+WHONET,kpn,Klebsiella pneumoniae ss. pneumoniae,kpn,Enterobacteriaceae [EBC],Gram-negative
+WHONET,krn,Klebsiella pneumoniae ss. rhinoscleromatis,krn,Enterobacteriaceae [EBC],Gram-negative
+WHONET,kqp,Klebsiella quasipneumoniae,kqp,Enterobacteriaceae [EBC],Gram-negative
+WHONET,kl-,Klebsiella sp.,kl-,Enterobacteriaceae [EBC],Gram-negative
+WHONET,kvi,Klebsiella variicola,kvi,Enterobacteriaceae [EBC],Gram-negative
+WHONET,kas,Kluyvera ascorbata,kas,Enterobacteriaceae [EBC],Gram-negative
+WHONET,kcr,Kluyvera cryocrescens,kcr,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ein,Kluyvera intermedia (Enterobacter intermedius),ein,Enterobacteriaceae [EBC],Gram-negative
+WHONET,klu,Kluyvera sp.,klu,Enterobacteriaceae [EBC],Gram-negative
+WHONET,kla,Kluyveromyces lactis,kla,Kluyveromyces [KLV],Fungus
+WHONET,kma,Kluyveromyces marxianus,kma,Kluyveromyces [KLV],Fungus
+WHONET,klv,Kluyveromyces sp.,klv,Kluyveromyces [KLV],Fungus
+WHONET,kkr,Kocuria kristinae,kkr,Kocuria [KOC],Gram-positive
+WHONET,kro,Kocuria rosea,kro,Kocuria [KOC],Gram-positive
+WHONET,koc,Kocuria sp.,koc,Kocuria [KOC],Gram-positive
+WHONET,kva,Kocuria varians,kva,Kocuria [KOC],Gram-positive
+WHONET,poh,Kodamaea ohmeri (Pichia ohmeri),poh,Kodamaea [KOD],Fungus
+WHONET,kuv,Kukoppevirus???,kuv,Kukoppevirus??? [kuv],Virus
+WHONET,kur,Kurthia sp.,kur,Kurthia [KUR],Gram-positive
+WHONET,lap,Lactobacillus acidophilus,lap,Lactobacillus [LAC],Parasite
+WHONET,lam,Lactobacillus amylovorus,lam,Lactobacillus [LAC],Parasite
+WHONET,lbv,Lactobacillus brevis,lbv,Lactobacillus [LAC],Parasite
+WHONET,lcs,Lactobacillus casei,lcs,Lactobacillus [LAC],Parasite
+WHONET,lce,Lactobacillus cellobiosus,lce,Lactobacillus [LAC],Parasite
+WHONET,lcp,Lactobacillus crispatus,lcp,Lactobacillus [LAC],Parasite
+WHONET,pdx,Lactobacillus dextrinicus,pdx,Lactobacillus [LAC],Gram-positive
+WHONET,lfe,Lactobacillus fermentum,lfe,Lactobacillus [LAC],Parasite
+WHONET,lgs,Lactobacillus gasseri,lgs,Lactobacillus [LAC],Gram-positive
+WHONET,lje,Lactobacillus jensenii,lje,Lactobacillus [LAC],Parasite
+WHONET,ljo,Lactobacillus johnsonii,ljo,Lactobacillus [LAC],Parasite
+WHONET,lor,Lactobacillus oris,lor,Lactobacillus [LAC],Parasite
+WHONET,lpl,Lactobacillus plantarum,lpl,Lactobacillus [LAC],Parasite
+WHONET,lre,Lactobacillus reuteri,lre,Lactobacillus [LAC],Parasite
+WHONET,lah,Lactobacillus rhamnosus,lah,Lactobacillus [LAC],Parasite
+WHONET,lsa,Lactobacillus salivarius,lsa,Lactobacillus [LAC],Parasite
+WHONET,lac,Lactobacillus sp.,lac,Lactobacillus [LAC],Parasite
+WHONET,lva,Lactobacillus vaginalis,lva,Lactobacillus [LAC],Parasite
+WHONET,lga,Lactococcus garvieae,lga,Lactococcus [LAT],Gram-positive
+WHONET,ese,Lactococcus garvieae ss. garvieae (Enterococcus seriolicida),ese,Lactococcus [LAT],Gram-positive
+WHONET,scr,Lactococcus lactis ss. cremoris (Streptococcus cremoris),scr,Lactococcus [LAT],Gram-positive
+WHONET,lla,Lactococcus lactis ss. lactis,lla,Lactococcus [LAT],Gram-positive
+WHONET,lrf,Lactococcus raffinolactis,lrf,Lactococcus [LAT],Gram-positive
+WHONET,lat,Lactococcus sp.,lat,Lactococcus [LAT],Gram-positive
+WHONET,las,Lasiodiplodia sp.,las,Lasiodiplodia [LAS],Fungus
+WHONET,lth,Lasiodiplodia theobromae,lth,Lasiodiplodia [LAS],Fungus
+WHONET,lai,Lawsonia intracellularis,lai,Lawsonia [LAW],Gram-negative
+WHONET,law,Lawsonia sp.,law,Lawsonia [LAW],Bacterium
+WHONET,lad,Leclercia adecarboxylata,lad,Enterobacteriaceae [EBC],Gram-negative
+WHONET,lec,Leclercia sp.,lec,Enterobacteriaceae [EBC],Gram-negative
+WHONET,let,Lecythophora sp.,let,Lecythophora [LET],Fungus
+WHONET,laa,Legionella anisa,laa,Legionella [LEG],Gram-negative
+WHONET,lbi,Legionella birminghamensis,lbi,Legionella [LEG],Gram-negative
+WHONET,lbn,Legionella brunensis,lbn,Legionella [LEG],Gram-negative
+WHONET,lch,Legionella cherrii,lch,Legionella [LEG],Gram-negative
+WHONET,lcn,Legionella cincinnatiensis,lcn,Legionella [LEG],Gram-negative
+WHONET,ler,Legionella erythra,ler,Legionella [LEG],Gram-negative
+WHONET,lge,Legionella geestiana,lge,Legionella [LEG],Gram-negative
+WHONET,lha,Legionella hackeliae,lha,Legionella [LEG],Gram-negative
+WHONET,lau,Legionella interrogans serovar autumnalis,lau,Legionella [LEG],Gram-negative
+WHONET,lba,Legionella interrogans serovar ballum,lba,Legionella [LEG],Gram-negative
+WHONET,lbt,Legionella interrogans serovar bataviae,lbt,Legionella [LEG],Gram-negative
+WHONET,lcc,Legionella interrogans serovar canicola,lcc,Legionella [LEG],Gram-negative
+WHONET,lgp,Legionella interrogans serovar grippotyphosa,lgp,Legionella [LEG],Gram-negative
+WHONET,lic,Legionella interrogans serovar icterohaemorrhagiae,lic,Legionella [LEG],Gram-negative
+WHONET,lir,Legionella israelensis,lir,Legionella [LEG],Gram-negative
+WHONET,lja,Legionella jamestowniensis,lja,Legionella [LEG],Gram-negative
+WHONET,ljr,Legionella jordanis,ljr,Legionella [LEG],Gram-negative
+WHONET,llg,Legionella lansingensis,llg,Legionella [LEG],Gram-negative
+WHONET,lln,Legionella londiniensis,lln,Legionella [LEG],Gram-negative
+WHONET,llo,Legionella longbeachae,llo,Legionella [LEG],Gram-negative
+WHONET,lmr,Legionella moravica,lmr,Legionella [LEG],Gram-negative
+WHONET,lna,Legionella nautarum,lna,Legionella [LEG],Gram-negative
+WHONET,lok,Legionella oakridgensis,lok,Legionella [LEG],Gram-negative
+WHONET,lpa,Legionella parisiensis,lpa,Legionella [LEG],Gram-negative
+WHONET,lfr,Legionella pneumophila ss. fraseri,lfr,Legionella [LEG],Gram-negative
+WHONET,lpc,Legionella pneumophila ss. pascullei,lpc,Legionella [LEG],Gram-negative
+WHONET,len,Legionella pneumophila ss. pneumophila,len,Legionella [LEG],Gram-negative
+WHONET,lqu,Legionella quateirensis,lqu,Legionella [LEG],Gram-negative
+WHONET,lqi,Legionella quinlivanii,lqi,Legionella [LEG],Gram-negative
+WHONET,lru,Legionella rubrilucens,lru,Legionella [LEG],Gram-negative
+WHONET,lsh,Legionella sainthelensi,lsh,Legionella [LEG],Gram-negative
+WHONET,lsc,Legionella santicrucis,lsc,Legionella [LEG],Gram-negative
+WHONET,lsk,Legionella shakespearei,lsk,Legionella [LEG],Gram-negative
+WHONET,leg,Legionella sp.,leg,Legionella [LEG],Gram-negative
+WHONET,lsp,Legionella spiritensis,lsp,Legionella [LEG],Gram-negative
+WHONET,lst,Legionella steigerwaltii,lst,Legionella [LEG],Gram-negative
+WHONET,ltu,Legionella tucsonensis,ltu,Legionella [LEG],Gram-negative
+WHONET,lwa,Legionella wadsworthii,lwa,Legionella [LEG],Gram-negative
+WHONET,lwo,Legionella worsleiensis,lwo,Legionella [LEG],Gram-negative
+WHONET,caq,Leifsonia aquatica,caq,Leifsonia [LEF],Gram-positive
+WHONET,lef,Leifsonia sp.,lef,Leifsonia [LEF],Gram-positive
+WHONET,lme,Leishmania amazonensis,lme,Leishmania [LEI],Parasite
+WHONET,lbr,Leishmania braziliensis,lbr,Leishmania [LEI],Parasite
+WHONET,ldo,Leishmania donovani,ldo,Leishmania [LEI],Parasite
+WHONET,lpr,Leishmania peruviana,lpr,Leishmania [LEI],Parasite
+WHONET,lei,Leishmania sp.,lei,Leishmania [LEI],Parasite
+WHONET,ltr,Leishmania tropica,ltr,Leishmania [LEI],Parasite
+WHONET,lgr,Leminorella grimontii,lgr,Enterobacteriaceae [EBC],Gram-negative
+WHONET,lri,Leminorella richardii,lri,Enterobacteriaceae [EBC],Gram-negative
+WHONET,lem,Leminorella sp.,lem,Enterobacteriaceae [EBC],Gram-negative
+WHONET,lbp,Leptospira borgpetersenii,lbp,Leptospira [LES],Bacterium
+WHONET,lid,Leptospira inadai,lid,Leptospira [LES],Bacterium
+WHONET,lin,Leptospira interrogans,lin,Leptospira [LES],Bacterium
+WHONET,leb,Leptospira interrogans serovar Ballum,leb,Leptospira [LES],Bacterium
+WHONET,lea,Leptospira interrogans serovar Bratislava,lea,Leptospira [LES],Bacterium
+WHONET,lrc,Leptospira interrogans serovar Canicola,lrc,Leptospira [LES],Bacterium
+WHONET,ley,Leptospira interrogans serovar Grippotyphosa,ley,Leptospira [LES],Bacterium
+WHONET,leh,Leptospira interrogans serovar Hardjo,leh,Leptospira [LES],Bacterium
+WHONET,lpi,Leptospira interrogans serovar Icterohaemorrhagiae,lpi,Leptospira [LES],Bacterium
+WHONET,lpp,Leptospira interrogans serovar Pomona,lpp,Leptospira [LES],Bacterium
+WHONET,lpj,Leptospira interrogans serovar Sejroe,lpj,Leptospira [LES],Bacterium
+WHONET,lpt,Leptospira interrogans serovar Tarassovi,lpt,Leptospira [LES],Bacterium
+WHONET,lki,Leptospira kirschneri,lki,Leptospira [LES],Bacterium
+WHONET,lno,Leptospira noguchii,lno,Leptospira [LES],Bacterium
+WHONET,lsr,Leptospira santarosai,lsr,Leptospira [LES],Bacterium
+WHONET,les,Leptospira sp.,les,Leptospira [LES],Bacterium
+WHONET,lwe,Leptospira weilii,lwe,Leptospira [LES],Bacterium
+WHONET,lbu,Leptotrichia buccalis,lbu,Leptotrichia [LEP],Parasite
+WHONET,lep,Leptotrichia sp.,lep,Leptotrichia [LEP],Parasite
+WHONET,lci,Leuconostoc citreum,lci,Leuconostoc [LEU],Gram-positive
+WHONET,llc,Leuconostoc lactis,llc,Leuconostoc [LEU],Gram-positive
+WHONET,lcr,Leuconostoc mesenteroides ss. cremoris (Leuconostoc cremoris),lcr,Leuconostoc [LEU],Gram-positive
+WHONET,lde,Leuconostoc mesenteroides ss. dextranicum (Leuconostoc dextranicum),lde,Leuconostoc [LEU],Gram-positive
+WHONET,lms,Leuconostoc mesenteroides ss. mesenteroides,lms,Leuconostoc [LEU],Gram-positive
+WHONET,lps,Leuconostoc pseudomesenteroides,lps,Leuconostoc [LEU],Gram-positive
+WHONET,leu,Leuconostoc sp.,leu,Leuconostoc [LEU],Gram-positive
+WHONET,acf,Lichtheimia corymbifera,acf,Lichtheimia [LIC],Fungus
+WHONET,lgy,Listeria grayi,lgy,Listeria [LIS],Gram-positive
+WHONET,lio,Listeria innocua,lio,Listeria [LIS],Gram-positive
+WHONET,liv,Listeria ivanovii,liv,Listeria [LIS],Gram-positive
+WHONET,lmo,Listeria monocytogenes,lmo,Listeria [LIS],Gram-positive
+WHONET,lse,Listeria seeligeri,lse,Listeria [LIS],Gram-positive
+WHONET,lis,Listeria sp.,lis,Listeria [LIS],Gram-positive
+WHONET,lwl,Listeria welshimeri,lwl,Listeria [LIS],Gram-positive
+WHONET,lan,Listonella anguillarum,lan,Listonella [LIT],Gram-negative
+WHONET,lit,Listonella sp.,lit,Listonella [LIT],Gram-negative
+WHONET,loa,Loa loa,loa,Loa [LOA],Parasite
+WHONET,llb,Loboa loboi,llb,Loboa [LOB],Fungus
+WHONET,lob,Loboa sp.,lob,Loboa [LOB],Fungus
+WHONET,lys,Lysinibacillus sp.,lys,Lysinibacillus [LYS],Gram-positive
+WHONET,bsh,Lysinibacillus sphaericus,bsh,Lysinibacillus [LYS],Gram-positive
+WHONET,scl,Macrococcus caseolyticus,scl,Macrococcus [MCC],Gram-positive
+WHONET,mcc,Macrococcus sp.,mcc,Macrococcus [MCC],Gram-positive
+WHONET,mmy,Madurella mycetomatis,mmy,Madurella [MAD],Fungus
+WHONET,mad,Madurella sp.,mad,Madurella [MAD],Fungus
+WHONET,mfu,Malassezia furfur,mfu,Malassezia [MAL],Fungus
+WHONET,mpy,Malassezia pachydermatis,mpy,Malassezia [MAL],Fungus
+WHONET,mal,Malassezia sp.,mal,Malassezia [MAL],Fungus
+WHONET,mar,Malbranchea sp.,mar,Malbranchea [MAR],Fungus
+WHONET,pha,Mannheimia haemolytica (Pasteurella haemolytica),pha,Mannheimia [MAH],Gram-negative
+WHONET,mah,Mannheimia sp.,mah,Mannheimia [MAH],Gram-negative
+WHONET,mnv,Mannheimia varigena,mnv,Mannheimia [MAH],Gram-negative
+WHONET,moz,Mansonella ozzardi,moz,Mansonella [MAN],Parasite
+WHONET,mpr,Mansonella perstans,mpr,Mansonella [MAN],Parasite
+WHONET,man,Mansonella sp.,man,Mansonella [MAN],Parasite
+WHONET,mns,Mansonella streptocerca,mns,Mansonella [MAN],Parasite
+WHONET,mev,Measles virus,mev,Measles virus [mev],Virus
+WHONET,mhy,Megamonas hypermegale (Megamonas hypermegas),mhy,Megamonas [MEG],Parasite
+WHONET,meg,Megamonas sp.,meg,Megamonas [MEG],Parasite
+WHONET,mel,Megasphaera elsdenii,mel,Megasphaera [MES],Parasite
+WHONET,mes,Megasphaera sp.,mes,Megasphaera [MES],Parasite
+WHONET,mpl,Melissococcus plutonius,mpl,Melissococcus [MLS],Gram-positive
+WHONET,mls,Melissococcus sp.,mls,Melissococcus [MLS],Gram-positive
+WHONET,mea,Metagonimus sp.,mea,Metagonimus [MEA],Parasite
+WHONET,myo,Metagonimus yokogawai,myo,Metagonimus [MEA],Parasite
+WHONET,met,Methanobacterium sp.,met,Methanobacterium [MET],Parasite
+WHONET,mex,Methylobacterium extorquens,mex,Methylobacterium [MEB],Gram-negative
+WHONET,mme,Methylobacterium mesophilicum,mme,Methylobacterium [MEB],Gram-negative
+WHONET,meb,Methylobacterium sp.,meb,Methylobacterium [MEB],Gram-negative
+WHONET,cpl,Metschnikowia pulcherrima,cpl,Metschnikowia [MTK],Fungus
+WHONET,mtk,Metschnikowia sp.,mtk,Metschnikowia [MTK],Fungus
+WHONET,mzc,Meyerozyma caribbica,mzc,Meyerozyma [MEY],Fungus
+WHONET,yzh,Meyerozyma carpophila,yzh,Meyerozyma [MEY],Fungus
+WHONET,cgu,Meyerozyma guilliermondii (Candida guilliermondii),cgu,Meyerozyma [MEY],Fungus
+WHONET,yzg,Meyerozyma guilliermondii complex,yzg,Meyerozyma [MEY],Fungus
+WHONET,mey,Meyerozyma sp.,mey,Meyerozyma [MEY],Fungus
+WHONET,mba,Microbacterium arborescens,mba,Microbacterium [MIB],Gram-positive
+WHONET,mim,Microbacterium imperiale,mim,Microbacterium [MIB],Gram-positive
+WHONET,mlq,Microbacterium liquefaciens,mlq,Microbacterium [MIB],Gram-positive
+WHONET,mox,Microbacterium oxydans,mox,Microbacterium [MIB],Gram-positive
+WHONET,mib,Microbacterium sp.,mib,Microbacterium [MIB],Gram-positive
+WHONET,mlu,Micrococcus luteus,mlu,Micrococcus [MIC],Gram-positive
+WHONET,mic,Micrococcus sp.,mic,Micrococcus [MIC],Gram-positive
+WHONET,mif,Microfilaria sp.,mif,Microfilaria [MIF],Parasite
+WHONET,mip,Micropolyspora sp.,mip,Micropolyspora [MIP],Gram-positive
+WHONET,msp,Microsporidium sp.,msp,Microsporidium [MSP],Parasite
+WHONET,mao,Microsporum audouinii,mao,Microsporum [MIS],Fungus
+WHONET,mca,Microsporum canis,mca,Microsporum [MIS],Fungus
+WHONET,mdi,Microsporum distortum,mdi,Microsporum [MIS],Fungus
+WHONET,mfr,Microsporum ferrugineum,mfr,Microsporum [MIS],Fungus
+WHONET,mfv,Microsporum fulvum,mfv,Microsporum [MIS],Fungus
+WHONET,mgl,Microsporum gallinae,mgl,Microsporum [MIS],Fungus
+WHONET,mgy,Microsporum gypseum,mgy,Microsporum [MIS],Fungus
+WHONET,ain,Microsporum incurvatum (Arthroderma incurvatum),ain,Microsporum [MIS],Fungus
+WHONET,mna,Microsporum nanum,mna,Microsporum [MIS],Fungus
+WHONET,mpe,Microsporum persicolor,mpe,Trichophyton [TRY],Fungus
+WHONET,mis,Microsporum sp.,mis,Microsporum [MIS],Fungus
+WHONET,mvb,Microsporum vanbreuseghemii,mvb,Microsporum [MIS],Fungus
+WHONET,mmt,Mitsuokella multacida,mmt,Mitsuokella [MIT],Parasite
+WHONET,mit,Mitsuokella sp.,mit,Mitsuokella [MIT],Parasite
+WHONET,mcu,Mobiluncus curtisii ss. curtisii,mcu,Mobiluncus [MOB],Parasite
+WHONET,mhl,Mobiluncus curtisii ss. holmesii,mhl,Mobiluncus [MOB],Parasite
+WHONET,mmu,Mobiluncus mulieris,mmu,Mobiluncus [MOB],Parasite
+WHONET,mob,Mobiluncus sp.,mob,Mobiluncus [MOB],Parasite
+WHONET,moe,Moellerella sp.,moe,Enterobacteriaceae [EBC],Gram-negative
+WHONET,mwi,Moellerella wisconsensis,mwi,Enterobacteriaceae [EBC],Gram-negative
+WHONET,eti,Mogibacterium timidum (Eubacterium timidum),eti,Mogibacterium [MOG],Parasite
+WHONET,mol,Mold,mol,Mold [mol],Fungus
+WHONET,mcv,Molluscum contagiosum virus,mcv,Molluscum contagiosum virus [mcv],Virus
+WHONET,mon,Monilia sp.,mon,Monilia [MON],Fungus
+WHONET,sas,Monosporium apoispermum,sas,Scedosporium [SCD],Fungus
+WHONET,mat,Moraxella atlantae,mat,Moraxella [MO-],Gram-negative
+WHONET,mbv,Moraxella bovis,mbv,Moraxella [MO-],Gram-negative
+WHONET,mxc,Moraxella canis,mxc,Moraxella [MO-],Gram-negative
+WHONET,bca,Moraxella catarrhalis (Branhamella catarrhalis),bca,Moraxella [MO-],Gram-negative
+WHONET,mla,Moraxella lacunata,mla,Moraxella [MO-],Gram-negative
+WHONET,mpo,Moraxella mima polymorpha (var. oxidans),mpo,Moraxella [MO-],Gram-negative
+WHONET,mnl,Moraxella nonliquefaciens,mnl,Moraxella [MO-],Gram-negative
+WHONET,mos,Moraxella osloensis,mos,Moraxella [MO-],Gram-negative
+WHONET,moo,Moraxella ovis,moo,Moraxella [MO-],Gram-negative
+WHONET,mo-,Moraxella sp.,mo-,Moraxella [MO-],Gram-negative
+WHONET,mut,Moraxella urethralis,mut,Moraxella [MO-],Gram-negative
+WHONET,mmo,Morganella morganii ss. morganii,mmo,Enterobacteriaceae [EBC],Gram-negative
+WHONET,msb,Morganella morganii ss. sibonii,msb,Enterobacteriaceae [EBC],Gram-negative
+WHONET,mor,Morganella sp.,mor,Enterobacteriaceae [EBC],Gram-negative
+WHONET,moi,Moritella sp.,moi,Moritella [MOI],Gram-negative
+WHONET,mvi,Moritella viscosa,mvi,Moritella [MOI],Gram-negative
+WHONET,mot,Mortierella sp.,mot,Mortierella [MOT],Fungus
+WHONET,mpx,Mpox,mpx,Mpox [mpx],Virus
+WHONET,muc,Mucor sp.,muc,Mucor [MUC],Fungus
+WHONET,mum,Multiceps multiceps,mum,Multiceps [MUL],Parasite
+WHONET,mul,Multiceps sp.,mul,Multiceps [MUL],Parasite
+WHONET,mup,Mumps virus,mup,Mumps virus [mup],Virus
+WHONET,msr,Mycelia sterilia,msr,Mycelia sterilia [msr],Fungus
+WHONET,mab,Mycobacterium abscessus,mab,Mycobacterium [MYC],Mycobacterium
+WHONET,maf,Mycobacterium africanum,maf,Mycobacterium [MYC],Mycobacterium
+WHONET,mag,Mycobacterium agri,mag,Mycobacterium [MYC],Mycobacterium
+WHONET,mak,Mycobacterium aichiense,mak,Mycobacterium [MYC],Mycobacterium
+WHONET,mae,Mycobacterium alvei,mae,Mycobacterium [MYC],Mycobacterium
+WHONET,mas,Mycobacterium asiaticum,mas,Mycobacterium [MYC],Mycobacterium
+WHONET,mau,Mycobacterium aurum,mau,Mycobacterium [MYC],Mycobacterium
+WHONET,maa,Mycobacterium austroafricanum,maa,Mycobacterium [MYC],Mycobacterium
+WHONET,mav,Mycobacterium avium,mav,Mycobacterium [MYC],Mycobacterium
+WHONET,mac,Mycobacterium avium complex,mac,Mycobacterium [MYC],Mycobacterium
+WHONET,mpa,Mycobacterium avium ss. paratuberculosis (Mycobacterium paratuberculosis),mpa,Mycobacterium [MYC],Mycobacterium
+WHONET,mai,Mycobacterium avium-intracellulare complex,mai,Mycobacterium [MYC],Mycobacterium
+WHONET,mbo,Mycobacterium bovis,mbo,Mycobacterium [MYC],Mycobacterium
+WHONET,mbr,Mycobacterium brumae,mbr,Mycobacterium [MYC],Mycobacterium
+WHONET,myn,Mycobacterium canetti,myn,Mycobacterium [MYC],Mycobacterium
+WHONET,mye,Mycobacterium caprae,mye,Mycobacterium [MYC],Mycobacterium
+WHONET,mce,Mycobacterium celatum,mce,Mycobacterium [MYC],Mycobacterium
+WHONET,mch,Mycobacterium chelonae ss. chelonae,mch,Mycobacterium [MYC],Mycobacterium
+WHONET,mct,Mycobacterium chitae,mct,Mycobacterium [MYC],Mycobacterium
+WHONET,mcb,Mycobacterium chubuense,mcb,Mycobacterium [MYC],Mycobacterium
+WHONET,mcn,Mycobacterium confluentis,mcn,Mycobacterium [MYC],Mycobacterium
+WHONET,mde,Mycobacterium diernhoferi,mde,Mycobacterium [MYC],Mycobacterium
+WHONET,mdu,Mycobacterium duvalii,mdu,Mycobacterium [MYC],Mycobacterium
+WHONET,mfx,Mycobacterium fallax,mfx,Mycobacterium [MYC],Mycobacterium
+WHONET,mfa,Mycobacterium farcinogenes,mfa,Mycobacterium [MYC],Mycobacterium
+WHONET,mfl,Mycobacterium flavescens,mfl,Mycobacterium [MYC],Mycobacterium
+WHONET,mfo,Mycobacterium fortuitum,mfo,Mycobacterium [MYC],Mycobacterium
+WHONET,mgd,Mycobacterium gadium,mgd,Mycobacterium [MYC],Mycobacterium
+WHONET,mga,Mycobacterium gastri,mga,Mycobacterium [MYC],Mycobacterium
+WHONET,mge,Mycobacterium genavense,mge,Mycobacterium [MYC],Mycobacterium
+WHONET,mgi,Mycobacterium gilvum,mgi,Mycobacterium [MYC],Mycobacterium
+WHONET,mgo,Mycobacterium gordonae,mgo,Mycobacterium [MYC],Mycobacterium
+WHONET,mha,Mycobacterium haemophilum,mha,Mycobacterium [MYC],Mycobacterium
+WHONET,mij,Mycobacterium interjectum,mij,Mycobacterium [MYC],Mycobacterium
+WHONET,min,Mycobacterium intracellulare,min,Mycobacterium [MYC],Mycobacterium
+WHONET,mci,Mycobacterium intracellulare ss. chimaera,mci,Mycobacterium [MYC],Mycobacterium
+WHONET,mka,Mycobacterium kansasii,mka,Mycobacterium [MYC],Mycobacterium
+WHONET,mko,Mycobacterium komossense,mko,Mycobacterium [MYC],Mycobacterium
+WHONET,mlf,Mycobacterium lentiflavum,mlf,Mycobacterium [MYC],Mycobacterium
+WHONET,mle,Mycobacterium leprae,mle,Mycobacterium [MYC],Mycobacterium
+WHONET,mlp,Mycobacterium lepraemurium,mlp,Mycobacterium [MYC],Mycobacterium
+WHONET,mml,Mycobacterium malmoense,mml,Mycobacterium [MYC],Mycobacterium
+WHONET,mma,Mycobacterium marinum,mma,Mycobacterium [MYC],Mycobacterium
+WHONET,mmi,Mycobacterium microti,mmi,Mycobacterium [MYC],Mycobacterium
+WHONET,mmc,Mycobacterium mucogenicum,mmc,Mycobacterium [MYC],Mycobacterium
+WHONET,myg,Mycobacterium mungi,myg,Mycobacterium [MYC],Mycobacterium
+WHONET,mne,Mycobacterium neoaurum,mne,Mycobacterium [MYC],Mycobacterium
+WHONET,mno,Mycobacterium nonchromogenicum,mno,Mycobacterium [MYC],Mycobacterium
+WHONET,mou,Mycobacterium obuense,mou,Mycobacterium [MYC],Mycobacterium
+WHONET,myy,Mycobacterium orygis,myy,Mycobacterium [MYC],Mycobacterium
+WHONET,mpf,Mycobacterium parafortuitum,mpf,Mycobacterium [MYC],Mycobacterium
+WHONET,mpg,Mycobacterium peregrinum,mpg,Mycobacterium [MYC],Mycobacterium
+WHONET,mph,Mycobacterium phlei,mph,Mycobacterium [MYC],Mycobacterium
+WHONET,myi,Mycobacterium pinnipedii,myi,Mycobacterium [MYC],Mycobacterium
+WHONET,mpc,Mycobacterium porcinum,mpc,Mycobacterium [MYC],Mycobacterium
+WHONET,mrd,Mycobacterium rhodesiae,mrd,Mycobacterium [MYC],Mycobacterium
+WHONET,msc,Mycobacterium scrofulaceum,msc,Mycobacterium [MYC],Mycobacterium
+WHONET,mse,Mycobacterium senegalense,mse,Mycobacterium [MYC],Mycobacterium
+WHONET,msh,Mycobacterium shimoidei,msh,Mycobacterium [MYC],Mycobacterium
+WHONET,msi,Mycobacterium simiae,msi,Mycobacterium [MYC],Mycobacterium
+WHONET,msm,Mycobacterium smegmatis,msm,Mycobacterium [MYC],Mycobacterium
+WHONET,myc,Mycobacterium sp.,myc,Mycobacterium [MYC],Mycobacterium
+WHONET,mnt,"Mycobacterium sp., nontuberculous mycobacteria",mnt,Mycobacterium [MYC],Mycobacterium
+WHONET,msg,Mycobacterium sphagni,msg,Mycobacterium [MYC],Mycobacterium
+WHONET,mys,Mycobacterium suricattae,mys,Mycobacterium [MYC],Mycobacterium
+WHONET,msz,Mycobacterium szulgai,msz,Mycobacterium [MYC],Mycobacterium
+WHONET,mte,Mycobacterium terrae,mte,Mycobacterium [MYC],Mycobacterium
+WHONET,mth,Mycobacterium thermoresistibile,mth,Mycobacterium [MYC],Mycobacterium
+WHONET,mto,Mycobacterium tokaiense,mto,Mycobacterium [MYC],Mycobacterium
+WHONET,mtr,Mycobacterium triviale,mtr,Mycobacterium [MYC],Mycobacterium
+WHONET,mtu,Mycobacterium tuberculosis,mtu,Mycobacterium [MYC],Mycobacterium
+WHONET,mtc,Mycobacterium tuberculosis complex,mtc,Mycobacterium [MYC],Mycobacterium
+WHONET,mur,Mycobacterium ulcerans,mur,Mycobacterium [MYC],Mycobacterium
+WHONET,mva,Mycobacterium vaccae,mva,Mycobacterium [MYC],Mycobacterium
+WHONET,mxe,Mycobacterium xenopi,mxe,Mycobacterium [MYC],Mycobacterium
+WHONET,mgc,Mycoplasma agalactiae,mgc,Mycoplasma [MYP],Bacterium
+WHONET,mya,Mycoplasma arginini,mya,Mycoplasma [MYP],Bacterium
+WHONET,mbb,Mycoplasma bovis,mbb,Mycoplasma [MYP],Bacterium
+WHONET,mbu,Mycoplasma buccale,mbu,Mycoplasma [MYP],Bacterium
+WHONET,mcr,Mycoplasma capricolum ss. capricolum,mcr,Mycoplasma [MYP],Bacterium
+WHONET,mcp,Mycoplasma capricolum ss. capripneumoniae,mcp,Mycoplasma [MYP],Bacterium
+WHONET,myj,Mycoplasma conjunctivae,myj,Mycoplasma [MYP],Bacterium
+WHONET,myd,Mycoplasma dispar,myd,Mycoplasma [MYP],Bacterium
+WHONET,mfc,Mycoplasma faucium,mfc,Mycoplasma [MYP],Bacterium
+WHONET,mfe,Mycoplasma fermentans,mfe,Mycoplasma [MYP],Bacterium
+WHONET,mgs,Mycoplasma gallisepticum,mgs,Mycoplasma [MYP],Bacterium
+WHONET,mgn,Mycoplasma genitalium,mgn,Mycoplasma [MYP],Bacterium
+WHONET,mhc,Mycoplasma haemocanis,mhc,Mycoplasma [MYP],Bacterium
+WHONET,mhf,Mycoplasma haemofelis,mhf,Mycoplasma [MYP],Bacterium
+WHONET,mlh,Mycoplasma haemosuis,mlh,Mycoplasma [MYP],Bacterium
+WHONET,mho,Mycoplasma hominis,mho,Mycoplasma [MYP],Bacterium
+WHONET,myh,Mycoplasma hyopneumoniae,myh,Mycoplasma [MYP],Bacterium
+WHONET,mpi,Mycoplasma hyorhinis,mpi,Mycoplasma [MYP],Bacterium
+WHONET,myv,Mycoplasma hyosynoviae,myv,Mycoplasma [MYP],Bacterium
+WHONET,mlw,Mycoplasma iowae,mlw,Mycoplasma [MYP],Bacterium
+WHONET,mli,Mycoplasma lipophilum,mli,Mycoplasma [MYP],Bacterium
+WHONET,mmg,Mycoplasma meleagridis,mmg,Mycoplasma [MYP],Bacterium
+WHONET,mmd,Mycoplasma mycoides ss. mycoides,mmd,Mycoplasma [MYP],Bacterium
+WHONET,moa,Mycoplasma orale,moa,Mycoplasma [MYP],Bacterium
+WHONET,myu,Mycoplasma ovipneumoniae,myu,Mycoplasma [MYP],Bacterium
+WHONET,mpt,Mycoplasma penetrans,mpt,Mycoplasma [MYP],Bacterium
+WHONET,mpn,Mycoplasma pneumoniae,mpn,Mycoplasma [MYP],Bacterium
+WHONET,mpm,Mycoplasma primatum,mpm,Mycoplasma [MYP],Bacterium
+WHONET,mpu,Mycoplasma putrefaciens,mpu,Mycoplasma [MYP],Bacterium
+WHONET,msa,Mycoplasma salivarium,msa,Mycoplasma [MYP],Bacterium
+WHONET,myp,Mycoplasma sp.,myp,Mycoplasma [MYP],Bacterium
+WHONET,msl,Mycoplasma spermatophilum,msl,Mycoplasma [MYP],Bacterium
+WHONET,mcs,Mycoplasma suis,mcs,Mycoplasma [MYP],Bacterium
+WHONET,msy,Mycoplasma synoviae,msy,Mycoplasma [MYP],Bacterium
+WHONET,mgp,Mycoplasmoides gallisepticum,mgp,Mycoplasmoides [MYL],Bacterium
+WHONET,myl,Mycoplasmoides sp.,myl,Mycoplasmoides [MYL],Bacterium
+WHONET,fod,Myroides odoratus (Flavobacterium odoratum),fod,Myroides [MYR],Gram-negative
+WHONET,myr,Myroides sp.,myr,Myroides [MYR],Gram-negative
+WHONET,mym,Myxozyma melibiosi,mym,Myxozyma [MYX],Fungus
+WHONET,myx,Myxozyma sp.,myx,Myxozyma [MYX],Fungus
+WHONET,nfo,Naegleria fowleri,nfo,Naegleria [NAE],Parasite
+WHONET,nae,Naegleria sp.,nae,Naegleria [NAE],Parasite
+WHONET,caa,Naganishia albida,caa,Naganishia [NAG],Fungus
+WHONET,cad,Naganishia diffluens,cad,Naganishia [NAG],Fungus
+WHONET,nag,Naganishia sp.,nag,Naganishia [NAG],Fungus
+WHONET,acj,Nannizzia cajetana,acj,Nannizzia [NAN],Fungus
+WHONET,ack,Nannizzia cookiella,ack,Nannizzia [NAN],Fungus
+WHONET,acc,Nannizzia corniculata,acc,Nannizzia [NAN],Fungus
+WHONET,afm,Nannizzia fulva,afm,Nannizzia [NAN],Fungus
+WHONET,aob,Nannizzia obtusa,aob,Nannizzia [NAN],Fungus
+WHONET,aot,Nannizzia otae (Arthroderma otae),aot,Nannizzia [NAN],Fungus
+WHONET,ara,Nannizzia racemosa,ara,Nannizzia [NAN],Fungus
+WHONET,nan,Nannizzia sp.,nan,Nannizzia [NAN],Fungus
+WHONET,nat,Nattrassia sp.,nat,Nattrassia [NAT],Fungus
+WHONET,nam,Necator americanus,nam,Necator [NEC],Parasite
+WHONET,nec,Necator sp.,nec,Necator [NEC],Parasite
+WHONET,nca,Neisseria canis,nca,Neisseria [NE-],Gram-negative
+WHONET,nci,Neisseria cinerea,nci,Neisseria [NE-],Gram-negative
+WHONET,nel,Neisseria elongata ss. elongata,nel,Neisseria [NE-],Gram-negative
+WHONET,ngl,Neisseria elongata ss. glycolytica,ngl,Neisseria [NE-],Gram-negative
+WHONET,nni,Neisseria elongata ss. nitroreducens,nni,Neisseria [NE-],Gram-negative
+WHONET,nfl,Neisseria flavescens,nfl,Neisseria [NE-],Gram-negative
+WHONET,ngo,Neisseria gonorrhoeae,ngo,Neisseria [NE-],Gram-negative
+WHONET,nko,Neisseria gonorrhoeae ss. kochii,nko,Neisseria [NE-],Gram-negative
+WHONET,nla,Neisseria lactamica,nla,Neisseria [NE-],Gram-negative
+WHONET,nme,Neisseria meningitidis,nme,Neisseria [NE-],Gram-negative
+WHONET,nmo,"Neisseria meningitidis, other serogroups",nmo,Neisseria [NE-],Gram-negative
+WHONET,135,"Neisseria meningitidis, serogroup W135",135,Neisseria [NE-],Gram-negative
+WHONET,nmy,"Neisseria meningitidis, serogroup Y",nmy,Neisseria [NE-],Gram-negative
+WHONET,nma,"Neisseria meningitidis, serogroup a",nma,Neisseria [NE-],Gram-negative
+WHONET,nmb,"Neisseria meningitidis, serogroup b",nmb,Neisseria [NE-],Gram-negative
+WHONET,nmc,"Neisseria meningitidis, serogroup c",nmc,Neisseria [NE-],Gram-negative
+WHONET,nmu,Neisseria mucosa,nmu,Neisseria [NE-],Gram-negative
+WHONET,npo,Neisseria polysaccharea,npo,Neisseria [NE-],Gram-negative
+WHONET,nsi,Neisseria sicca,nsi,Neisseria [NE-],Gram-negative
+WHONET,ne-,Neisseria sp.,ne-,Neisseria [NE-],Gram-negative
+WHONET,nsu,Neisseria subflava,nsu,Neisseria [NE-],Gram-negative
+WHONET,nfv,Neisseria subflava biovar flava,nfv,Neisseria [NE-],Gram-negative
+WHONET,npe,Neisseria subflava biovar perflava,npe,Neisseria [NE-],Gram-negative
+WHONET,nsb,Neisseria subflava biovar subflava,nsb,Neisseria [NE-],Gram-negative
+WHONET,nwe,Neisseria weaveri,nwe,Neisseria [NE-],Gram-negative
+WHONET,nem,Nematode,nem,Nematode [nem],Parasite
+WHONET,cyn,Neocosmospora cyanescens,cyn,Neocosmospora [NES],Fungus
+WHONET,aff,Neocosmospora falciformis,aff,Neocosmospora [NES],Fungus
+WHONET,fso,Neocosmospora solani (Fusarium solani),fso,Neocosmospora [NES],Fungus
+WHONET,nmg,Neofusicoccum mangiferae,nmg,Neofusicoccum [NEF],Fungus
+WHONET,ehs,Neorickettsia sennetsu,ehs,Neorickettsia [NER],Gram-negative
+WHONET,sdm,Neoscytalidium dimidiatum,sdm,Neoscytalidium [NEY],Fungus
+WHONET,nsc,Neospora caninum,nsc,Neospora [NSP],Parasite
+WHONET,nsp,Neospora sp.,nsp,Neospora [NSP],Parasite
+WHONET,nro,Neotestudina rosatii,nro,Neotestudina [NEO],Fungus
+WHONET,neo,Neotestudina sp.,neo,Neotestudina [NEO],Fungus
+WHONET,mst,Neurospora sitophila,mst,Neurospora [NEU],Fungus
+WHONET,nig,Nigrospora sp.,nig,Nigrospora [NIG],Fungus
+WHONET,xcd,No C. difficile found,xcd,No C. difficile found [xcd],Other
+WHONET,xca,No Campylobacter found,xca,No Campylobacter found [xca],Other
+WHONET,xch,No Chlamydia found,xch,No Chlamydia found [xch],Other
+WHONET,xcv,No Coronavirus found,xcv,No Coronavirus found [xcv],Virus
+WHONET,xga,No Group A streptococci found,xga,No Group A streptococci found [xga],Other
+WHONET,xia,No Influenza A virus found,xia,No Influenza A virus found [xia],Virus
+WHONET,xib,No Influenza B virus found,xib,No Influenza B virus found [xib],Virus
+WHONET,xic,No Influenza C virus found,xic,No Influenza C virus found [xic],Virus
+WHONET,xiv,No Influenza virus found,xiv,No Influenza virus found [xiv],Virus
+WHONET,xle,No Legionella found,xle,No Legionella found [xle],Other
+WHONET,xmr,No MRSA found,xmr,No MRSA found [xmr],Other
+WHONET,xgo,No N. gonorrhoeae found,xgo,No N. gonorrhoeae found [xgo],Other
+WHONET,xgc,No N. gonorrhoeae or Chlamydia found,xgc,No N. gonorrhoeae or Chlamydia found [xgc],Other
+WHONET,xpl,No Plasmodium found,xpl,No Plasmodium found [xpl],Other
+WHONET,x19,No SARS-CoV-2 found,x19,No SARS-CoV-2 found [x19],Virus
+WHONET,xsa,No Salmonella found,xsa,No Salmonella found [xsa],Other
+WHONET,xvr,No VRE were found,xvr,No VRE were found [xvr],Other
+WHONET,xaf,No acid-fast bacilli found,xaf,No acid-fast bacilli found [xaf],Other
+WHONET,xab,No anaerobes found,xab,No anaerobes found [xab],Other
+WHONET,xep,No enteric pathogens found,xep,No enteric pathogens found [xep],Other
+WHONET,xfu,No fungi found,xfu,No fungi found [xfu],Other
+WHONET,xmy,No mycobacteria found,xmy,No mycobacteria found [xmy],Other
+WHONET,xop,No parasites found,xop,No parasites found [xop],Other
+WHONET,xpa,No pathogens found,xpa,No pathogens found [xpa],Other
+WHONET,xsg,No significant growth found,xsg,No significant growth found [xsg],Other
+WHONET,noa,Nocardia abscessus,noa,Nocardia [NOC],Gram-positive
+WHONET,nas,Nocardia asteroides,nas,Nocardia [NOC],Gram-positive
+WHONET,nbr,Nocardia brasiliensis,nbr,Nocardia [NOC],Gram-positive
+WHONET,ncr,Nocardia carnea,ncr,Nocardia [NOC],Gram-positive
+WHONET,nco,Nocardia coeliaca,nco,Nocardia [NOC],Gram-positive
+WHONET,ncc,Nocardia crassostreae,ncc,Nocardia [NOC],Gram-positive
+WHONET,noy,Nocardia cyriacigeorgica,noy,Nocardia [NOC],Gram-positive
+WHONET,nfa,Nocardia farcinica,nfa,Nocardia [NOC],Gram-positive
+WHONET,nno,Nocardia nova,nno,Nocardia [NOC],Gram-positive
+WHONET,not,Nocardia otitidiscaviarum,not,Nocardia [NOC],Gram-positive
+WHONET,nop,Nocardia pseudobrasiliensis,nop,Nocardia [NOC],Gram-positive
+WHONET,ncs,Nocardia seriolae,ncs,Nocardia [NOC],Gram-positive
+WHONET,noc,Nocardia sp.,noc,Nocardia [NOC],Gram-positive
+WHONET,ntr,Nocardia transvalensis,ntr,Nocardia [NOC],Gram-positive
+WHONET,nda,Nocardiopsis dassonvillei,nda,Nocardiopsis [NOD],Gram-positive
+WHONET,nod,Nocardiopsis sp.,nod,Nocardiopsis [NOD],Gram-positive
+WHONET,nfr,Non-fermenting Gram negative rods,nfr,Non-fermenting Gram negative rods [nfr],Gram-negative
+WHONET,nov,Norovirus,nov,Norovirus [nov],Virus
+WHONET,nos,Nosema sp.,nos,Nosema [NOS],Parasite
+WHONET,oan,Ochrobactrum anthropi,oan,Ochrobactrum [OCH],Gram-negative
+WHONET,och,Ochrobactrum sp.,och,Ochrobactrum [OCH],Gram-negative
+WHONET,ocr,Ochroconis sp.,ocr,Ochroconis [OCR],Fungus
+WHONET,stw,Ochroconis tshawytschae,stw,Ochroconis [OCR],Fungus
+WHONET,obv,Ockelbovirus???,obv,Ockelbovirus??? [obv],Virus
+WHONET,bsp,Odoribacter splanchnicus (Bacteroides splanchnicus),bsp,Odoribacter [ODR],Parasite
+WHONET,ooe,Oenococcus oeni,ooe,Oenococcus [OEN],Gram-positive
+WHONET,oen,Oenococcus sp.,oen,Oenococcus [OEN],Gram-positive
+WHONET,oer,Oerskovia sp.,oer,Oerskovia [OER],Gram-positive
+WHONET,otu,Oerskovia turbata,otu,Oerskovia [OER],Gram-positive
+WHONET,hpo,Ogataea polymorpha (Hansenula polymorpha),hpo,Ogataea [OGA],Fungus
+WHONET,oli,Oligella sp.,oli,Oligella [OLI],Gram-negative
+WHONET,oul,Oligella ureolytica,oul,Oligella [OLI],Gram-negative
+WHONET,our,Oligella urethralis,our,Oligella [OLI],Gram-negative
+WHONET,lul,Olsenella uli (Lactobacillus uli),lul,Olsenella [OLS],Parasite
+WHONET,onc,Onchocerca sp.,onc,Onchocerca [ONC],Parasite
+WHONET,ovo,Onchocerca volvulus,ovo,Onchocerca [ONC],Parasite
+WHONET,oph,Ophiostoma sp.,oph,Ophiostoma [OPH],Fungus
+WHONET,ofe,Opisthorchis felineus,ofe,Opisthorchis [OPI],Parasite
+WHONET,opi,Opisthorchis sp.,opi,Opisthorchis [OPI],Parasite
+WHONET,ovi,Opisthorchis viverrini,ovi,Opisthorchis [OPI],Parasite
+WHONET,ora,Oral flora,ora,Oral flora [ora],Other
+WHONET,orv,Orf virus,orv,Orf virus [orv],Virus
+WHONET,ori,Orientia sp.,ori,Orientia [ORI],Gram-negative
+WHONET,ots,Orientia tsutsugamushi,ots,Orientia [ORI],Gram-negative
+WHONET,orh,Ornithobacterium rhinotracheale,orh,Ornithobacterium [ORN],Gram-negative
+WHONET,orn,Ornithobacterium sp.,orn,Ornithobacterium [ORN],Gram-negative
+WHONET,hvi,Orthohantavirus,hvi,Orthohantavirus [hvi],Virus
+WHONET,oth,Other,oth,Other [oth],Other
+WHONET,pac,Paecilomyces sp.,pac,Paecilomyces [PAC],Fungus
+WHONET,bal,Paenibacillus alvei (Bacillus alvei),bal,Paenibacillus [PAB],Gram-positive
+WHONET,pbl,Paenibacillus larvae,pbl,Paenibacillus [PAB],Gram-positive
+WHONET,bmc,Paenibacillus macerans,bmc,Paenibacillus [PAB],Gram-positive
+WHONET,bpo,Paenibacillus polymyxa (Bacillus polymyxa),bpo,Paenibacillus [PAB],Gram-positive
+WHONET,pab,Paenibacillus sp.,pab,Paenibacillus [PAB],Gram-positive
+WHONET,pnd,Pandoraea sp.,pnd,Pandoraea [PND],Gram-negative
+WHONET,eag,Pantoea agglomerans (Enterobacter agglomerans),eag,Enterobacteriaceae [EBC],Gram-negative
+WHONET,pan,Pantoea sp.,pan,Enterobacteriaceae [EBC],Gram-negative
+WHONET,cae,Papiliotrema laurentii,cae,Papiliotrema [PAP],Fungus
+WHONET,bds,Parabacteroides distasonis,bds,Parabacteroides [PBI],Parasite
+WHONET,bmr,Parabacteroides merdae,bmr,Parabacteroides [PBI],Parasite
+WHONET,pbi,Parabacteroides spp.,pbi,Parabacteroides [PBI],Parasite
+WHONET,pbr,Paracoccidioides brasiliensis,pbr,Paracoccidioides [PCC],Fungus
+WHONET,pcc,Paracoccidioides sp.,pcc,Paracoccidioides [PCC],Fungus
+WHONET,pcu,Paracoccus sp.,pcu,Paracoccus [PCU],Gram-negative
+WHONET,eo2,Paracoccus yeei,eo2,Paracoccus [PCU],Gram-negative
+WHONET,pmx,Paragonimus mexicanus,pmx,Paragonimus [PAO],Parasite
+WHONET,pao,Paragonimus sp.,pao,Paragonimus [PAO],Parasite
+WHONET,pwe,Paragonimus westermani,pwe,Paragonimus [PAO],Parasite
+WHONET,piv,Parainfluenza virus,piv,Parainfluenza virus [piv],Virus
+WHONET,pi1,Parainfluenza virus 1,pi1,Parainfluenza virus 1 [pi1],Virus
+WHONET,pi2,Parainfluenza virus 2,pi2,Parainfluenza virus 2 [pi2],Virus
+WHONET,pi3,Parainfluenza virus 3,pi3,Parainfluenza virus 3 [pi3],Virus
+WHONET,pi4,Parainfluenza virus 4,pi4,Parainfluenza virus 4 [pi4],Virus
+WHONET,mco,Paraphyton cookei,mco,Paraphyton [PPY],Fungus
+WHONET,ppy,Paraphyton sp.,ppy,Paraphyton [PPY],Fungus
+WHONET,par,Parasite,par,Parasite [par],Parasite
+WHONET,pmc,Parvimonas micra,pmc,Parvimonas [PVM],Parasite
+WHONET,pvm,Parvimonas sp.,pvm,Parvimonas [PVM],Parasite
+WHONET,b19,Parvovirus B19,b19,Parvovirus B19 [b19],Virus
+WHONET,abg,Passalurus ambiguus,abg,Passalurus [PSS],Parasite
+WHONET,pss,Passalurus sp.,pss,Passalurus [PSS],Parasite
+WHONET,pog,Pasteurella aerogenes,pog,Pasteurella [PAS],Gram-negative
+WHONET,pbe,Pasteurella bettyae,pbe,Pasteurella [PAS],Gram-negative
+WHONET,pcn,Pasteurella canis,pcn,Pasteurella [PAS],Gram-negative
+WHONET,pda,Pasteurella dagmatis,pda,Pasteurella [PAS],Gram-negative
+WHONET,pln,Pasteurella langaaensis,pln,Pasteurella [PAS],Gram-negative
+WHONET,ply,Pasteurella lymphangitidis,ply,Pasteurella [PAS],Gram-negative
+WHONET,pmr,Pasteurella mairii,pmr,Pasteurella [PAS],Gram-negative
+WHONET,pga,Pasteurella multocida ss. gallicida,pga,Pasteurella [PAS],Gram-negative
+WHONET,pam,Pasteurella multocida ss. multocida,pam,Pasteurella [PAS],Gram-negative
+WHONET,psp,Pasteurella multocida ss. septica,psp,Pasteurella [PAS],Gram-negative
+WHONET,ppn,Pasteurella pneumotropica,ppn,Pasteurella [PAS],Parasite
+WHONET,pas,Pasteurella sp.,pas,Pasteurella [PAS],Gram-negative
+WHONET,psm,Pasteurella stomatis,psm,Pasteurella [PAS],Gram-negative
+WHONET,pts,Pasteurella testudinis,pts,Pasteurella [PAS],Gram-negative
+WHONET,ef4,Pasteurella-like (CDC EF-4),ef4,Pasteurella [PAS],Gram-negative
+WHONET,pet,Pectinatus sp.,pet,Pectinatus [PET],Parasite
+WHONET,ect,Pectobacterium carotovorum carotovorum,ect,Enterobacteriaceae [EBC],Gram-negative
+WHONET,pec,Pectobacterium sp.,pec,Pectobacterium [PEC],Gram-negative
+WHONET,phu,Pediculus humanus,phu,Pediculus [PEU],Other
+WHONET,pcp,Pediculus humanus ss. capitis,pcp,Pediculus [PEU],Other
+WHONET,peu,Pediculus sp.,peu,Pediculus [PEU],Other
+WHONET,pdn,Pediococcus damnosus,pdn,Pediococcus [PED],Gram-positive
+WHONET,pai,Pediococcus lolii,pai,Pediococcus [PED],Gram-positive
+WHONET,ppv,Pediococcus parvulus,ppv,Pediococcus [PED],Gram-positive
+WHONET,ppo,Pediococcus pentosaceus,ppo,Pediococcus [PED],Gram-positive
+WHONET,ped,Pediococcus sp.,ped,Pediococcus [PED],Gram-positive
+WHONET,pel,Pelobacter sp.,pel,Pelobacter [PEL],Parasite
+WHONET,pen,Penicillium sp.,pen,Penicillium [PEN],Fungus
+WHONET,pni,Peptococcus niger,pni,Peptococcus [PEP],Parasite
+WHONET,pep,Peptococcus sp.,pep,Peptococcus [PEP],Parasite
+WHONET,ppa,Peptoniphilus asaccharolyticus,ppa,Peptoniphilus [PTP],Parasite
+WHONET,pid,Peptoniphilus indolicus,pid,Peptoniphilus [PTP],Parasite
+WHONET,pll,Peptoniphilus lacrimalis,pll,Peptoniphilus [PTP],Parasite
+WHONET,pes,Peptostreptococcus anaerobius,pes,Peptostreptococcus [PPT],Parasite
+WHONET,ppt,Peptostreptococcus sp.,ppt,Peptostreptococcus [PPT],Parasite
+WHONET,per,Periconia sp.,per,Periconia [PER],Fungus
+WHONET,phn,Phaeoannellomyces sp.,phn,Phaeoannellomyces [PHN],Fungus
+WHONET,phc,Phaeococcomyces sp.,phc,Phaeococcomyces [PHC],Fungus
+WHONET,phi,Phialophora sp.,phi,Phialophora [PHI],Fungus
+WHONET,pvc,Phialophora verrucosa,pvc,Phialophora [PHI],Fungus
+WHONET,phl,Phocaeicola spp.,phl,Phocaeicola [PHL],Parasite
+WHONET,bvu,Phocaeicola vulgatus (Bacteroides vulgatus),bvu,Phocaeicola [PHL],Parasite
+WHONET,pho,Phocanema sp.,pho,Phocanema [PHO],Parasite
+WHONET,phm,Phoma sp.,phm,Phoma [PHM],Fungus
+WHONET,pdm,Photobacterium damselae,pdm,Photobacterium [PHB],Gram-negative
+WHONET,pdp,Photobacterium damselae ss. piscicida,pdp,Photobacterium [PHB],Gram-negative
+WHONET,phb,Photobacterium sp.,phb,Photobacterium [PHB],Gram-negative
+WHONET,pfn,Pichia farinosa,pfn,Pichia [PIC],Fungus
+WHONET,cnv,Pichia norvegensis,cnv,Pichia [PIC],Fungus
+WHONET,pic,Pichia sp.,pic,Pichia [PIC],Fungus
+WHONET,phr,Piedraia hortae,phr,Piedraia [PIE],Fungus
+WHONET,pie,Piedraia sp.,pie,Piedraia [PIE],Fungus
+WHONET,pks,Piscirickettsia salmonis,pks,Piscirickettsia [PRK],Gram-negative
+WHONET,prk,Piscirickettsia sp.,prk,Piscirickettsia [PRK],Gram-negative
+WHONET,pit,Pityrosporum sp.,pit,Pityrosporum [PIT],Fungus
+WHONET,plc,Planococcus sp.,plc,Planococcus [PLC],Gram-positive
+WHONET,pfa,Plasmodium falciparum,pfa,Plasmodium [PLA],Parasite
+WHONET,pml,Plasmodium malariae,pml,Plasmodium [PLA],Parasite
+WHONET,pov,Plasmodium ovale,pov,Plasmodium [PLA],Parasite
+WHONET,pla,Plasmodium sp.,pla,Plasmodium [PLA],Parasite
+WHONET,pvi,Plasmodium vivax,pvi,Plasmodium [PLA],Parasite
+WHONET,pls,Pleistophora sp.,pls,Pleistophora [PLS],Parasite
+WHONET,psh,Plesiomonas shigelloides,psh,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ple,Plesiomonas sp.,ple,Enterobacteriaceae [EBC],Gram-negative
+WHONET,rov,Pleurothecium obovoideum,rov,Pleurothecium [PLT],Fungus
+WHONET,pca,Pneumocystis jiroveci,pca,Pneumocystis [PNE],Parasite
+WHONET,pne,Pneumocystis sp.,pne,Pneumocystis [PNE],Fungus
+WHONET,plv,Poliovirus,plv,Poliovirus [plv],Virus
+WHONET,paa,Porphyromonas asaccharolytica,paa,Porphyromonas [POR],Parasite
+WHONET,oca,Porphyromonas catoniae (Oribaculum catoniae),oca,Porphyromonas [POR],Parasite
+WHONET,peo,Porphyromonas endodontalis,peo,Porphyromonas [POR],Parasite
+WHONET,pgi,Porphyromonas gingivalis,pgi,Porphyromonas [POR],Parasite
+WHONET,pgg,Porphyromonas gingivicanis,pgg,Porphyromonas [POR],Parasite
+WHONET,ble,Porphyromonas levii (Bacteroides levii),ble,Porphyromonas [POR],Parasite
+WHONET,pmm,Porphyromonas macacae,pmm,Porphyromonas [POR],Parasite
+WHONET,por,Porphyromonas sp.,por,Porphyromonas [POR],Parasite
+WHONET,bbi,Prevotella bivia (Bacteroides bivius),bbi,Prevotella [PRT],Parasite
+WHONET,prb,Prevotella brevis,prb,Prevotella [PRT],Parasite
+WHONET,pbu,Prevotella buccae,pbu,Prevotella [PRT],Parasite
+WHONET,pbc,Prevotella buccalis,pbc,Prevotella [PRT],Parasite
+WHONET,pco,Prevotella corporis,pco,Prevotella [PRT],Parasite
+WHONET,pde,Prevotella dentalis,pde,Prevotella [PRT],Parasite
+WHONET,bde,Prevotella denticola (Bacteroides denticola),bde,Prevotella [PRT],Parasite
+WHONET,bdi,Prevotella disiens (Bacteroides disiens),bdi,Prevotella [PRT],Parasite
+WHONET,pea,Prevotella enoeca,pea,Prevotella [PRT],Parasite
+WHONET,php,Prevotella heparinolytica,php,Prevotella [PRT],Parasite
+WHONET,pin,Prevotella intermedia,pin,Prevotella [PRT],Parasite
+WHONET,plo,Prevotella loescheii,plo,Prevotella [PRT],Parasite
+WHONET,bme,Prevotella melaninogenica (Bacteroides melaninogenicus),bme,Prevotella [PRT],Parasite
+WHONET,png,Prevotella nigrescens,png,Prevotella [PRT],Parasite
+WHONET,pol,Prevotella oralis,pol,Prevotella [PRT],Parasite
+WHONET,poi,Prevotella oris,poi,Prevotella [PRT],Parasite
+WHONET,pou,Prevotella oulorum,pou,Prevotella [PRT],Parasite
+WHONET,pru,Prevotella ruminicola,pru,Prevotella [PRT],Parasite
+WHONET,prt,Prevotella sp.,prt,Prevotella [PRT],Parasite
+WHONET,pta,Prevotella tannerae,pta,Prevotella [PRT],Parasite
+WHONET,pvr,Prevotella veroralis,pvr,Prevotella [PRT],Parasite
+WHONET,pzg,Prevotella zoogleoformans,pzg,Prevotella [PRT],Parasite
+WHONET,pad,Propionibacterium avidum,pad,Propionibacterium [PRP],Parasite
+WHONET,pfr,Propionibacterium freudenreichii,pfr,Propionibacterium [PRP],Parasite
+WHONET,pgr,Propionibacterium granulosum,pgr,Propionibacterium [PRP],Parasite
+WHONET,pje,Propionibacterium jensenii,pje,Propionibacterium [PRP],Parasite
+WHONET,prp,Propionibacterium sp.,prp,Propionibacterium [PRP],Parasite
+WHONET,pth,Propionibacterium thoenii,pth,Propionibacterium [PRP],Parasite
+WHONET,prn,Propionigenium sp.,prn,Propionigenium [PRN],Parasite
+WHONET,plm,Propionimicrobium lymphophilum,plm,Propionimicrobium [PRO],Parasite
+WHONET,prs,Propionispira sp.,prs,Propionispira [PRS],Parasite
+WHONET,phs,Proteus hauseri,phs,Enterobacteriaceae [EBC],Gram-negative
+WHONET,pmi,Proteus mirabilis,pmi,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ppe,Proteus penneri,ppe,Enterobacteriaceae [EBC],Gram-negative
+WHONET,pr-,Proteus sp.,pr-,Enterobacteriaceae [EBC],Gram-negative
+WHONET,pvu,Proteus vulgaris,pvu,Enterobacteriaceae [EBC],Gram-negative
+WHONET,prc,Prototheca sp.,prc,Prototheca [PRC],Fungus
+WHONET,psg,Prototheca stagnorum,psg,Prototheca [PRC],Fungus
+WHONET,pwi,Prototheca wickerhamii,pwi,Prototheca [PRC],Fungus
+WHONET,pzo,Prototheca zopfii,pzo,Prototheca [PRC],Fungus
+WHONET,pal,Providencia alcalifaciens,pal,Enterobacteriaceae [EBC],Gram-negative
+WHONET,phe,Providencia heimbachae,phe,Enterobacteriaceae [EBC],Gram-negative
+WHONET,pre,Providencia rettgeri (Proteus rettgeri),pre,Enterobacteriaceae [EBC],Gram-negative
+WHONET,prg,Providencia rustigianii,prg,Enterobacteriaceae [EBC],Gram-negative
+WHONET,prv,Providencia sp.,prv,Enterobacteriaceae [EBC],Gram-negative
+WHONET,pst,Providencia stuartii,pst,Enterobacteriaceae [EBC],Gram-negative
+WHONET,psu,Providencia stuartii urea +,psu,Enterobacteriaceae [EBC],Gram-negative
+WHONET,pbo,Pseudallescheria boydii,pbo,Pseudallescheria [PSA],Fungus
+WHONET,psa,Pseudallescheria sp.,psa,Pseudallescheria [PSA],Fungus
+WHONET,plr,Pseudochaetosphaeronema larense,plr,Pseudochaetosphaeronema [PSC],Fungus
+WHONET,psc,Pseudochaetosphaeronema sp.,psc,Pseudochaetosphaeronema [PSC],Fungus
+WHONET,pba,Pseudoclavibacter alba,pba,Pseudoclavibacter [PSB],Gram-positive
+WHONET,psb,Pseudoclavibacter sp.,psb,Pseudoclavibacter [PSB],Gram-positive
+WHONET,bcp,Pseudoflavonifractor capillosus,bcp,Pseudoflavonifractor [PSE],Parasite
+WHONET,gpa,Pseudogymnoascus pannorum (Geomyces pannorum),gpa,Pseudogymnoascus [PSU],Fungus
+WHONET,pae,Pseudomonas aeruginosa,pae,Pseudomonas [PS-],Gram-negative
+WHONET,pag,Pseudomonas alcaligenes,pag,Pseudomonas [PS-],Gram-negative
+WHONET,pse,Pseudomonas anguilliseptica,pse,Pseudomonas [PS-],Gram-negative
+WHONET,pch,Pseudomonas chlororaphis,pch,Pseudomonas [PS-],Gram-negative
+WHONET,pcl,Pseudomonas citronellolis,pcl,Pseudomonas [PS-],Gram-negative
+WHONET,pfl,Pseudomonas fluorescens,pfl,Pseudomonas [PS-],Gram-negative
+WHONET,psr,Pseudomonas gessardii,psr,Pseudomonas [PS-],Gram-negative
+WHONET,clt,Pseudomonas luteola,clt,Pseudomonas [PS-],Gram-negative
+WHONET,pme,Pseudomonas mendocina,pme,Pseudomonas [PS-],Gram-negative
+WHONET,pnr,Pseudomonas nitroreducens,pnr,Pseudomonas [PS-],Gram-negative
+WHONET,pod,Pseudomonas otitidis,pod,Pseudomonas [PS-],Gram-negative
+WHONET,ppg,Pseudomonas pertucinogena,ppg,Pseudomonas [PS-],Gram-negative
+WHONET,pso,Pseudomonas plecoglossicida,pso,Pseudomonas [PS-],Gram-negative
+WHONET,ppl,Pseudomonas pseudoalcaligenes,ppl,Pseudomonas [PS-],Gram-negative
+WHONET,ppu,Pseudomonas putida,ppu,Pseudomonas [PS-],Gram-negative
+WHONET,ps-,Pseudomonas sp.,ps-,Pseudomonas [PS-],Gram-negative
+WHONET,pg1,Pseudomonas sp. group 1,pg1,Pseudomonas [PS-],Gram-negative
+WHONET,psz,Pseudomonas stutzeri,psz,Pseudomonas [PS-],Gram-negative
+WHONET,pvd,Pseudomonas viridiflava,pvd,Pseudomonas [PS-],Gram-negative
+WHONET,c4d,Pseudomonas-like group 2,c4d,Pseudomonas [PS-],Gram-negative
+WHONET,ppr,Pseudopropionibacterium propionicum (Propionibacterium propionicum),ppr,Pseudopropionibacterium [PUP],Parasite
+WHONET,pup,Pseudopropionibacterium sp.,pup,Pseudopropionibacterium [PUP],Parasite
+WHONET,eac,Pseudoramibacter alactolyticus,eac,Pseudoramibacter [PSD],Parasite
+WHONET,pim,Psychrobacter immobilis,pim,Psychrobacter [PSY],Gram-negative
+WHONET,mpp,Psychrobacter phenylpyruvicus,mpp,Psychrobacter [PSY],Gram-negative
+WHONET,psy,Psychrobacter sp.,psy,Psychrobacter [PSY],Gram-negative
+WHONET,ppb,Pthirus pubis,ppb,Pthirus [PHT],Parasite
+WHONET,pht,Pthirus sp.,pht,Pthirus [PHT],Parasite
+WHONET,pli,Purpureocillium lilacinum (Paecilomyces lilacinus),pli,Purpureocillium [PUR],Fungus
+WHONET,pis,Pythium insidiosum,pis,Pythium [PYT],Parasite
+WHONET,pyt,Pythium sp.,pyt,Pythium [PYT],Parasite
+WHONET,rav,Rabies virus,rav,Rabies virus [rav],Virus
+WHONET,raq,Rahnella aquatilis,raq,Enterobacteriaceae [EBC],Gram-negative
+WHONET,rah,Rahnella sp.,rah,Enterobacteriaceae [EBC],Gram-negative
+WHONET,reu,Ralstonia euphora,reu,Ralstonia [RAL],Gram-negative
+WHONET,rai,Ralstonia insidiosa,rai,Ralstonia [RAL],Gram-negative
+WHONET,ppi,Ralstonia pickettii (Pseudomonas pickettii),ppi,Ralstonia [RAL],Gram-negative
+WHONET,ral,Ralstonia sp.,ral,Ralstonia [RAL],Gram-negative
+WHONET,rac,Ramichloridium sp.,rac,Ramichloridium [RAC],Fungus
+WHONET,ram,Ramularia sp.,ram,Ramularia [RAM],Fungus
+WHONET,kor,Raoultella ornithinolytica (Klebsiella ornithinolytica),kor,Enterobacteriaceae [EBC],Gram-negative
+WHONET,kpl,Raoultella planticola (Klebsiella planticola),kpl,Enterobacteriaceae [EBC],Gram-negative
+WHONET,rao,Raoultella sp.,rao,Enterobacteriaceae [EBC],Gram-negative
+WHONET,kte,Raoultella terrigena (Klebsiella terrigena),kte,Enterobacteriaceae [EBC],Gram-negative
+WHONET,rej,Rejected sample,rej,Rejected sample [rej],
+WHONET,res,Renibacterium salmoninarum,res,Renibacterium [REN],Gram-positive
+WHONET,ren,Renibacterium sp.,ren,Renibacterium [REN],Gram-positive
+WHONET,rev,Reovirus,rev,Reovirus [rev],Virus
+WHONET,rsv,Respiratory syncytial virus,rsv,Respiratory syncytial virus [rsv],Virus
+WHONET,rin,Retortamonas intestinalis,rin,Retortamonas [RET],Parasite
+WHONET,ret,Retortamonas sp.,ret,Retortamonas [RET],Parasite
+WHONET,ras,Rhinocladiella aquaspersa,ras,Rhinocladiella [RHN],Fungus
+WHONET,rhn,Rhinocladiella sp.,rhn,Rhinocladiella [RHN],Fungus
+WHONET,rhv,Rhinovirus,rhv,Rhinovirus [rhv],Virus
+WHONET,atu,Rhizobium radiobacter,atu,Rhizobium [RZO],Gram-negative
+WHONET,rzo,Rhizobium sp.,rzo,Rhizobium [RZO],Gram-negative
+WHONET,rpu,Rhizomucor pusillus,rpu,Rhizomucor [RHI],Fungus
+WHONET,rhi,Rhizomucor sp.,rhi,Rhizomucor [RHI],Fungus
+WHONET,rar,Rhizopus arrhizus,rar,Rhizopus [RHZ],Fungus
+WHONET,rol,Rhizopus microsporus,rol,Rhizopus [RHZ],Fungus
+WHONET,rrz,Rhizopus microsporus var. rhizopodiformis,rrz,Rhizopus [RHZ],Fungus
+WHONET,ror,Rhizopus oryzae,ror,Rhizopus [RHZ],Fungus
+WHONET,rhz,Rhizopus sp.,rhz,Rhizopus [RHZ],Fungus
+WHONET,rst,Rhizopus stolonifer,rst,Rhizopus [RHZ],Fungus
+WHONET,req,Rhodococcus equi,req,Rhodococcus [RHD],Gram-positive
+WHONET,rrh,Rhodococcus rhodochrous,rrh,Rhodococcus [RHD],Gram-positive
+WHONET,rhd,Rhodococcus sp.,rhd,Rhodococcus [RHD],Gram-positive
+WHONET,rgl,Rhodotorula glutinis,rgl,Rhodotorula [RHO],Fungus
+WHONET,rmu,Rhodotorula mucilaginosa,rmu,Rhodotorula [RHO],Fungus
+WHONET,rpi,Rhodotorula pilimanae,rpi,Rhodotorula [RHO],Fungus
+WHONET,rru,Rhodotorula rubra,rru,Rhodotorula [RHO],Fungus
+WHONET,rho,Rhodotorula sp.,rho,Rhodotorula [RHO],Fungus
+WHONET,rak,Rickettsia akari,rak,Rickettsia [RIC],Gram-negative
+WHONET,rco,Rickettsia conorii,rco,Rickettsia [RIC],Gram-negative
+WHONET,rja,Rickettsia japonica,rja,Rickettsia [RIC],Gram-negative
+WHONET,rpw,Rickettsia prowazekii,rpw,Rickettsia [RIC],Gram-negative
+WHONET,rri,Rickettsia rickettsii,rri,Rickettsia [RIC],Gram-negative
+WHONET,ric,Rickettsia sp.,ric,Rickettsia [RIC],Gram-negative
+WHONET,ran,Riemerella anatipestifer,ran,Riemerella [RIE],Gram-negative
+WHONET,rie,Riemerella sp.,rie,Riemerella [RIE],Gram-negative
+WHONET,rik,Rikenella sp.,rik,Rikenella [RIK],Parasite
+WHONET,hna,Rodentolepis nana,hna,Rodentolepis [ROD],Parasite
+WHONET,rob,Roseburia sp.,rob,Roseburia [ROB],Parasite
+WHONET,rce,Roseomonas cervicalis,rce,Roseomonas [ROS],Gram-negative
+WHONET,ro4,Roseomonas genomospecies 4,ro4,Roseomonas [ROS],Gram-negative
+WHONET,ro5,Roseomonas genomospecies 5,ro5,Roseomonas [ROS],Gram-negative
+WHONET,ro6,Roseomonas genomospecies 6,ro6,Roseomonas [ROS],Gram-negative
+WHONET,rgi,Roseomonas gilardii,rgi,Roseomonas [ROS],Gram-negative
+WHONET,ros,Roseomonas sp.,ros,Roseomonas [ROS],Gram-negative
+WHONET,rtv,Rotavirus,rtv,Rotavirus [rtv],Virus
+WHONET,rde,Rothia dentocariosa,rde,Rothia [ROT],Gram-positive
+WHONET,rok,Rothia kristinae,rok,Rothia [ROT],Gram-positive
+WHONET,smg,Rothia mucilaginosa,smg,Rothia [ROT],Gram-positive
+WHONET,rot,Rothia sp.,rot,Rothia [ROT],Gram-positive
+WHONET,ruv,Rubella virus,ruv,Rubella virus [ruv],Virus
+WHONET,rub,Ruminobacter sp.,rub,Ruminobacter [RUB],Parasite
+WHONET,rum,Ruminococcus sp.,rum,Ruminococcus [RUM],Parasite
+WHONET,srv,SARS coronavirus,srv,SARS coronavirus [srv],Virus
+WHONET,c19,SARS-CoV-2,c19,SARS-CoV-2 [c19],Virus
+WHONET,smp,Saccharomonospora sp.,smp,Saccharomonospora [SMP],Gram-positive
+WHONET,svd,Saccharomonospora viridis,svd,Saccharomonospora [SMP],Gram-positive
+WHONET,sce,Saccharomyces cerevisiae,sce,Saccharomyces [SMY],Fungus
+WHONET,smy,Saccharomyces sp.,smy,Saccharomyces [SMY],Fungus
+WHONET,mre,Saccharopolyspora rectivirgula (Micropolyspora rectivirgula),mre,Saccharopolyspora [SAH],Gram-positive
+WHONET,sah,Saccharopolyspora sp.,sah,Saccharopolyspora [SAH],Gram-positive
+WHONET,aov,Salmonella Abortusovis,aov,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sag,Salmonella Agona,sag,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ams,Salmonella Amsterdam,ams,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sla,Salmonella Anatum,sla,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sav,Salmonella Arechavaleta,sav,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sba,Salmonella Bareilly,sba,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sbl,Salmonella Blockley,sbl,Enterobacteriaceae [EBC],Gram-negative
+WHONET,bon,Salmonella Bonn,bon,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sbm,Salmonella Bovismorbificans,sbm,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sbr,Salmonella Braenderup,sbr,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sbn,Salmonella Brandenburg,sbn,Enterobacteriaceae [EBC],Gram-negative
+WHONET,brd,Salmonella Bredeney,brd,Enterobacteriaceae [EBC],Gram-negative
+WHONET,cer,Salmonella Cerro,cer,Enterobacteriaceae [EBC],Gram-negative
+WHONET,hes,Salmonella Chester,hes,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sch,Salmonella Choleraesuis,sch,Enterobacteriaceae [EBC],Gram-negative
+WHONET,cop,Salmonella Copenhagen,cop,Enterobacteriaceae [EBC],Gram-negative
+WHONET,drb,Salmonella Derby,drb,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sdu,Salmonella Dublin,sdu,Enterobacteriaceae [EBC],Gram-negative
+WHONET,emk,Salmonella Emek,emk,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sen,Salmonella Enteritidis,sen,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sfa,Salmonella Falkensee,sfa,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sga,Salmonella Gallinarum,sga,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sgp,Salmonella Gallinarum biovar Pullorum,sgp,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sgi,Salmonella Give,sgi,Enterobacteriaceae [EBC],Gram-negative
+WHONET,gol,Salmonella Goldcoast,gol,Enterobacteriaceae [EBC],Gram-negative
+WHONET,g51,Salmonella Group 51 (O:51),g51,Enterobacteriaceae [EBC],Gram-negative
+WHONET,g52,Salmonella Group 52 (O:52),g52,Enterobacteriaceae [EBC],Gram-negative
+WHONET,g53,Salmonella Group 53 (O:53),g53,Enterobacteriaceae [EBC],Gram-negative
+WHONET,g54,Salmonella Group 54 (O:54),g54,Enterobacteriaceae [EBC],Gram-negative
+WHONET,g55,Salmonella Group 55 (O:55),g55,Enterobacteriaceae [EBC],Gram-negative
+WHONET,g56,Salmonella Group 56 (O:56),g56,Enterobacteriaceae [EBC],Gram-negative
+WHONET,g57,Salmonella Group 57 (O:57),g57,Enterobacteriaceae [EBC],Gram-negative
+WHONET,g58,Salmonella Group 58 (O:58),g58,Enterobacteriaceae [EBC],Gram-negative
+WHONET,g59,Salmonella Group 59 (O:59),g59,Enterobacteriaceae [EBC],Gram-negative
+WHONET,g60,Salmonella Group 60 (O:60),g60,Enterobacteriaceae [EBC],Gram-negative
+WHONET,g61,Salmonella Group 61 (O:61),g61,Enterobacteriaceae [EBC],Gram-negative
+WHONET,g62,Salmonella Group 62 (O:62),g62,Enterobacteriaceae [EBC],Gram-negative
+WHONET,g63,Salmonella Group 63 (O:63),g63,Enterobacteriaceae [EBC],Gram-negative
+WHONET,g64,Salmonella Group 64 (O:64),g64,Enterobacteriaceae [EBC],Gram-negative
+WHONET,g65,Salmonella Group 65 (O:65),g65,Enterobacteriaceae [EBC],Gram-negative
+WHONET,g66,Salmonella Group 66 (O:66),g66,Enterobacteriaceae [EBC],Gram-negative
+WHONET,g67,Salmonella Group 67 (O:67),g67,Enterobacteriaceae [EBC],Gram-negative
+WHONET,gra,Salmonella Group A (O:2),gra,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grb,Salmonella Group B (O:4),grb,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grc,"Salmonella Group C (C1-C4, C2-C3)",grc,Enterobacteriaceae [EBC],Gram-negative
+WHONET,gc1,Salmonella Group C1 (O:7),gc1,Enterobacteriaceae [EBC],Gram-negative
+WHONET,gc2,"Salmonella Group C2 (O:6,8)",gc2,Enterobacteriaceae [EBC],Gram-negative
+WHONET,gc3,Salmonella Group C3 (O:8),gc3,Enterobacteriaceae [EBC],Gram-negative
+WHONET,gc4,"Salmonella Group C4 (O:7,14)",gc4,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grd,"Salmonella Group D (D1, D2, D3)",grd,Enterobacteriaceae [EBC],Gram-negative
+WHONET,gd1,Salmonella Group D1 (O:9),gd1,Enterobacteriaceae [EBC],Gram-negative
+WHONET,gd2,"Salmonella Group D2 (O:9,46)",gd2,Enterobacteriaceae [EBC],Gram-negative
+WHONET,gd3,"Salmonella Group D3 (O:9,46,27)",gd3,Enterobacteriaceae [EBC],Gram-negative
+WHONET,gre,Salmonella Group E (E1-E2-E3),gre,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ge1,"Salmonella Group E1 (O:3,10)",ge1,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ge2,"Salmonella Group E2 (O:3,15)",ge2,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ge3,"Salmonella Group E3 (O:3,15,14)",ge3,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ge4,"Salmonella Group E4 (O:1,3,19)",ge4,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grf,Salmonella Group F (O:11),grf,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grg,Salmonella Group G (O:13) (G1-G2),grg,Enterobacteriaceae [EBC],Gram-negative
+WHONET,gg1,"Salmonella Group G1 (O:13,22)",gg1,Enterobacteriaceae [EBC],Gram-negative
+WHONET,gg2,"Salmonella Group G2 (O:13,23)",gg2,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grh,"Salmonella Group H (O:6,14)",grh,Enterobacteriaceae [EBC],Gram-negative
+WHONET,gri,Salmonella Group I (O:16),gri,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grj,Salmonella Group J (O:17),grj,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grk,Salmonella Group K (O:18),grk,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grl,Salmonella Group L (O:21),grl,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grm,Salmonella Group M (O:28),grm,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grn,Salmonella Group N (O:30),grn,Enterobacteriaceae [EBC],Gram-negative
+WHONET,gro,Salmonella Group O (O:35),gro,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grp,Salmonella Group P (O:38),grp,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grq,Salmonella Group Q (O:39),grq,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grr,Salmonella Group R (O:40),grr,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grs,Salmonella Group S (O:41),grs,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grt,Salmonella Group T (O:42),grt,Enterobacteriaceae [EBC],Gram-negative
+WHONET,gru,Salmonella Group U (O:43),gru,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grv,Salmonella Group V (O:44),grv,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grw,Salmonella Group W (O:45),grw,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grx,Salmonella Group X (O:47),grx,Enterobacteriaceae [EBC],Gram-negative
+WHONET,gry,Salmonella Group Y (O:48),gry,Enterobacteriaceae [EBC],Gram-negative
+WHONET,grz,Salmonella Group Z (O:50),grz,Enterobacteriaceae [EBC],Gram-negative
+WHONET,shr,Salmonella Hadar,shr,Enterobacteriaceae [EBC],Gram-negative
+WHONET,shg,Salmonella Heidelberg,shg,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ind,Salmonella Indiana,ind,Enterobacteriaceae [EBC],Gram-negative
+WHONET,inf,Salmonella Infantis,inf,Enterobacteriaceae [EBC],Gram-negative
+WHONET,isa,Salmonella Isangi,isa,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sjv,Salmonella Javiana,sjv,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ska,Salmonella Kaapstad,ska,Enterobacteriaceae [EBC],Gram-negative
+WHONET,skd,Salmonella Kedougou,skd,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ske,Salmonella Kentucky,ske,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sko,Salmonella Kottbus,sko,Enterobacteriaceae [EBC],Gram-negative
+WHONET,skr,Salmonella Krefeld,skr,Enterobacteriaceae [EBC],Gram-negative
+WHONET,lar,Salmonella Larochelle,lar,Enterobacteriaceae [EBC],Gram-negative
+WHONET,slx,Salmonella Lexington,slx,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sli,Salmonella Litchfield,sli,Enterobacteriaceae [EBC],Gram-negative
+WHONET,slv,Salmonella Livingstone,slv,Enterobacteriaceae [EBC],Gram-negative
+WHONET,lom,Salmonella Lomita,lom,Enterobacteriaceae [EBC],Gram-negative
+WHONET,slo,Salmonella London,slo,Enterobacteriaceae [EBC],Gram-negative
+WHONET,smh,Salmonella Manhattan,smh,Enterobacteriaceae [EBC],Gram-negative
+WHONET,smb,Salmonella Mbandaka,smb,Enterobacteriaceae [EBC],Gram-negative
+WHONET,smo,Salmonella Montevideo,smo,Enterobacteriaceae [EBC],Gram-negative
+WHONET,smn,Salmonella Muenchen,smn,Enterobacteriaceae [EBC],Gram-negative
+WHONET,smr,Salmonella Muenster,smr,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sna,Salmonella Narashino,sna,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sne,Salmonella Newport,sne,Enterobacteriaceae [EBC],Gram-negative
+WHONET,soh,Salmonella Ohio,soh,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sor,Salmonella Oranienburg,sor,Enterobacteriaceae [EBC],Gram-negative
+WHONET,soi,Salmonella Orion,soi,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sou,Salmonella Ouakam,sou,Enterobacteriaceae [EBC],Gram-negative
+WHONET,spm,Salmonella Panama,spm,Enterobacteriaceae [EBC],Gram-negative
+WHONET,pty,Salmonella Paratyphi,pty,Enterobacteriaceae [EBC],Gram-negative
+WHONET,saa,Salmonella Paratyphi A,saa,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sab,Salmonella Paratyphi B,sab,Enterobacteriaceae [EBC],Gram-negative
+WHONET,jav,Salmonella Paratyphi B var. Java,jav,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sac,Salmonella Paratyphi C,sac,Enterobacteriaceae [EBC],Gram-negative
+WHONET,spo,Salmonella Poona,spo,Enterobacteriaceae [EBC],Gram-negative
+WHONET,pot,Salmonella Potsdam,pot,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sre,Salmonella Reading,sre,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sri,Salmonella Rissen,sri,Enterobacteriaceae [EBC],Gram-negative
+WHONET,pau,Salmonella Saintpaul,pau,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ssd,Salmonella Sandiego,ssd,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ssw,Salmonella Schwarzengrund,ssw,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sse,Salmonella Senftenberg,sse,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ssy,Salmonella Stanley,ssy,Enterobacteriaceae [EBC],Gram-negative
+WHONET,tns,Salmonella Tennessee,tns,Enterobacteriaceae [EBC],Gram-negative
+WHONET,thm,Salmonella Thompson,thm,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sat,Salmonella Typhi,sat,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sam,Salmonella Typhimurium,sam,Enterobacteriaceae [EBC],Gram-negative
+WHONET,104,Salmonella Typhimurium DT 104,104,Enterobacteriaceae [EBC],Gram-negative
+WHONET,svc,Salmonella Typhimurium var. Copenhagen,svc,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sts,Salmonella Typhisuis,sts,Enterobacteriaceae [EBC],Gram-negative
+WHONET,svr,Salmonella Virchow,svr,Enterobacteriaceae [EBC],Gram-negative
+WHONET,svg,Salmonella Virginia,svg,Enterobacteriaceae [EBC],Gram-negative
+WHONET,swd,Salmonella Wandsworth,swd,Enterobacteriaceae [EBC],Gram-negative
+WHONET,swe,Salmonella Weltevreden,swe,Enterobacteriaceae [EBC],Gram-negative
+WHONET,swy,Salmonella Weybridge,swy,Enterobacteriaceae [EBC],Gram-negative
+WHONET,swo,Salmonella Worthington,swo,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sbg,Salmonella bongori,sbg,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ari,Salmonella enterica ss. arizonae (Subgroup IIIa),ari,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sdi,Salmonella enterica ss. diarizonae (Subgroup IIIb),sdi,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sec,Salmonella enterica ss. enterica (Subgroup I),sec,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sht,Salmonella enterica ss. houtenae (Subgroup IV),sht,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sii,Salmonella enterica ss. indica (Subgoup VI),sii,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ssl,Salmonella enterica ss. salamae (Subgroup II),ssl,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sal,Salmonella sp.,sal,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sro,Salmonella sp. (rough),sro,Enterobacteriaceae [EBC],Gram-negative
+WHONET,snt,"Salmonella sp., non-Typhi",snt,Enterobacteriaceae [EBC],Gram-negative
+WHONET,xtp,"Salmonella sp., non-typhoidal",xtp,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sno,"Salmonella sp., nontypable",sno,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sty,"Salmonella sp., typhoidal",sty,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sun,"Salmonella sp., unnamed",sun,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sbt,Salmonella subterranea,sbt,Enterobacteriaceae [EBC],Gram-negative
+WHONET,svs,Sapovirus,svs,Sapovirus [svs],Virus
+WHONET,gca,Saprochaete capitata (Geotrichum capitatum),gca,Saprochaete [SAP],Fungus
+WHONET,sar,Sarcina sp.,sar,Sarcina [SAR],Parasite
+WHONET,svn,Sarcina ventriculi,svn,Sarcina [SAR],Parasite
+WHONET,sao,Sarcinosporon sp.,sao,Sarcinosporon [SAO],Fungus
+WHONET,shs,Sarcocystis hominis,shs,Sarcocystis [SAY],Parasite
+WHONET,say,Sarcocystis sp.,say,Sarcocystis [SAY],Parasite
+WHONET,ssu,Sarcocystis suihominis,ssu,Sarcocystis [SAY],Parasite
+WHONET,sss,Sarcoptes scabiei,sss,Sarcoptes [SRP],Other
+WHONET,srp,Sarcoptes sp.,srp,Sarcoptes [SRP],Other
+WHONET,aki,Sarocladium kiliense (Acremonium kiliense),aki,Sarocladium [SAC],Fungus
+WHONET,sif,Scedosporium prolificans,sif,Scedosporium [SCD],Fungus
+WHONET,scd,Scedosporium sp.,scd,Scedosporium [SCD],Fungus
+WHONET,shm,Schistosoma haematobium,shm,Schistosoma [SCI],Parasite
+WHONET,sic,Schistosoma intercalatum,sic,Schistosoma [SCI],Parasite
+WHONET,sja,Schistosoma japonicum,sja,Schistosoma [SCI],Parasite
+WHONET,scm,Schistosoma mansoni,scm,Schistosoma [SCI],Parasite
+WHONET,sme,Schistosoma mekongi,sme,Schistosoma [SCI],Parasite
+WHONET,sci,Schistosoma sp.,sci,Schistosoma [SCI],Parasite
+WHONET,scs,Scolecobasidium constrictum,scs,Scolecobasidium [SCB],Fungus
+WHONET,shu,Scolecobasidium humicola,shu,Scolecobasidium [SCB],Fungus
+WHONET,scb,Scolecobasidium sp.,scb,Scolecobasidium [SCB],Fungus
+WHONET,scv,Scopulariopsis brevicaulis,scv,Scopulariopsis [SCO],Fungus
+WHONET,sco,Scopulariopsis sp.,sco,Scopulariopsis [SCO],Fungus
+WHONET,scy,Scytalidium sp.,scy,Scytalidium [SCY],Fungus
+WHONET,seb,Sebaldella sp.,seb,Sebaldella [SEB],Parasite
+WHONET,sea,Selenomonas artemidis,sea,Selenomonas [SEL],Parasite
+WHONET,sdn,Selenomonas dianae,sdn,Selenomonas [SEL],Parasite
+WHONET,sfl,Selenomonas flueggei,sfl,Selenomonas [SEL],Parasite
+WHONET,six,Selenomonas infelix,six,Selenomonas [SEL],Parasite
+WHONET,snx,Selenomonas noxia,snx,Selenomonas [SEL],Parasite
+WHONET,sel,Selenomonas sp.,sel,Selenomonas [SEL],Parasite
+WHONET,sls,Selenomonas sputigena,sls,Selenomonas [SEL],Parasite
+WHONET,spd,Sepedonium sp.,spd,Sepedonium [SPD],Fungus
+WHONET,sem,Serratia entomophila,sem,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sfi,Serratia ficaria,sfi,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sfo,Serratia fonticola,sfo,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sgr,Serratia grimesii,sgr,Enterobacteriaceae [EBC],Gram-negative
+WHONET,slq,Serratia liquefaciens,slq,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sma,Serratia marcescens,sma,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sod,Serratia odorifera,sod,Enterobacteriaceae [EBC],Gram-negative
+WHONET,so1,Serratia odorifera 1,so1,Enterobacteriaceae [EBC],Gram-negative
+WHONET,so2,Serratia odorifera 2,so2,Enterobacteriaceae [EBC],Gram-negative
+WHONET,spl,Serratia plymuthica,spl,Enterobacteriaceae [EBC],Gram-negative
+WHONET,spc,Serratia proteamaculans,spc,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sqv,Serratia quinivorans,sqv,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sru,Serratia rubidaea,sru,Enterobacteriaceae [EBC],Gram-negative
+WHONET,se-,Serratia sp.,se-,Enterobacteriaceae [EBC],Gram-negative
+WHONET,swl,Shewanella algae,swl,Shewanella [SHE],Parasite
+WHONET,sbe,Shewanella benthica,sbe,Shewanella [SHE],Gram-negative
+WHONET,shn,Shewanella hanedai,shn,Shewanella [SHE],Gram-negative
+WHONET,spf,Shewanella putrefaciens,spf,Shewanella [SHE],Gram-negative
+WHONET,she,Shewanella sp.,she,Shewanella [SHE],Gram-negative
+WHONET,shc,Shigella boydii,shc,Enterobacteriaceae [EBC],Gram-negative
+WHONET,b01,Shigella boydii serotype 1,b01,Enterobacteriaceae [EBC],Gram-negative
+WHONET,b10,Shigella boydii serotype 10,b10,Enterobacteriaceae [EBC],Gram-negative
+WHONET,b11,Shigella boydii serotype 11,b11,Enterobacteriaceae [EBC],Gram-negative
+WHONET,b12,Shigella boydii serotype 12,b12,Enterobacteriaceae [EBC],Gram-negative
+WHONET,b13,Shigella boydii serotype 13,b13,Enterobacteriaceae [EBC],Gram-negative
+WHONET,b14,Shigella boydii serotype 14,b14,Enterobacteriaceae [EBC],Gram-negative
+WHONET,b15,Shigella boydii serotype 15,b15,Enterobacteriaceae [EBC],Gram-negative
+WHONET,b16,Shigella boydii serotype 16,b16,Enterobacteriaceae [EBC],Gram-negative
+WHONET,b17,Shigella boydii serotype 17,b17,Enterobacteriaceae [EBC],Gram-negative
+WHONET,b18,Shigella boydii serotype 18,b18,Enterobacteriaceae [EBC],Gram-negative
+WHONET,b02,Shigella boydii serotype 2,b02,Enterobacteriaceae [EBC],Gram-negative
+WHONET,b03,Shigella boydii serotype 3,b03,Enterobacteriaceae [EBC],Gram-negative
+WHONET,b04,Shigella boydii serotype 4,b04,Enterobacteriaceae [EBC],Gram-negative
+WHONET,b05,Shigella boydii serotype 5,b05,Enterobacteriaceae [EBC],Gram-negative
+WHONET,b06,Shigella boydii serotype 6,b06,Enterobacteriaceae [EBC],Gram-negative
+WHONET,b07,Shigella boydii serotype 7,b07,Enterobacteriaceae [EBC],Gram-negative
+WHONET,b08,Shigella boydii serotype 8,b08,Enterobacteriaceae [EBC],Gram-negative
+WHONET,b09,Shigella boydii serotype 9,b09,Enterobacteriaceae [EBC],Gram-negative
+WHONET,bxx,"Shigella boydii, nontypable",bxx,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sha,Shigella dysenteriae,sha,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sd1,Shigella dysenteriae Type 1,sd1,Enterobacteriaceae [EBC],Gram-negative
+WHONET,d01,Shigella dysenteriae serotype 1,d01,Enterobacteriaceae [EBC],Gram-negative
+WHONET,d10,Shigella dysenteriae serotype 10,d10,Enterobacteriaceae [EBC],Gram-negative
+WHONET,d11,Shigella dysenteriae serotype 11,d11,Enterobacteriaceae [EBC],Gram-negative
+WHONET,d12,Shigella dysenteriae serotype 12,d12,Enterobacteriaceae [EBC],Gram-negative
+WHONET,d13,Shigella dysenteriae serotype 13,d13,Enterobacteriaceae [EBC],Gram-negative
+WHONET,d14,Shigella dysenteriae serotype 14,d14,Enterobacteriaceae [EBC],Gram-negative
+WHONET,d15,Shigella dysenteriae serotype 15,d15,Enterobacteriaceae [EBC],Gram-negative
+WHONET,d02,Shigella dysenteriae serotype 2,d02,Enterobacteriaceae [EBC],Gram-negative
+WHONET,d03,Shigella dysenteriae serotype 3,d03,Enterobacteriaceae [EBC],Gram-negative
+WHONET,d04,Shigella dysenteriae serotype 4,d04,Enterobacteriaceae [EBC],Gram-negative
+WHONET,d05,Shigella dysenteriae serotype 5,d05,Enterobacteriaceae [EBC],Gram-negative
+WHONET,d06,Shigella dysenteriae serotype 6,d06,Enterobacteriaceae [EBC],Gram-negative
+WHONET,d07,Shigella dysenteriae serotype 7,d07,Enterobacteriaceae [EBC],Gram-negative
+WHONET,d08,Shigella dysenteriae serotype 8,d08,Enterobacteriaceae [EBC],Gram-negative
+WHONET,d09,Shigella dysenteriae serotype 9,d09,Enterobacteriaceae [EBC],Gram-negative
+WHONET,dxx,"Shigella dysenteriae, nontypable",dxx,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sn1,"Shigella dysenteriae, not Type 1",sn1,Enterobacteriaceae [EBC],Gram-negative
+WHONET,shb,Shigella flexneri,shb,Enterobacteriaceae [EBC],Gram-negative
+WHONET,f01,Shigella flexneri serotype 1,f01,Enterobacteriaceae [EBC],Gram-negative
+WHONET,f1a,Shigella flexneri serotype 1a,f1a,Enterobacteriaceae [EBC],Gram-negative
+WHONET,f1b,Shigella flexneri serotype 1b,f1b,Enterobacteriaceae [EBC],Gram-negative
+WHONET,f02,Shigella flexneri serotype 2,f02,Enterobacteriaceae [EBC],Gram-negative
+WHONET,f2a,Shigella flexneri serotype 2a,f2a,Enterobacteriaceae [EBC],Gram-negative
+WHONET,f2b,Shigella flexneri serotype 2b,f2b,Enterobacteriaceae [EBC],Gram-negative
+WHONET,f03,Shigella flexneri serotype 3,f03,Enterobacteriaceae [EBC],Gram-negative
+WHONET,f3a,Shigella flexneri serotype 3a,f3a,Enterobacteriaceae [EBC],Gram-negative
+WHONET,f3b,Shigella flexneri serotype 3b,f3b,Enterobacteriaceae [EBC],Gram-negative
+WHONET,f04,Shigella flexneri serotype 4,f04,Enterobacteriaceae [EBC],Gram-negative
+WHONET,f4a,Shigella flexneri serotype 4a,f4a,Enterobacteriaceae [EBC],Gram-negative
+WHONET,f4b,Shigella flexneri serotype 4b,f4b,Enterobacteriaceae [EBC],Gram-negative
+WHONET,f4c,Shigella flexneri serotype 4c,f4c,Enterobacteriaceae [EBC],Gram-negative
+WHONET,f05,Shigella flexneri serotype 5,f05,Enterobacteriaceae [EBC],Gram-negative
+WHONET,f5a,Shigella flexneri serotype 5a,f5a,Enterobacteriaceae [EBC],Gram-negative
+WHONET,f5b,Shigella flexneri serotype 5b,f5b,Enterobacteriaceae [EBC],Gram-negative
+WHONET,f06,Shigella flexneri serotype 6,f06,Enterobacteriaceae [EBC],Gram-negative
+WHONET,fxx,"Shigella flexneri, nontypable",fxx,Enterobacteriaceae [EBC],Gram-negative
+WHONET,479,"Shigella flexneri, serogroup AA479",479,Enterobacteriaceae [EBC],Gram-negative
+WHONET,fvx,"Shigella flexneri, variant X",fvx,Enterobacteriaceae [EBC],Gram-negative
+WHONET,fvy,"Shigella flexneri, variant Y",fvy,Enterobacteriaceae [EBC],Gram-negative
+WHONET,shd,Shigella sonnei,shd,Enterobacteriaceae [EBC],Gram-negative
+WHONET,s01,Shigella sonnei Form I,s01,Enterobacteriaceae [EBC],Gram-negative
+WHONET,s02,Shigella sonnei Form II,s02,Enterobacteriaceae [EBC],Gram-negative
+WHONET,shi,Shigella sp.,shi,Enterobacteriaceae [EBC],Gram-negative
+WHONET,snd,"Shigella, non-dysenteriae",snd,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ebl,Shimwellia blattae (Escherichia blattae),ebl,Enterobacteriaceae [EBC],Gram-negative
+WHONET,sim,Simonsiella sp.,sim,Simonsiella [SIM],Gram-negative
+WHONET,sbi,Solibacillus silvestris,sbi,Solibacillus [SBC],Gram-positive
+WHONET,sbc,Solibacillus sp.,sbc,Solibacillus [SBC],Gram-positive
+WHONET,ctu,Solicoccozyma terrea,ctu,Solicoccozyma [SOL],Fungus
+WHONET,som,Solobacterium moorei,som,Solobacterium [SOB],Parasite
+WHONET,sob,Solobacterium sp.,sob,Solobacterium [SOB],Parasite
+WHONET,fmz,Sphingobacterium mizutaii,fmz,Sphingobacterium [SPB],Gram-negative
+WHONET,sml,Sphingobacterium multivorum,sml,Sphingobacterium [SPB],Gram-negative
+WHONET,spb,Sphingobacterium sp.,spb,Sphingobacterium [SPB],Gram-negative
+WHONET,ssv,Sphingobacterium spiritivorum,ssv,Sphingobacterium [SPB],Gram-negative
+WHONET,fth,Sphingobacterium thalpophilum (Flavobacterium thalpophilum),fth,Sphingobacterium [SPB],Gram-negative
+WHONET,spa,Sphingomonas paucimobilis,spa,Sphingomonas [SPH],Gram-negative
+WHONET,sph,Sphingomonas sp.,sph,Sphingomonas [SPH],Gram-negative
+WHONET,syc,Spilopsyllus cuniculi,syc,Spilopsyllus [PSL],Other
+WHONET,psl,Spilopsyllus sp.,psl,Spilopsyllus [PSL],Other
+WHONET,srm,Spirillum minus,srm,Spirillum [SPR],Bacterium
+WHONET,spr,Spirillum sp.,spr,Spirillum [SPR],Bacterium
+WHONET,svo,Spirillum volutans,svo,Spirillum [SPR],Bacterium
+WHONET,slp,Spirocerca lupi,slp,Spirocerca [PIR],Parasite
+WHONET,pir,Spirocerca sp.,pir,Spirocerca [PIR],Parasite
+WHONET,smd,Spirometra mansonoides,smd,Spirometra [SPI],Parasite
+WHONET,spi,Spirometra sp.,spi,Spirometra [SPI],Parasite
+WHONET,pnu,Spironucleus sp.,pnu,Spironucleus [PNU],Parasite
+WHONET,ssc,Sporobolomyces salmonicolor,ssc,Sporobolomyces [SPE],Fungus
+WHONET,spe,Sporobolomyces sp.,spe,Sporobolomyces [SPE],Fungus
+WHONET,cyr,Sporopachydermia cereana,cyr,Sporopachydermia [SYD],Fungus
+WHONET,slt,Sporopachydermia lactativora,slt,Sporopachydermia [SYD],Fungus
+WHONET,syd,Sporopachydermia sp.,syd,Sporopachydermia [SYD],Fungus
+WHONET,ssk,Sporothrix schenckii,ssk,Sporothrix [SPX],Fungus
+WHONET,spx,Sporothrix sp.,spx,Sporothrix [SPX],Fungus
+WHONET,ost,Sporothrix stenoceras (Ophiostoma stenoceras),ost,Sporothrix [SPX],Fungus
+WHONET,spt,Sporotrichum sp.,spt,Sporotrichum [SPT],Fungus
+WHONET,sby,Stachybotrys sp.,sby,Stachybotrys [SBT],Fungus
+WHONET,srg,Staphylococcus argenteus,srg,Staphylococcus [STA],Gram-positive
+WHONET,sae,Staphylococcus arlettae,sae,Staphylococcus [STA],Gram-positive
+WHONET,sau,Staphylococcus aureus ss. aureus,sau,Staphylococcus [STA],Gram-positive
+WHONET,sai,Staphylococcus auricularis,sai,Staphylococcus [STA],Gram-positive
+WHONET,sbs,Staphylococcus borealis,sbs,Staphylococcus [STA],Gram-positive
+WHONET,sca,Staphylococcus capitis ss. capitis,sca,Staphylococcus [STA],Gram-positive
+WHONET,sur,Staphylococcus capitis urealyticus,sur,Staphylococcus [STA],Gram-positive
+WHONET,scp,Staphylococcus caprae,scp,Staphylococcus [STA],Gram-positive
+WHONET,scu,Staphylococcus carnosus,scu,Staphylococcus [STA],Gram-positive
+WHONET,scg,Staphylococcus chromogenes,scg,Staphylococcus [STA],Gram-positive
+WHONET,stc,Staphylococcus cohnii ss. cohnii,stc,Staphylococcus [STA],Gram-positive
+WHONET,sul,Staphylococcus cohnii ss. urealyticus,sul,Staphylococcus [STA],Gram-positive
+WHONET,sde,Staphylococcus delphini,sde,Staphylococcus [STA],Gram-positive
+WHONET,sep,Staphylococcus epidermidis,sep,Staphylococcus [STA],Gram-positive
+WHONET,seq,Staphylococcus equorum,seq,Staphylococcus [STA],Gram-positive
+WHONET,sfe,Staphylococcus felis,sfe,Staphylococcus [STA],Gram-positive
+WHONET,sgl,Staphylococcus gallinarum,sgl,Staphylococcus [STA],Gram-positive
+WHONET,shl,Staphylococcus haemolyticus,shl,Staphylococcus [STA],Gram-positive
+WHONET,sho,Staphylococcus hominis ss. hominis,sho,Staphylococcus [STA],Gram-positive
+WHONET,snb,Staphylococcus hominis ss. novobiosepticus,snb,Staphylococcus [STA],Gram-positive
+WHONET,shy,Staphylococcus hyicus,shy,Staphylococcus [STA],Gram-positive
+WHONET,sit,Staphylococcus intermedius,sit,Staphylococcus [STA],Gram-positive
+WHONET,skl,Staphylococcus kloosii,skl,Staphylococcus [STA],Gram-positive
+WHONET,sle,Staphylococcus lentus,sle,Staphylococcus [STA],Gram-positive
+WHONET,slu,Staphylococcus lugdunensis,slu,Staphylococcus [STA],Gram-positive
+WHONET,sms,Staphylococcus muscae,sms,Staphylococcus [STA],Gram-positive
+WHONET,stt,Staphylococcus pasteuri,stt,Staphylococcus [STA],Gram-positive
+WHONET,sps,Staphylococcus piscifermentans,sps,Staphylococcus [STA],Gram-positive
+WHONET,psd,Staphylococcus pseudintermedius,psd,Staphylococcus [STA],Gram-positive
+WHONET,pps,Staphylococcus saccharolyticus,pps,Staphylococcus [STA],Parasite
+WHONET,ssb,Staphylococcus saprophyticus ss. bovis,ssb,Staphylococcus [STA],Gram-positive
+WHONET,sap,Staphylococcus saprophyticus ss. saprophyticus,sap,Staphylococcus [STA],Gram-positive
+WHONET,slc,Staphylococcus schleiferi ss. coagulans,slc,Staphylococcus [STA],Gram-positive
+WHONET,ssf,Staphylococcus schleiferi ss. schleiferi,ssf,Staphylococcus [STA],Gram-positive
+WHONET,ssr,Staphylococcus sciuri ss. sciuri,ssr,Staphylococcus [STA],Gram-positive
+WHONET,ssi,Staphylococcus simulans,ssi,Staphylococcus [STA],Gram-positive
+WHONET,sta,Staphylococcus sp.,sta,Staphylococcus [STA],Gram-positive
+WHONET,spv,Staphylococcus vitulinus,spv,Staphylococcus [STA],Gram-positive
+WHONET,swa,Staphylococcus warneri,swa,Staphylococcus [STA],Gram-positive
+WHONET,sxy,Staphylococcus xylosus,sxy,Staphylococcus [STA],Gram-positive
+WHONET,scn,"Staphylococcus, coagulase negative",scn,Staphylococcus [STA],Gram-positive
+WHONET,sc+,"Staphylococcus, coagulase positive",sc+,Staphylococcus [STA],Gram-positive
+WHONET,stl,Stemphylium sp.,stl,Stemphylium [STL],Fungus
+WHONET,stu,Stenella araguata,stu,Stenella [STN],Fungus
+WHONET,stn,Stenella sp.,stn,Stenella [STN],Fungus
+WHONET,pma,Stenotrophomonas maltophilia (Pseudomonas maltophilia),pma,Stenotrophomonas [STE],Gram-negative
+WHONET,ste,Stenotrophomonas sp.,ste,Stenotrophomonas [STE],Gram-negative
+WHONET,sto,Stomatococcus sp.,sto,Stomatococcus [STO],Gram-positive
+WHONET,smf,Streptobacillus moniliformis,smf,Streptobacillus [STB],Gram-negative
+WHONET,stb,Streptobacillus sp.,stb,Streptobacillus [STB],Gram-negative
+WHONET,sad,Streptococcus acidominimus,sad,Streptococcus [STR],Gram-positive
+WHONET,sgc,Streptococcus agalactiae,sgc,Streptococcus [STR],Gram-positive
+WHONET,sly,Streptococcus alactolyticus,sly,Streptococcus [STR],Gram-positive
+WHONET,san,Streptococcus anginosus,san,Streptococcus [STR],Gram-positive
+WHONET,sbo,Streptococcus bovis,sbo,Streptococcus [STR],Gram-positive
+WHONET,sb2,Streptococcus bovis II,sb2,Streptococcus [STR],Gram-positive
+WHONET,sbv,Streptococcus bovis-variant,sbv,Streptococcus [STR],Gram-positive
+WHONET,tcn,Streptococcus canis,tcn,Streptococcus [STR],Gram-positive
+WHONET,sct,Streptococcus constellatus,sct,Streptococcus [STR],Gram-positive
+WHONET,scc,Streptococcus criceti,scc,Streptococcus [STR],Gram-positive
+WHONET,src,Streptococcus cristatus,src,Streptococcus [STR],Gram-positive
+WHONET,sdo,Streptococcus downei,sdo,Streptococcus [STR],Gram-positive
+WHONET,sdy,Streptococcus dysgalactiae ss. dysgalactiae,sdy,Streptococcus [STR],Gram-positive
+WHONET,sqm,Streptococcus dysgalactiae ss. equisimilis,sqm,Streptococcus [STR],Gram-positive
+WHONET,squ,Streptococcus equi ss. equi,squ,Streptococcus [STR],Gram-positive
+WHONET,szo,Streptococcus equi ss. zooepidemicus,szo,Streptococcus [STR],Gram-positive
+WHONET,sqn,Streptococcus equinus,sqn,Streptococcus [STR],Gram-positive
+WHONET,sfr,Streptococcus ferus,sfr,Streptococcus [STR],Gram-positive
+WHONET,sgy,Streptococcus gallolyticus ss. gallolyticus,sgy,Streptococcus [STR],Gram-positive
+WHONET,spu,Streptococcus gallolyticus ss. pasteurianus,spu,Streptococcus [STR],Gram-positive
+WHONET,sgo,Streptococcus gordonii,sgo,Streptococcus [STR],Gram-positive
+WHONET,shf,Streptococcus hyointestinalis,shf,Streptococcus [STR],Gram-positive
+WHONET,sia,Streptococcus infantarius,sia,Streptococcus [STR],Gram-positive
+WHONET,sil,Streptococcus infantarius ss. coli,sil,Streptococcus [STR],Gram-positive
+WHONET,sir,Streptococcus infantarius ss. infantarius,sir,Streptococcus [STR],Gram-positive
+WHONET,sei,Streptococcus infantis,sei,Streptococcus [STR],Gram-positive
+WHONET,std,Streptococcus iniae,std,Streptococcus [STR],Gram-positive
+WHONET,sin,Streptococcus intermedius,sin,Streptococcus [STR],Gram-positive
+WHONET,lut,Streptococcus lutetiensis,lut,Streptococcus [STR],Gram-positive
+WHONET,smc,Streptococcus macacae,smc,Streptococcus [STR],Gram-positive
+WHONET,smi,Streptococcus milleri,smi,Streptococcus [STR],Gram-positive
+WHONET,smt,Streptococcus mitis,smt,Streptococcus [STR],Gram-positive
+WHONET,smu,Streptococcus mutans,smu,Streptococcus [STR],Gram-positive
+WHONET,sol,Streptococcus oralis,sol,Streptococcus [STR],Gram-positive
+WHONET,sgu,Streptococcus parasanguinis,sgu,Streptococcus [STR],Gram-positive
+WHONET,srh,Streptococcus phocae,srh,Streptococcus [STR],Gram-positive
+WHONET,spp,Streptococcus pleomorphus,spp,Streptococcus [STR],Parasite
+WHONET,spn,Streptococcus pneumoniae,spn,Streptococcus [STR],Gram-positive
+WHONET,sti,Streptococcus porcinus,sti,Streptococcus [STR],Gram-positive
+WHONET,pdo,Streptococcus pseudopneumoniae,pdo,Streptococcus [STR],Gram-positive
+WHONET,spy,Streptococcus pyogenes,spy,Streptococcus [STR],Gram-positive
+WHONET,srt,Streptococcus ratti,srt,Streptococcus [STR],Gram-positive
+WHONET,ssa,Streptococcus salivarius,ssa,Streptococcus [STR],Gram-positive
+WHONET,ssn,Streptococcus sanguinis,ssn,Streptococcus [STR],Gram-positive
+WHONET,ss1,Streptococcus sanguinis I,ss1,Streptococcus [STR],Gram-positive
+WHONET,ss2,Streptococcus sanguinis II,ss2,Streptococcus [STR],Gram-positive
+WHONET,ss3,Streptococcus sanguinis III,ss3,Streptococcus [STR],Gram-positive
+WHONET,sso,Streptococcus sobrinus,sso,Streptococcus [STR],Gram-positive
+WHONET,str,Streptococcus sp.,str,Streptococcus [STR],Gram-positive
+WHONET,sui,Streptococcus suis,sui,Streptococcus [STR],Gram-positive
+WHONET,sth,Streptococcus thoraltensis,sth,Streptococcus [STR],Gram-positive
+WHONET,sub,Streptococcus uberis,sub,Streptococcus [STR],Gram-positive
+WHONET,sve,Streptococcus vestibularis,sve,Streptococcus [STR],Gram-positive
+WHONET,svi,"Streptococcus viridans, alpha-hem.",svi,Streptococcus [STR],Gram-positive
+WHONET,dxe,"Streptococcus, Group D (non-enterococcal)",dxe,Streptococcus [STR],Gram-positive
+WHONET,bsa,"Streptococcus, beta-haem. Group A",bsa,Streptococcus [STR],Gram-positive
+WHONET,bsb,"Streptococcus, beta-haem. Group B",bsb,Streptococcus [STR],Gram-positive
+WHONET,bsc,"Streptococcus, beta-haem. Group C",bsc,Streptococcus [STR],Gram-positive
+WHONET,bse,"Streptococcus, beta-haem. Group E",bse,Streptococcus [STR],Gram-positive
+WHONET,bsf,"Streptococcus, beta-haem. Group F",bsf,Streptococcus [STR],Gram-positive
+WHONET,bsg,"Streptococcus, beta-haem. Group G",bsg,Streptococcus [STR],Gram-positive
+WHONET,bs-,"Streptococcus, beta-haemolytic",bs-,Streptococcus [STR],Gram-positive
+WHONET,sxa,"Streptococcus, beta-haemolytic (not Group A)",sxa,Streptococcus [STR],Gram-positive
+WHONET,map,"Streptococcus, microaerophilic",map,Streptococcus [STR],Gram-positive
+WHONET,sgm,"Streptococcus, non-haemolytic (gamma)",sgm,Streptococcus [STR],Gram-positive
+WHONET,snv,"Streptococcus, nutritionally variant",snv,Streptococcus [STR],Gram-positive
+WHONET,sgs,Streptomyces griseus,sgs,Streptomyces [STP],Gram-positive
+WHONET,spg,Streptomyces paraguayensis,spg,Streptomyces [STP],Gram-positive
+WHONET,ssm,Streptomyces somaliensis,ssm,Streptomyces [STP],Gram-positive
+WHONET,stp,Streptomyces sp.,stp,Streptomyces [STP],Gram-positive
+WHONET,stg,Strongyloides sp.,stg,Strongyloides [STG],Parasite
+WHONET,sst,Strongyloides stercoralis,sst,Strongyloides [STG],Parasite
+WHONET,sua,Succinimonas amylolytica,sua,Succinimonas [SUM],Parasite
+WHONET,sum,Succinimonas sp.,sum,Succinimonas [SUM],Parasite
+WHONET,suc,Succinivibrio sp.,suc,Succinivibrio [SUC],Parasite
+WHONET,sid,Suttonella indologenes,sid,Suttonella [SUT],Gram-negative
+WHONET,sut,Suttonella sp.,sut,Suttonella [SUT],Gram-negative
+WHONET,syn,Syncephalastrum sp.,syn,Syncephalastrum [SYN],Fungus
+WHONET,ttv,TT virus,ttv,TT virus [ttv],Virus
+WHONET,dca,Taenia canina,dca,Taenia [TAE],Parasite
+WHONET,hdi,Taenia diminuta (Hymenolepis diminuta),hdi,Taenia [TAE],Parasite
+WHONET,tsa,Taenia saginata,tsa,Taenia [TAE],Parasite
+WHONET,tso,Taenia solium,tso,Taenia [TAE],Parasite
+WHONET,tae,Taenia sp.,tae,Taenia [TAE],Parasite
+WHONET,pmn,Talaromyces marneffei,pmn,Talaromyces [TLA],Fungus
+WHONET,bfo,Tannerella forsythia (Bacteroides forsythus),bfo,Tannerella [TNN],Parasite
+WHONET,lma,Tatlockia maceachernii (Legionella maceachernii),lma,Tatlockia [TAL],Gram-negative
+WHONET,lmc,Tatlockia micdadei,lmc,Tatlockia [TAL],Gram-negative
+WHONET,tal,Tatlockia sp.,tal,Tatlockia [TAL],Gram-negative
+WHONET,tpt,Tatumella ptyseos,tpt,Enterobacteriaceae [EBC],Gram-negative
+WHONET,tat,Tatumella sp.,tat,Enterobacteriaceae [EBC],Gram-negative
+WHONET,tpu,Tausonia pullulans (Trichosporon pullulans),tpu,Tausonia [TAU],Fungus
+WHONET,heq,Taylorella equigenitalis (Haemophilus equigenitalis),heq,Taylorella [TAY],Gram-negative
+WHONET,tay,Taylorella sp.,tay,Taylorella [TAY],Gram-negative
+WHONET,tnm,Tenacibaculum maritimum,tnm,Tenacibaculum [TNB],Gram-negative
+WHONET,tnb,Tenacibaculum sp.,tnb,Tenacibaculum [TNB],Gram-negative
+WHONET,eso,Tetragenococcus solitarius (Enterococcus solitarius),eso,Tetragenococcus [TET],Gram-positive
+WHONET,tia,Theileria annulata,tia,Theileria [THI],Parasite
+WHONET,til,Theileria lestoquardi,til,Theileria [THI],Parasite
+WHONET,tir,Theileria orientalis,tir,Theileria [THI],Parasite
+WHONET,tio,Theileria ovis,tio,Theileria [THI],Parasite
+WHONET,tip,Theileria parva,tip,Theileria [THI],Parasite
+WHONET,tie,Theileria separata,tie,Theileria [THI],Parasite
+WHONET,thi,Theileria sp.,thi,Theileria [THI],Parasite
+WHONET,the,Thelazia sp.,the,Thelazia [THE],Parasite
+WHONET,tbv,Tick-borne encephalitis virus,tbv,Tick-borne encephalitis virus [tbv],Virus
+WHONET,tpr,Tissierella praeacuta,tpr,Tissierella [TIS],Parasite
+WHONET,tis,Tissierella sp.,tis,Tissierella [TIS],Parasite
+WHONET,tor,Torulopsis sp.,tor,Torulopsis [TOR],Fungus
+WHONET,txs,Toxocara canis,txs,Toxocara [TOX],Parasite
+WHONET,txc,Toxocara cati,txc,Toxocara [TOX],Parasite
+WHONET,tox,Toxocara sp.,tox,Toxocara [TOX],Parasite
+WHONET,tgo,Toxoplasma gondii,tgo,Toxoplasma [TOP],Parasite
+WHONET,top,Toxoplasma sp.,top,Toxoplasma [TOP],Parasite
+WHONET,tgu,Trabulsiella guamensis (CDC Enteric Group 90),tgu,Enterobacteriaceae [EBC],Gram-negative
+WHONET,trb,Trabulsiella sp.,trb,Enterobacteriaceae [EBC],Gram-negative
+WHONET,tmd,Trematode,tmd,Trematode [tmd],Parasite
+WHONET,tct,Treponema carateum,tct,Treponema [TRE],Bacterium
+WHONET,tde,Treponema denticola,tde,Treponema [TRE],Bacterium
+WHONET,ten,Treponema pallidum ss. endemicum,ten,Treponema [TRE],Bacterium
+WHONET,tpa,Treponema pallidum ss. pallidum,tpa,Treponema [TRE],Bacterium
+WHONET,tpp,Treponema pallidum ss. pertenue,tpp,Treponema [TRE],Bacterium
+WHONET,tph,Treponema phagedensis,tph,Treponema [TRE],Bacterium
+WHONET,trf,Treponema refringens,trf,Treponema [TRE],Bacterium
+WHONET,tre,Treponema sp.,tre,Treponema [TRE],Bacterium
+WHONET,trn,Trichinella sp.,trn,Trichinella [TRN],Parasite
+WHONET,tsp,Trichinella spiralis,tsp,Trichinella [TRN],Parasite
+WHONET,trd,Trichoderma sp.,trd,Trichoderma [TRD],Fungus
+WHONET,tga,Trichomonas gallinae,tga,Trichomonas [TRM],Parasite
+WHONET,tho,Trichomonas hominis,tho,Trichomonas [TRM],Parasite
+WHONET,trm,Trichomonas sp.,trm,Trichomonas [TRM],Parasite
+WHONET,ttn,Trichomonas tenax,ttn,Trichomonas [TRM],Parasite
+WHONET,tva,Trichomonas vaginalis,tva,Trichomonas [TRM],Parasite
+WHONET,cci,Trichomonascus ciferrii (Candida ciferrii),cci,Trichomonascus [TMS],Fungus
+WHONET,tms,Trichomonascus sp.,tms,Trichomonascus [TMS],Fungus
+WHONET,taj,Trichophyton ajelloi,taj,Trichophyton [TRY],Fungus
+WHONET,tbh,Trichophyton benhamiae,tbh,Trichophyton [TRY],Fungus
+WHONET,tco,Trichophyton concentricum,tco,Trichophyton [TRY],Fungus
+WHONET,teq,Trichophyton equinum,teq,Trichophyton [TRY],Fungus
+WHONET,tyi,Trichophyton indotineae,tyi,Trichophyton [TRY],Fungus
+WHONET,tmg,Trichophyton megninii,tmg,Trichophyton [TRY],Fungus
+WHONET,tme,Trichophyton mentagrophytes,tme,Trichophyton [TRY],Fungus
+WHONET,tru,Trichophyton rubrum,tru,Trichophyton [TRY],Fungus
+WHONET,tsc,Trichophyton schoenleinii,tsc,Trichophyton [TRY],Fungus
+WHONET,tsu,Trichophyton soudanense,tsu,Trichophyton [TRY],Fungus
+WHONET,try,Trichophyton sp.,try,Trichophyton [TRY],Fungus
+WHONET,tte,Trichophyton terrestre,tte,Trichophyton [TRY],Fungus
+WHONET,tto,Trichophyton tonsurans,tto,Trichophyton [TRY],Fungus
+WHONET,tve,Trichophyton verrucosum,tve,Trichophyton [TRY],Fungus
+WHONET,tvi,Trichophyton violaceum,tvi,Trichophyton [TRY],Fungus
+WHONET,tya,Trichophyton yaoundei,tya,Trichophyton [TRY],Fungus
+WHONET,tas,Trichosporon asahii,tas,Trichosporon [TRI],Fungus
+WHONET,sik,Trichosporon inkin,sik,Trichosporon [TRI],Fungus
+WHONET,tri,Trichosporon sp.,tri,Trichosporon [TRI],Fungus
+WHONET,trs,Trichostrongylus sp.,trs,Trichostrongylus [TRS],Parasite
+WHONET,trc,Trichuris sp.,trc,Trichuris [TRC],Parasite
+WHONET,ttr,Trichuris trichiura,ttr,Trichuris [TRC],Parasite
+WHONET,tro,Tricothecium roseum,tro,Tricothecium [TRT],Fungus
+WHONET,trt,Tricothecium sp.,trt,Tricothecium [TRT],Fungus
+WHONET,ttc,Tritrichomonas sp.,ttc,Tritrichomonas [TTC],Parasite
+WHONET,tfo,Tritrichomonas suis (Tritrichomonas foetus),tfo,Tritrichomonas [TTC],Parasite
+WHONET,tym,Tropheryma sp.,tym,Tropheryma [TYM],Bacterium
+WHONET,tyw,Tropheryma whipplei,tyw,Tropheryma [TYM],Bacterium
+WHONET,tbn,Trueperella bernardiae,tbn,Trueperella [TRL],Gram-positive
+WHONET,apy,Trueperella pyogenes (Actinomyces pyogenes),apy,Trueperella [TRL],Gram-positive
+WHONET,apk,Trueperella pyogenes-like bacteria,apk,Trueperella [TRL],Gram-positive
+WHONET,trl,Trueperella sp.,trl,Trueperella [TRL],Gram-positive
+WHONET,trr,Trypanosoma brucei ss. brucei,trr,Trypanosoma [TRP],Parasite
+WHONET,tbr,Trypanosoma brucei ss. gambiense,tbr,Trypanosoma [TRP],Parasite
+WHONET,trh,Trypanosoma brucei ss. rhodesiense,trh,Trypanosoma [TRP],Parasite
+WHONET,trg,Trypanosoma congolense,trg,Trypanosoma [TRP],Parasite
+WHONET,tcr,Trypanosoma cruzi,tcr,Trypanosoma [TRP],Parasite
+WHONET,tye,Trypanosoma evansi,tye,Trypanosoma [TRP],Parasite
+WHONET,tra,Trypanosoma rangeli,tra,Trypanosoma [TRP],Parasite
+WHONET,trp,Trypanosoma sp.,trp,Trypanosoma [TRP],Parasite
+WHONET,trv,Trypanosoma vivax,trv,Trypanosoma [TRP],Parasite
+WHONET,tpm,Tsukamurella paurometabola,tpm,Tsukamurella [TSK],Gram-positive
+WHONET,tsk,Tsukamurella sp.,tsk,Tsukamurella [TSK],Gram-positive
+WHONET,tot,Turicella otitidis,tot,Turicella [TUR],Gram-positive
+WHONET,tur,Turicella sp.,tur,Turicella [TUR],Gram-positive
+WHONET,ulo,Ulocladium sp.,ulo,Ulocladium [ULO],Fungus
+WHONET,unk,Unknown,unk,Unknown [unk],Other
+WHONET,urp,Ureaplasma parvum,urp,Ureaplasma [URE],Bacterium
+WHONET,ure,Ureaplasma sp.,ure,Ureaplasma [URE],Bacterium
+WHONET,uur,Ureaplasma urealyticum,uur,Ureaplasma [URE],Bacterium
+WHONET,vvi,Vaccinia virus,vvi,Vaccinia virus [vvi],Virus
+WHONET,vag,Vaginal flora,vag,Vaginal flora [vag],Other
+WHONET,vgs,Vagococcus salmoninarum,vgs,Vagococcus [VGC],Gram-positive
+WHONET,vgc,Vagococcus sp.,vgc,Vagococcus [VGC],Gram-positive
+WHONET,chu,Vanrija humicola (Candida humicola),chu,Vanrija [VAN],Fungus
+WHONET,van,Vanrija sp.,van,Vanrija [VAN],Fungus
+WHONET,vzv,Varicella zoster virus,vzv,Varicella zoster virus [vzv],Virus
+WHONET,vpa,Veillonella parvula,vpa,Veillonella [VEI],Parasite
+WHONET,vei,Veillonella sp.,vei,Veillonella [VEI],Parasite
+WHONET,ver,Verticillium sp.,ver,Verticillium [VER],Fungus
+WHONET,vie,Vibrio aestuarianus,vie,Vibrio [VI-],Gram-negative
+WHONET,val,Vibrio alginolyticus,val,Vibrio [VI-],Gram-negative
+WHONET,via,Vibrio anguillarum,via,Vibrio [VI-],Gram-negative
+WHONET,vic,Vibrio cholerae,vic,Vibrio [VI-],Gram-negative
+WHONET,vel,Vibrio cholerae El Tor,vel,Vibrio [VI-],Gram-negative
+WHONET,vo1,Vibrio cholerae O1,vo1,Vibrio [VI-],Gram-negative
+WHONET,vhi,Vibrio cholerae O1 Hikojima,vhi,Vibrio [VI-],Gram-negative
+WHONET,vin,Vibrio cholerae O1 Inaba,vin,Vibrio [VI-],Gram-negative
+WHONET,vog,Vibrio cholerae O1 Ogawa,vog,Vibrio [VI-],Gram-negative
+WHONET,139,Vibrio cholerae O139,139,Vibrio [VI-],Gram-negative
+WHONET,vx1,"Vibrio cholerae non O1, non O139",vx1,Vibrio [VI-],Gram-negative
+WHONET,vci,Vibrio cincinnatiensis,vci,Vibrio [VI-],Gram-negative
+WHONET,vfl,Vibrio fluvialis,vfl,Vibrio [VI-],Gram-negative
+WHONET,vfu,Vibrio furnissii,vfu,Vibrio [VI-],Gram-negative
+WHONET,vca,Vibrio harveyi (Vibrio carchariae),vca,Vibrio [VI-],Gram-negative
+WHONET,vme,Vibrio metschnikovii,vme,Vibrio [VI-],Gram-negative
+WHONET,vmi,Vibrio mimicus,vmi,Vibrio [VI-],Gram-negative
+WHONET,vip,Vibrio parahaemolyticus,vip,Vibrio [VI-],Gram-negative
+WHONET,lpe,Vibrio pelagius (Listonella pelagia),lpe,Vibrio [VI-],Gram-negative
+WHONET,vi-,Vibrio sp.,vi-,Vibrio [VI-],Gram-negative
+WHONET,vvu,Vibrio vulnificus,vvu,Vibrio [VI-],Gram-negative
+WHONET,bpn,Virgibacillus pantothenticus,bpn,Virgibacillus [VIR],Gram-positive
+WHONET,psi,Vogesella indigofera,psi,Vogesella [VGS],Gram-negative
+WHONET,vsg,Vogesella sp.,vsg,Vogesella [VGS],Gram-negative
+WHONET,wal,Wallemia sp.,wal,Wallemia [WAL],Fungus
+WHONET,wan,Wangiella sp.,wan,Wangiella [WAN],Fungus
+WHONET,wee,Weeksella sp.,wee,Weeksella [WEE],Gram-negative
+WHONET,wvi,Weeksella virosa,wvi,Weeksella [WEE],Gram-negative
+WHONET,wco,Weissella confusa,wco,Weissella [WEI],Parasite
+WHONET,wei,Weissella sp.,wei,Weissella [WEI],Parasite
+WHONET,wnv,West Nile virus,wnv,West Nile virus [wnv],Virus
+WHONET,cnp,Wickerhamomyces anomalus,cnp,Wickerhamomyces [WIC],Fungus
+WHONET,wic,Wickerhamomyces sp.,wic,Wickerhamomyces [WIC],Fungus
+WHONET,wol,Wolinella sp.,wol,Wolinella [WOL],Parasite
+WHONET,wsu,Wolinella succinogenes,wsu,Wolinella [WOL],Parasite
+WHONET,wba,Wuchereria bancrofti,wba,Wuchereria [WUC],Parasite
+WHONET,wuc,Wuchereria sp.,wuc,Wuchereria [WUC],Parasite
+WHONET,xan,Xanthomonas sp.,xan,Xanthomonas [XAN],Gram-negative
+WHONET,arf,Xenoacremonium recifei,arf,Candidatus [XEN],Fungus
+WHONET,xyl,Xylohypha sp.,xyl,Xylohypha [XYL],Fungus
+WHONET,yam,Yamadazyma sp.,yam,Yamadazyma [YAM],Fungus
+WHONET,ctn,Yamadazyma tenuis,ctn,Yamadazyma [YAM],Fungus
+WHONET,clp,Yarrowia lipolytica,clp,Yarrowia [YAR],Fungus
+WHONET,yar,Yarrowia sp.,yar,Yarrowia [YAR],Fungus
+WHONET,yea,Yeast,yea,Yeast [yea],Fungus
+WHONET,yxa,"Yeast, not C. albicans",yxa,"Yeast, not C. albicans [yxa]",Fungus
+WHONET,yal,Yersinia aldovae,yal,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ybe,Yersinia bercovieri,ybe,Enterobacteriaceae [EBC],Gram-negative
+WHONET,yen,Yersinia enterocolitica,yen,Enterobacteriaceae [EBC],Gram-negative
+WHONET,yfr,Yersinia frederiksenii,yfr,Enterobacteriaceae [EBC],Gram-negative
+WHONET,yin,Yersinia intermedia,yin,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ykr,Yersinia kristensenii,ykr,Enterobacteriaceae [EBC],Gram-negative
+WHONET,ymo,Yersinia mollaretii,ymo,Enterobacteriaceae [EBC],Gram-negative
+WHONET,yep,Yersinia pestis,yep,Enterobacteriaceae [EBC],Gram-negative
+WHONET,yes,Yersinia pseudotuberculosis,yes,Enterobacteriaceae [EBC],Gram-negative
+WHONET,yro,Yersinia rohdei,yro,Enterobacteriaceae [EBC],Gram-negative
+WHONET,yru,Yersinia ruckeri,yru,Enterobacteriaceae [EBC],Gram-negative
+WHONET,yer,Yersinia sp.,yer,Enterobacteriaceae [EBC],Gram-negative
+WHONET,yre,Yokenella regensburgei (Kos. trabulsii),yre,Enterobacteriaceae [EBC],Gram-negative
+WHONET,yok,Yokenella sp.,yok,Enterobacteriaceae [EBC],Gram-negative
+WHONET,zik,Zika virus,zik,Zika virus [zik],Virus

@@ -1,2 +1,6 @@
 name,displayKey,active,localization:en,localization:fr
-
+Management & support,nce.category.general,Y,Management & support,
+Pre-examination – request,nce.category.order,Y,Pre-examination – request,
+Pre-examination – sample,nce.category.sample,Y,Pre-examination – sample,
+Analysis,nce.category.analysis,Y,Examination,
+Post-examination,nce.category.postAnalytical,Y,Post-examination,

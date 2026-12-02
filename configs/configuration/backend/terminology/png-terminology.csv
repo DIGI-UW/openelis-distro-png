@@ -1,0 +1,26 @@
+testName,sampleType,componentCode,source,code,relationship,displayName
+Remel Cryptococcus Antigen,,TITRE,LOINC,11473-6,SAME_AS,Titre (if reactive)
+EUROIMMUN Measles IgM,,,LOINC,35276-5,SAME_AS,Measles IgM antibody
+EUROIMMUN Measles IgM,,PRIMARY,LOINC,35276-5,SAME_AS,Measles IgM
+EUROIMMUN Rubella IgM,,PRIMARY,LOINC,24116-6,SAME_AS,Rubella IgM
+EUROIMMUN Rubella IgM,,,LOINC,24116-6,SAME_AS,Rubella IgM antibody
+InBios DENV IgM,,PRIMARY,LOINC,29663-2,SAME_AS,Dengue IgM
+InBios DENV IgM,,,LOINC,29663-2,SAME_AS,Dengue IgM antibody
+Ziehl-Neelsen stain,,,LOINC,11545-1,SAME_AS,
+StrongStep Cryptococcal Antigen,,TITRE,LOINC,11473-6,SAME_AS,Titre (if reactive)
+StrongStep Cryptococcal Antigen,,,LOINC,70910-5,SAME_AS,Cryptococcal antigen – lateral flow with titre
+StrongStep Cryptococcal Antigen,,PRIMARY,LOINC,70910-5,SAME_AS,Result
+Malaria Blood Film Examination,,,LOINC,32700-7,SAME_AS,
+BioFire Respiratory Panel 2.1plus,,COVHKU1,LOINC,82161-1,SAME_AS,Coronavirus HKU1
+BioFire Respiratory Panel 2.1plus,,COVNL63,LOINC,82162-9,SAME_AS,Coronavirus NL63
+BioFire Respiratory Panel 2.1plus,,COVOC43,LOINC,82164-5,SAME_AS,Coronavirus OC43
+BioFire Respiratory Panel 2.1plus,,COV229E,LOINC,82163-7,SAME_AS,Coronavirus 229E
+BioFire Respiratory Panel 2.1plus,,,LOINC,82159-5,SAME_AS,Respiratory pathogens – multiplex PCR
+BIOCREDIT Dengue NS1 Ag + Ab Duo – Rapigen,,,LOINC,75377-2,SAME_AS,Dengue NS1 antigen and IgM/IgG antibody – rapid test
+Xpert HIV-1 Viral Load XC,,,LOINC,20447-9,SAME_AS,HIV-1 viral load
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,FLUB,LOINC,92141-1,SAME_AS,Influenza B
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,EIC_CT,LOINC,68993-5,SAME_AS,Endogenous IC (RNase P) Ct
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,RSV,LOINC,92131-2,SAME_AS,RSV
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,SC2,LOINC,94500-6,SAME_AS,SARS-CoV-2
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,,LOINC,95941-1,SAME_AS,"SARS-CoV-2, Influenza A/B and RSV RNA – PCR"
+Allplex SARS-CoV-2/FluA/FluB/RSV Assay,,FLUA,LOINC,92142-9,SAME_AS,Influenza A

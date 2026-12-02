@@ -1,7 +1,14 @@
 name,description,provider,schemeType,frequency,testSection,active
-CPHL National HIV Serology EQA,Proficiency testing for HIV rapid/serology testing sites (national programme),"Central Public Health Laboratory (CPHL), Port Moresby",REGIONAL_PT,Quarterly,Serology,Y
-CPHL National HIV Viral Load EQA,Proficiency testing for HIV viral load testing laboratories,"Central Public Health Laboratory (CPHL), Port Moresby",REGIONAL_PT,Quarterly,Molecular Biology,Y
-CPHL National EID EQA,Proficiency testing for early infant diagnosis (HIV DNA PCR) laboratories,"Central Public Health Laboratory (CPHL), Port Moresby",REGIONAL_PT,Quarterly,Molecular Biology,Y
-CPHL National HIV Recency EQA,Proficiency testing for HIV recency (RTRI) testing sites,"Central Public Health Laboratory (CPHL), Port Moresby",REGIONAL_PT,Quarterly,Serology,Y
-CPHL National COVID-19 Molecular EQA,Proficiency testing for SARS-CoV-2 molecular testing laboratories,"Central Public Health Laboratory (CPHL), Port Moresby",REGIONAL_PT,Quarterly,Molecular Biology,Y
-CPHL National TB Microscopy EQA,Proficiency testing for tuberculosis smear microscopy sites,"Central Public Health Laboratory (CPHL), Port Moresby",REGIONAL_PT,Quarterly,Microbiology,Y
+Malaria Microscopy Blinded Retesting,Participating sites submit 10 slides for review and rechecking.,CPHL,REGIONAL_PT,Quarterly,Quality Assurance,Y
+Malaria Microscopy Proficiency Testing,"External quality assessment for Malaria Microscopy testing. CPHL receives PT panels from RITM, Philippines and submit results for performance evaluation.",CPHL,REGIONAL_PT,Biannual,Quality Assurance,Y
+AFB Microscopy Blinded Retesting,Participating facilities submit 10-15 slides for review and rechecking.,CPHL,REGIONAL_PT,Quarterly,Quality Assurance,Y
+AFB Microscopy Proficiency Testing,External quality assessment for TB Microscopy testing. CPHL receives PT panels from QMRL and submits results for performance evaluation. QA Unit has capacity and did prepare in-house panels and distribute to sites in 2025.,CPHL,REGIONAL_PT,Annual,Quality Assurance,Y
+HIV Serology POC Proficiency Testing,Six aliquots are dispatched to facilities for competency testing,CPHL,REGIONAL_PT,Biannual,Quality Assurance,Y
+HIV Viral Load Proficiency Testing (National),Six aliquots are dispatched to facilities for competency testing,CPHL,REGIONAL_PT,Biannual,Quality Assurance,Y
+Measles Serology,External quality assessment for measles serology testing. CPHL receives PT panels from VIDRL and submits results for performance evaluation.,,INTERNATIONAL_PT,Biannual,Sero-Surveillance,Y
+Rubella Serology,External quality assessment for rubella serology testing. CPHL receives PT panels from VIDRL and submits results for performance evaluation.,,INTERNATIONAL_PT,Biannual,Sero-Surveillance,Y
+Bacteriological Proficiency Testing,National proficiency testing program for AMR sentinel sites. CPHL coordinates distribution of PT panels to laboratories with bacteriological testing capacity for performance monitoring.,,INTERNATIONAL_PT,Annual,Microbiology,Y
+Xpert MTB/RIF,,QMRL,INTERNATIONAL_PT,Annual,Mycobacteriology,Y
+HIV Viral Load Proficiency Testing,,,INTERNATIONAL_PT,Biannual,HIV,Y
+HIV EID Proficiency Testing,,,INTERNATIONAL_PT,Biannual,HIV,Y
+HIV Serology Laboratory Proficiency Testing,"Laboratory HIV serology algorithm: Murex HIV Ag/Ab Combination, reflexed to Abbott Bioline HIV 1/2 3.0 and Abbott ABON HIV 1/2/0 Tri-line. Participants: CPHL and provincial hospital laboratories.",CPHL,REGIONAL_PT,,Quality Assurance,Y
