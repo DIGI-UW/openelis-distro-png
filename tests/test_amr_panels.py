@@ -1,4 +1,4 @@
-"""The shipped AST panels stay in step with the CPHL panel catalog."""
+"""The shipped AST panels and default breakpoint edition stay consistent (CPHL production set)."""
 import csv
 import json
 from pathlib import Path
@@ -14,7 +14,7 @@ def catalog_panels():
 
 def configured_panels():
     panels = {}
-    for row in csv.DictReader((ROOT / "microbiology-ast-panels/png-ast-panels.csv").open()):
+    for row in csv.DictReader((ROOT / "microbiology-ast-panels/png-microbiology-ast-panels.csv").open()):
         panels.setdefault(row["panelName"], []).append(row)
     return panels
 
@@ -25,18 +25,25 @@ class AstPanelConfigurationTest(unittest.TestCase):
             settings = {row["name"]: row["value"] for row in csv.DictReader(source)}
         pins = (ROOT.parents[1] / "configuration-packages").glob("amr-reference-*.json")
         versions = {json.loads(pin.read_text())["version"] for pin in pins}
+        shipped = set()
+        for path in (ROOT / "microbiology-breakpoints").glob("*.csv"):
+            with path.open() as source:
+                shipped |= {(row["publisher"], row["version"]) for row in csv.DictReader(source)}
+        authority = settings["microbiologyDefaultBreakpointAuthority"]
         edition = settings["microbiologyDefaultBreakpointVersion"]
-        self.assertIn(edition.rsplit("-", 1)[-1], versions,
-                      "The default edition must be supplied by a pinned reference package")
+        self.assertTrue((authority, edition) in shipped or edition.rsplit("-", 1)[-1] in versions,
+                        "The default edition must be shipped in microbiology-breakpoints or by a pinned package")
 
     def test_every_catalog_ast_panel_is_configured_with_its_drugs(self):
+        # Since the CPHL production set (Karen, 18 Nov) AST panels live only in the
+        # microbiology AST panel file; an order panel named AST must still have one.
         catalog, configured = catalog_panels(), configured_panels()
-        self.assertEqual(set(catalog), set(configured))
-        for name, tests in catalog.items():
-            # "Ceftriaxone CRO" (disk) and "CRO E-test MIC" are one drug; a run picks the technique.
-            drugs = {t.split()[0] if "E-test" in t else t.split()[-1] for t in tests if "Zone Diameter" not in t}
+        self.assertTrue(configured)
+        self.assertLessEqual(set(catalog), set(configured))
+        for name, rows in configured.items():
+            drugs = [row["antibioticWhonetCode"] for row in rows]
             with self.subTest(panel=name):
-                self.assertEqual(len(drugs), len(configured[name]))
+                self.assertEqual(len(drugs), len(set(drugs)), "a drug is listed twice")
 
     def test_disk_content_belongs_to_disk_drugs_only(self):
         for name, rows in configured_panels().items():
