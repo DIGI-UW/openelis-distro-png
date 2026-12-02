@@ -1,3 +1,7 @@
 programCode,reportingTrack,showOnMicroCase
 MICROBIOLOGY,Bacterial,true
 ROUTINE,Bacterial,true
+WATER_QUALITY,,true
+WATER_QUALITY_TESTING,,true
+WATER,,true
+WQT,,true
