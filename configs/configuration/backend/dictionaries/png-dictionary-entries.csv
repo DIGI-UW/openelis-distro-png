@@ -2502,7 +2502,6 @@ Urine microscopy findings,Bacteria 1+,,Y,14,,,Bacteria 1+,
 Urine microscopy findings,Bacteria 2+,,Y,15,,,Bacteria 2+,
 Urine microscopy findings,Bacteria 3+,,Y,16,,,Bacteria 3+,
 Urine microscopy findings,Trichomonas vaginalis seen,,Y,17,,,Trichomonas vaginalis seen,
-V,Reactive,,Y,5400,,,Reactive,
 Water Micro Result,Nil,NIL,Y,1,,,Nil,Nil
 Water Micro Result,<2,LT2,Y,2,,,<2,<2
 Water Micro Result,TNTC,TNTC,Y,3,,,TNTC,TNTC
@@ -2556,7 +2555,6 @@ providerTitle,Sister,Sr,Y,90,,,,
 providerTitle,Midwife,MW,Y,100,,,Midwife,
 providerTitle,Community Healthcare Worker,CHW,Y,110,,,Community Healthcare Worker,
 providerTitle,Mister,Mr,Y,120,,,,
-providerTitle,Mrs,Mrs,Y,130,,,,
 providerTitle,Ms,Ms,Y,140,,,,
 providerTitle,Principal Medical Officer,PMO,Y,,,,Principle Medical Officer,
 resultRejectionReasons,Unlabelled sample. Please recollect.,ML,Y,1,08,,Unlabelled sample. Please recollect.,

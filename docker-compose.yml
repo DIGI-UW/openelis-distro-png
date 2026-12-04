@@ -295,6 +295,26 @@ services:
         network_mode: none
         logging: *local-logging
 
+    seed-units:
+        # Interim until core has a units-of-measure loader (OGC-1752): adds the
+        # units in configs/units before the catalogue loaders need them.
+        image: itechuw/openelis-global-2-database:sha-49e419777d7bc41b21fd6967cef44cad44fc52a2-45161913559@sha256:c965f6e975057460a97b436b6efec48ff30542bfa0a1d8a07de045cbf840e59c
+        platform: linux/amd64
+        restart: "no"
+        entrypoint: ["sh", "/scripts/seed-units.sh"]
+        depends_on:
+            db.openelis.org:
+                condition: service_healthy
+        environment:
+            PGHOST: db.openelis.org
+            PGUSER: postgres
+            PGDATABASE: clinlims
+            PGPASSWORD: ${ADMIN_PASSWORD:?Set ADMIN_PASSWORD}
+        volumes:
+            - ./scripts:/scripts:ro
+            - ./configs/units:/units:ro
+        networks: [openelis-network]
+
     init-admin:
         image: itechuw/openelis-global-2-database:sha-49e419777d7bc41b21fd6967cef44cad44fc52a2-45161913559@sha256:c965f6e975057460a97b436b6efec48ff30542bfa0a1d8a07de045cbf840e59c
         platform: linux/amd64
