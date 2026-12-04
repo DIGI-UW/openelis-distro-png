@@ -1,0 +1,81 @@
+name,description,uom_type,code,ucum_code,is_active
+ppl,ppl,RESULT,,,N
+%,Percent,RESULT,,%,Y
+ppm,ppm,RESULT,,,N
+mm3,mm3,RESULT,,,N
+mg/dl,mg/dl,RESULT,,,N
+mlU/ml,mlU/ml,RESULT,,,N
+U/L,Units per litre,RESULT,,U/L,Y
+ug/dL,ug/dL,RESULT,,,N
+g/dl,g/dl,RESULT,,,N
+million/uL,million/uL,RESULT,,,N
+mille/mm^3,mille/mm^3,RESULT,,,N
+K/mm^3,K/mm^3,RESULT,,,N
+pg,Picogram,RESULT,,pg,Y
+mns,mns,RESULT,,,N
+micron^3,microns^3,RESULT,,,N
+cp/mL,cp/mL,RESULT,,,N
+ui/ml,ui/ml,RESULT,,,N
+mU/ml,mU/ml,RESULT,,,N
+mm/h,mm/h,RESULT,,,N
+Vol%,Vol%,RESULT,,,N
+million/mm^3,million/mm^3,RESULT,,,N
+g/L,Grams per litre,RESULT,,g/L,Y
+Ul/l,UI/l,RESULT,,,N
+mg/L,Milligrams per litre,RESULT,,mg/L,Y
+µg/L,Micrograms per litre,RESULT,,ug/L,Y
+UI/L,UI/L,RESULT,,,N
+copies/ml,copies/ml,RESULT,,,N
+mille/mm3,mille/mm3,RESULT,,,N
+fL,Femtolitre,RESULT,,fL,Y
+/mm3,/mm3,RESULT,,,N
+copies/mL,Copies per millilitre,RESULT,,{copies}/mL,Y
+μl,μl,RESULT,,,N
+million/mm3,million/mm3,RESULT,,,N
+g/dL,Grams per decilitre,RESULT,,g/dL,Y
+x10^9/L,x10^9 per litre,RESULT,,10*9/L,Y
+x10^12/L,x10^12 per litre,RESULT,,10*12/L,Y
+x10^6/L,x10^6 per litre,RESULT,,10*6/L,Y
+parasites/µL,Parasites per microlitre,RESULT,,{parasites}/uL,Y
+Ratio,Ratio,RESULT,,{ratio},Y
+ISR,ISR,RESULT,,,Y
+CFU/100 mL,Colony-forming units per 100 mL,RESULT,,{CFU}/100.mL,Y
+°C,Degrees Celsius,RESULT,,Cel,Y
+NTU,Nephelometric turbidity units,RESULT,,[NTU],Y
+FAC,FAC,RESULT,,,Y
+copies,copies,RESULT,,,Y
+mL,Millilitres,SAMPLE_COLLECTION,,mL,Y
+µL,Microlitres,SAMPLE_COLLECTION,,uL,Y
+tubes,Tubes,SAMPLE_COLLECTION,,,Y
+slides,Slides,SAMPLE_COLLECTION,,,Y
+Ct,Cycle threshold,RESULT,,{Ct},Y
+mmol/L,Millimoles per litre,RESULT,,mmol/L,Y
+µmol/L,Micromoles per litre,RESULT,,umol/L,Y
+nmol/L,Nanomoles per litre,RESULT,,nmol/L,Y
+pmol/L,Picomoles per litre,RESULT,,pmol/L,Y
+mIU/L,Milli-international units per litre,RESULT,,m[IU]/L,Y
+IU/mL,International units per millilitre,RESULT,,[IU]/mL,Y
+L/L,Litre per litre,RESULT,,L/L,Y
+s,Seconds,RESULT,,s,Y
+CFU/L,Colony-forming units per litre,RESULT,,{CFU}/L,Y
+MPN/100 mL,Most probable number per 100 mL,RESULT,,{MPN}/100.mL,Y
+mm,Millimetre,RESULT,,mm,Y
+log10 copies/mL,Log10 copies per millilitre,RESULT,,{log_copies}/mL,Y
+index,Index,RESULT,,{index},Y
+% parasitaemia,Percent parasitaemia,RESULT,,%,Y
+hours,hours,RESULT,,,Y
+days,days,RESULT,,,Y
+CFU/mL,Colony-forming units per millilitre,RESULT,,{CFU}/100.mL,Y
+L,Litres,SAMPLE_COLLECTION,,L,Y
+g,Grams,SAMPLE_COLLECTION,,g,Y
+swabs,Swabs,SAMPLE_COLLECTION,,,Y
+specimen containers,Specimen containers,SAMPLE_COLLECTION,,,Y
+blood culture bottles,Blood culture bottles,SAMPLE_COLLECTION,,,Y
+DBS cards,Dried blood spot cards,SAMPLE_COLLECTION,,,Y
+cryovials,Cryovials,SAMPLE_COLLECTION,,,Y
+sample bottles,Sample bottles,SAMPLE_COLLECTION,,,Y
+sample bags,Sample bags,SAMPLE_COLLECTION,,,Y
+culture plates,Culture plates,SAMPLE_COLLECTION,,,Y
+culture slopes,Culture slopes,SAMPLE_COLLECTION,,,Y
+MPN/g,MPN/g,RESULT,,{CFU}/100.mL,Y
+MPN/mL,MPN/mL,RESULT,,{CFU}/100.mL,Y
