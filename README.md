@@ -91,9 +91,10 @@ Set these four values for every real site:
 | `ANALYZER_BRIDGE_PAIRING_CODE` | One-time code OpenELIS and the analyzer bridge pair with. Generate one: `openssl rand -hex 16` |
 
 `OE_ADMIN_PASSWORD` must meet the OpenELIS password policy: at least 8
-characters, only `A-Z a-z 0-9 _ % $ # !`, and at least three of lowercase,
-uppercase, digit and special character. A hyphen (`-`), `@` or `*` will be
-rejected.
+characters, only `A-Z a-z 0-9 _ $ # !`, at least one of `$ # !`, and two of
+lowercase, uppercase and digit, for example `Lab$Pass2026`. A hyphen (`-`),
+`@`, `%` or `*` will be rejected: OpenELIS does not start with an
+administrator password its rule refuses.
 
 `.env` holds passwords. Never commit it or copy it anywhere unprotected.
 
