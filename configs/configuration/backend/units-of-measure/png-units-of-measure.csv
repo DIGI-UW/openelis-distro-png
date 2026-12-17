@@ -1,0 +1,17 @@
+name,description,code,ucumCode,type,active
+%,Percent,,%,RESULT,Y
+CFU/100 mL,Colony-forming units per 100 mL,,{CFU}/100.mL,RESULT,Y
+CFU/mL,Colony-forming units per millilitre,,{CFU}/mL,RESULT,Y
+copies/mL,Copies per millilitre,,{copies}/mL,RESULT,Y
+Ct,Cycle threshold,,{Ct},RESULT,Y
+g/L,Grams per litre,,g/L,RESULT,Y
+hours,hours,,,RESULT,Y
+ISR,ISR,,,RESULT,Y
+log10 copies/mL,Log10 copies per millilitre,,{log_copies}/mL,RESULT,Y
+mg/L,Milligrams per litre,,mg/L,RESULT,Y
+mmol/L,Millimoles per litre,,mmol/L,RESULT,Y
+MPN/g,Most probable number per gram,,{MPN}/g,RESULT,Y
+NTU,Nephelometric turbidity units,,[NTU],RESULT,Y
+parasites/µL,Parasites per microlitre,,{parasites}/uL,RESULT,Y
+Ratio,Ratio,,{ratio},RESULT,Y
+x10^6/L,x10^6 per litre,,10*6/L,RESULT,Y

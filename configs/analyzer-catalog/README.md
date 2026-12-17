@@ -117,7 +117,10 @@ copy of these profiles requires its own revision/adoption review.
 
 ### Moving a GeneXpert connection to revision 2
 
-The connection keeps receiving on revision 1 until the last step.
+The connection keeps receiving on revision 1 until the last step. Until then,
+on the pinned OpenELIS build the Analyzers list shows its type as "Analyzer
+type unavailable" and Edit setup shows no type, because OpenELIS lists only the
+latest revision of each type. Both are expected; reception is not affected.
 
 1. Results held under revision 1 keep its reading (`HIV-1_VL 2 2 2` with
    `^144.66` and `^2.16` as two values). In Analyzers, open the connection's
@@ -131,6 +134,13 @@ The connection keeps receiving on revision 1 until the last step.
    number (OpenELIS with OGC-1746). Set `HIV-1`, `HIV-1&EndPt` and
    `HIV-1&Delta Ct` to Do not receive unless the lab records them. Save as
    revision 2.
+
+   The VL rows need the units `copies/mL` and `log10 copies/mL`. CPHL's
+   catalog has them. A new site gets them from
+   `configuration/backend/units-of-measure/` on OpenELIS builds that load
+   that folder (OGC-1752); the pinned build does not, so on a fresh install of
+   this candidate the six `HIV-1_VL 2 2 2` rows read "Not mapped" until the
+   OpenELIS pin moves to such a build.
 4. Confirm mapping, then Apply and retry held results. The connection now
    reads revision 2.
 5. When `MTB-RIF_ULTRA`, `MTB-XDR` or `HIV-1_QUAL` probe lines arrive, set them
