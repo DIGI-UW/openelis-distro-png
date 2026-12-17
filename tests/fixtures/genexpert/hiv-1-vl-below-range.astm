@@ -1,0 +1,14 @@
+H|\^&|||GeneXpert PC^GeneXpert^6.4|||||LIS||P|1394-97|20261214093000
+P|1
+O|1|PNG-SYNTHETIC-VL01||^^^HIV-1_VL 2 2 2|R|20261214080000|||||||||ORH||||||||||F
+R|1|^^^HIV-1_VL 2 2 2^Xpert HIV-1 Viral Load XC^3^^|DETECTED^|copies/mL|40.00 to 10000000.00|<||F||<None>|20261214080000|20261214092000|GX-SYNTHETIC
+R|2|^^^HIV-1_VL 2 2 2^Xpert HIV-1 Viral Load XC^3^^LOG|^|copies/mL|1.60 to 7.00|<||F||<None>|20261214080000|20261214092000|GX-SYNTHETIC
+R|3|^^^HIV-1_VL 2 2 2^^^HIV-1^|POS^|||
+R|4|^^^HIV-1_VL 2 2 2^^^HIV-1^Ct|^44.7|||
+R|5|^^^HIV-1_VL 2 2 2^^^HIV-1^EndPt|^120.0|||
+R|6|^^^HIV-1_VL 2 2 2^^^HIV-1^Delta Ct|^-15.3|||
+R|7|^^^HIV-1_VL 2 2 2^^^IQS-H^|PASS^|||
+R|8|^^^HIV-1_VL 2 2 2^^^IQS-H^Ct|^22.4|||
+R|9|^^^HIV-1_VL 2 2 2^^^IQS-L^|PASS^|||
+R|10|^^^HIV-1_VL 2 2 2^^^IQS-L^Ct|^31.9|||
+L|1|N

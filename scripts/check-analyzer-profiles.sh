@@ -17,4 +17,4 @@ java_bin=${JAVA_HOME:+$JAVA_HOME/bin/}
 (cd "$work" && "${java_bin}jar" xf bridge.jar BOOT-INF/classes BOOT-INF/lib)
 cp="$work/BOOT-INF/classes:$work/BOOT-INF/lib/*"
 "${java_bin}javac" -proc:none -cp "$cp" -d "$work/classes" tests/PngProfileCheck.java
-"${java_bin}java" -cp "$work/classes:$cp" org.itech.ahb.profile.PngProfileCheck configs/analyzer-catalog "$work/catalog"
+"${java_bin}java" -cp "$work/classes:$cp" org.itech.ahb.profile.PngProfileCheck configs/analyzer-catalog "$work/catalog" tests/fixtures
