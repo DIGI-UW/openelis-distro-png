@@ -33,6 +33,43 @@ class ReleasePinsTest(unittest.TestCase):
         self.assertIn('temporary CI-cache', result.stderr)
 
 
+class BridgePairingTest(unittest.TestCase):
+    """OpenELIS activates an analyzer only when the Bridge acknowledges with the
+    contract of the same build (OGC-1793: OpenELIS 49e41977 refused every
+    activation from the standalone Bridge 3.5.0)."""
+
+    OE = 'itechuw/openelis-global-2:sha-49e41977-1@sha256:' + 'a' * 64
+
+    def check_pair(self, bridge):
+        with tempfile.TemporaryDirectory() as directory:
+            core = pathlib.Path(directory) / 'docker-compose.yml'
+            analyzers = pathlib.Path(directory) / 'docker-compose.analyzers.yml'
+            core.write_text('services:\n  oe.openelis.org:\n    image: ' + self.OE + '\n')
+            analyzers.write_text('services:\n  openelis-analyzer-bridge:\n    image: ' + bridge + '\n')
+            return subprocess.run(
+                [str(ROOT / 'scripts/check-release-pins.sh'), str(core), str(analyzers)],
+                capture_output=True, text=True,
+            )
+
+    def test_bridge_published_with_the_pinned_openelis_build_passes(self):
+        result = self.check_pair('itechuw/openelis-global-2-analyzer-bridge:sha-49e41977-1@sha256:' + 'b' * 64)
+        self.assertEqual(0, result.returncode, result.stderr)
+
+    def test_standalone_bridge_release_is_rejected(self):
+        result = self.check_pair('itechuw/openelis-analyzer-bridge:3.5.0@sha256:' + 'b' * 64)
+        self.assertNotEqual(0, result.returncode)
+        self.assertIn('published with the pinned OpenELIS build', result.stderr)
+
+    def test_bridge_of_another_openelis_build_is_rejected(self):
+        result = self.check_pair('itechuw/openelis-global-2-analyzer-bridge:sha-0123abcd-2@sha256:' + 'b' * 64)
+        self.assertNotEqual(0, result.returncode)
+        self.assertIn('published with the pinned OpenELIS build', result.stderr)
+
+    def test_the_shipped_pins_are_a_pair(self):
+        result = subprocess.run([str(ROOT / 'scripts/check-release-pins.sh')], capture_output=True, text=True)
+        self.assertEqual(0, result.returncode, result.stderr)
+
+
 class ReleaseUpdateTest(unittest.TestCase):
     def test_release_replaces_both_candidate_images_and_updates_bridge_separately(self):
         with tempfile.TemporaryDirectory() as directory:

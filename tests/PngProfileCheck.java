@@ -9,7 +9,7 @@ import org.itech.ahb.fhir.*;
 import org.itech.ahb.fhir.FhirBundleBuilder.*;
 
 /**
- * Synthetic contract checks against the released Bridge, not physical instrument certification.
+ * Synthetic contract checks against the pinned Bridge, not physical instrument certification.
  * The GeneXpert messages in {@code tests/fixtures/genexpert} follow the record layout of the
  * messages CPHL's instrument sent (Xpert HIV-1 Viral Load XC on 14 Dec 2026; MTB/RIF Ultra,
  * MTB/XDR and HIV-1 Qual lines quoted in OGC-1791), with made-up accessions.
@@ -213,6 +213,6 @@ public class PngProfileCheck {
         require(score.path("code").path("coding").size()==1,"SCORE must not advertise organism-identification LOINC");
       }
     }
-    System.out.println("PASS: three shipped profiles and "+cases+" normalized result cases using released Bridge code.");
+    System.out.println("PASS: three shipped profiles and "+cases+" normalized result cases using the pinned Bridge code.");
   }
 }

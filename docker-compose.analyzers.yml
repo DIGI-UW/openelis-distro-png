@@ -1,6 +1,9 @@
 # Analyzer Bridge. Mirrors OpenELIS-Global-2 `docker-compose.analyzers.yml`.
 #
-# The Bridge has its own release; its exact image is pinned below.
+# The Bridge image is the one published with the pinned OpenELIS build (same
+# OpenELIS commit and publish run): OpenELIS activates an analyzer only when
+# the Bridge answers with that build's contract. check-release-pins.sh holds
+# the pair together.
 # OpenELIS and the Bridge trust each other by certificate after pairing once
 # with ANALYZER_BRIDGE_PAIRING_CODE (same value on both); no passwords.
 #
@@ -13,7 +16,7 @@
 services:
     openelis-analyzer-bridge:
         container_name: openelis-analyzer-bridge
-        image: itechuw/openelis-analyzer-bridge:3.5.0@sha256:131ff3abd2588032a3960f88fbc0bfee480d8b8dfbc8e7e74d4a019dc07d171f
+        image: itechuw/openelis-global-2-analyzer-bridge:sha-49e419777d7bc41b21fd6967cef44cad44fc52a2-45161913559@sha256:b6f3de261be37f21b6562425524682450ebc76514b52d2fe4b125220c14930d0
         platform: linux/amd64
         depends_on:
             init:

@@ -7,7 +7,7 @@ upstream `develop` builds, not a tagged OpenELIS release.
 |---|---|
 | OpenELIS backend, frontend, database and FHIR | `develop` commit `49e419777d7bc41b21fd6967cef44cad44fc52a2`; [publish run 45161913559](https://github.com/DIGI-UW/OpenELIS-Global-2/actions/runs/45161913559), which runs only after that commit's E2E checkpoint passes. Each digest matches the run's `published-image-*` artifacts. |
 | Proxy | nginx with the merged analyzer baseline's configuration, `4b28fb46801fd7e76db87085aab765613e8c40a4`; [build 40164194759](https://github.com/DIGI-UW/OpenELIS-Global-2/actions/runs/40164194759). The proxy source is unchanged on `develop` since then. |
-| Analyzer Bridge 3.5.0 | Released commit `82682a27be04ae387af1b349bc7d669f914d94cc`; [upstream release](https://github.com/DIGI-UW/openelis-analyzer-bridge/releases/tag/3.5.0). PNG profile checks execute classes extracted from the pinned image. |
+| Analyzer Bridge | Built by the same publish run from the Bridge commit OpenELIS `49e41977` pins, `9e755ea53bbdbeb3e5756fdabf601b52e626f311`: release 3.5.0 plus the setup-reception contract (OGC-1573) that this OpenELIS build requires to activate an analyzer. The standalone 3.5.0 release predates that contract, so OpenELIS refused every activation and every move to a new profile revision. `check-release-pins.sh` rejects a Bridge from any other build. PNG profile checks execute classes extracted from the pinned image. |
 | certgen and autoheal | Registry digests captured on 2026-10-25. certgen supplies tools only; its bundled stores are never mounted or copied. PNG generates private material under the installation's data directory. |
 
 The complete references are in `docker-compose.yml` and
@@ -28,6 +28,7 @@ Each Docker Hub tag `sha-49e419777d7bc41b21fd6967cef44cad44fc52a2-45161913559` r
 - Frontend: `itechuw/openelis-global-2-frontend@sha256:efc143443013300833ab5b986fc7691778966f0351627144aa4bd0048cdcd528`
 - Database: `itechuw/openelis-global-2-database@sha256:c965f6e975057460a97b436b6efec48ff30542bfa0a1d8a07de045cbf840e59c`
 - FHIR: `itechuw/openelis-global-2-fhir@sha256:d702b80cf8dfb48097f77cbd7f855604da86b0f496b29f204f1732c4939cf2bf`
+- Analyzer Bridge: `itechuw/openelis-global-2-analyzer-bridge@sha256:b6f3de261be37f21b6562425524682450ebc76514b52d2fe4b125220c14930d0`
 
 ## Reference package
 

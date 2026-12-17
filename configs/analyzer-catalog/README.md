@@ -66,9 +66,10 @@ are read as the same test.
 
 Xpert MTB/RIF Ultra, MTB/XDR and HIV-1 Qual send their main calls with the
 assay code in R.3.2 and the result name in R.3.7 (`MTB`, `MTB Trace`,
-`RIF Resistance`, `INH Resistance`, `HIV-1`). The pinned Bridge 3.5.0 drops
-these lines; the Bridge release that reads them names each by its R.3.7
-(openelis-analyzer-bridge#128). `MTB` and `HIV-1` are declared for that
+`RIF Resistance`, `INH Resistance`, `HIV-1`). The pinned Bridge reads results
+as release 3.5.0 does and drops these lines; the Bridge release that reads them
+names each by its R.3.7 (openelis-analyzer-bridge#128). `MTB` and `HIV-1` are
+declared for that
 release, so their tests are pre-filled once it is pinned; the resistance calls
 are mapped to the RIF and MTB/XDR resistance components by hand. The probe and
 detail lines of these assays arrive under `MTB-RIF_ULTRA`, `MTB-XDR` and
@@ -90,7 +91,7 @@ lab-approved mappings.
 Do not map them speculatively or interpret a software test as clinical approval.
 
 `scripts/check-analyzer-profiles.sh` loads only these three types into the
-released Bridge and exercises 20 synthetic result cases. It checks normal
+pinned Bridge and exercises 20 synthetic result cases. It checks normal
 and control results, GeneXpert/MALDI failed runs, FHIR absence-of-result markers,
 and preservation of an unmapped MALDI score. For the GeneXpert it replays the
 messages in `tests/fixtures/genexpert`: an HIV-1 VL below range (`<40`, the

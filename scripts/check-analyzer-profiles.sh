@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Execute the PNG fixtures with the exact released Bridge classes used by Compose.
+# Execute the PNG fixtures with the exact pinned Bridge classes used by Compose.
 # Requires Docker and Java 21 (JAVA_HOME is honored). No upstream checkout needed.
 set -euo pipefail
 cd "$(dirname "$0")/.."

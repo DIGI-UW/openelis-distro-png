@@ -517,7 +517,8 @@ Administration.
 
 ## Analyzers
 
-The released Bridge is included and pinned independently from OpenELIS.
+The Bridge is included, pinned to the image published with the pinned
+OpenELIS build, so the two share one activation contract.
 It reads analyzer messages, interprets values and controls, and sends an
 unambiguous FHIR bundle. OpenELIS owns local test/answer mapping, specimen
 placement, review and import. PNG adds no second parser or hash gate.
