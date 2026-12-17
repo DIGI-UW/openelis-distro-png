@@ -554,13 +554,15 @@ software behavior; they do not certify a physical instrument.
 
 ### Versioning
 
-Every default image reference includes its registry digest. The application
-and Bridge have independent versions. To move to a published Docker Hub release,
-resolve a proposed set before review (this replaces both combined candidate
-application images as well as the support-service pins):
+Every default image reference includes its registry digest. The Analyzer
+Bridge is the image published with the pinned OpenELIS build and carries its
+tag: OpenELIS activates analyzers only on the Bridge of its own build, and
+`check-release-pins.sh` refuses any other Bridge. To move to a published Docker
+Hub release, resolve a proposed set before review (this replaces both combined
+candidate application images, the Bridge and the support-service pins):
 
 ```bash
-./scripts/pin-versions.sh <oe-tag> <bridge-tag>
+./scripts/pin-versions.sh <oe-tag>
 ./scripts/check-release-pins.sh
 git diff docker-compose.yml docker-compose.analyzers.yml
 ```
