@@ -7,7 +7,9 @@ validate_admin_password() {
     [ -n "${1:-}" ] && [ "$1" != 'adminADMIN!' ] || {
         echo 'Set a unique OE_ADMIN_PASSWORD in .env.' >&2; return 1;
     }
-    [ "${#1}" -ge 8 ] || { echo 'OE_ADMIN_PASSWORD must have at least 8 characters.' >&2; return 1; }
+    [ "${#1}" -ge 8 ] || {
+        echo 'OE_ADMIN_PASSWORD must have at least 8 characters. In .env, a $ starts a variable: put a password with $ in single quotes.' >&2; return 1;
+    }
     case "$1" in *[!A-Za-z0-9_\$\#!]*)
         echo 'OE_ADMIN_PASSWORD permits only letters, digits, underscore and $ # !.' >&2; return 1 ;;
     esac

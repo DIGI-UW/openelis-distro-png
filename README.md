@@ -92,9 +92,11 @@ Set these four values for every real site:
 
 `OE_ADMIN_PASSWORD` must meet the OpenELIS password policy: at least 8
 characters, only `A-Z a-z 0-9 _ $ # !`, at least one of `$ # !`, and two of
-lowercase, uppercase and digit, for example `Lab$Pass2026`. A hyphen (`-`),
+lowercase, uppercase and digit, for example `Lab#Pass2026`. A hyphen (`-`),
 `@`, `%` or `*` will be rejected: OpenELIS does not start with an
-administrator password its rule refuses.
+administrator password its rule refuses. Prefer `#` or `!`. Docker Compose
+and the HA scripts read a `$` in `.env` as the start of a variable, so a
+password with `$` goes in single quotes: `OE_ADMIN_PASSWORD='Lab$Pass2026'`.
 
 `.env` holds passwords. Never commit it or copy it anywhere unprotected.
 

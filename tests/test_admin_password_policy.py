@@ -62,6 +62,24 @@ class AdminPasswordPolicyTest(unittest.TestCase):
             with self.subTest(password=password):
                 self.assertFalse(installer_accepts(password)[0])
 
+    def test_readme_example_is_read_by_compose_as_written(self):
+        readme = (ROOT / 'README.md').read_text()
+        example = re.search(r'for example `([^`]+)`', readme.split('`OE_ADMIN_PASSWORD` must meet')[1]).group(1)
+        self.assertNotIn('$', example, 'Compose reads a $ in .env as the start of a variable')
+        accepted, message = installer_accepts(example)
+        self.assertTrue(accepted, message)
+
+    def test_env_example_and_readme_say_how_to_write_a_dollar(self):
+        env_example = (ROOT / '.env.example').read_text()
+        self.assertIn("'Lab$Pass2026'", env_example.split('OE_ADMIN_PASSWORD=')[0].rsplit('\n\n', 1)[-1])
+        readme = (ROOT / 'README.md').read_text().split('`OE_ADMIN_PASSWORD` must meet')[1].split('\n\n')[0]
+        self.assertIn("OE_ADMIN_PASSWORD='Lab$Pass2026'", readme)
+
+    def test_a_password_cut_short_by_a_dollar_names_the_cause(self):
+        accepted, message = installer_accepts('Lab')
+        self.assertFalse(accepted)
+        self.assertIn('single quotes', message)
+
     def test_every_accepted_password_passes_both_openelis_rules(self):
         candidates = ['Png7_a1b2c3d4', 'Lab$Pass2024', 'Lab%Pass2024', 'Lab*Pass2024', 'labpass$2024',
                       'LABPASS$2024', 'Abcdefg$', 'Abcdef$', 'abcdefg$h', '12345678$A', 'A_b_c_d_1#',
