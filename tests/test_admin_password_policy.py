@@ -5,7 +5,7 @@ password its configured rule rejects; the webapp then fails to start. The
 shipped database sets passwordRequirements=CDI (the Haiti rule), and a site may
 switch to the default MINN rule, so the installer accepts only passwords that
 pass both. The two rules below mirror OpenELIS's HaitiPasswordValidation and
-MinnPasswordValidation.
+MinnPasswordValidation; CreateAdminUserTask also refuses more than 72 bytes.
 """
 import pathlib
 import re
@@ -25,6 +25,10 @@ def openelis_minn_accepts(password):
         return False
     classes = [r'[a-z]', r'[A-Z]', r'\d', r'[%$#!]']
     return sum(1 for pattern in classes if re.search(pattern, password, re.ASCII)) >= 3
+
+
+def openelis_stores(password):
+    return len(password.encode('utf-8')) <= 72
 
 
 def installer_accepts(password):
@@ -62,6 +66,12 @@ class AdminPasswordPolicyTest(unittest.TestCase):
             with self.subTest(password=password):
                 self.assertFalse(installer_accepts(password)[0])
 
+    def test_refuses_a_password_longer_than_openelis_stores(self):
+        accepted, message = installer_accepts('Aa1#' + 'x' * 69)
+        self.assertFalse(accepted)
+        self.assertIn('at most 72 characters', message)
+        self.assertTrue(installer_accepts('Aa1#' + 'x' * 68)[0])
+
     def test_readme_example_is_read_by_compose_as_written(self):
         readme = (ROOT / 'README.md').read_text()
         example = re.search(r'for example `([^`]+)`', readme.split('`OE_ADMIN_PASSWORD` must meet')[1]).group(1)
@@ -83,12 +93,14 @@ class AdminPasswordPolicyTest(unittest.TestCase):
     def test_every_accepted_password_passes_both_openelis_rules(self):
         candidates = ['Png7_a1b2c3d4', 'Lab$Pass2024', 'Lab%Pass2024', 'Lab*Pass2024', 'labpass$2024',
                       'LABPASS$2024', 'Abcdefg$', 'Abcdef$', 'abcdefg$h', '12345678$A', 'A_b_c_d_1#',
-                      'adminADMIN!', 'Lab Pass$2024', 'Lab-Pass$2024', 'Lab@Pass$2024', 'Lab$Pass2024é']
+                      'adminADMIN!', 'Lab Pass$2024', 'Lab-Pass$2024', 'Lab@Pass$2024', 'Lab$Pass2024é',
+                      'Aa1#' + 'x' * 68, 'Aa1#' + 'x' * 69]
         for password in candidates:
             with self.subTest(password=password):
                 if installer_accepts(password)[0]:
                     self.assertTrue(openelis_cdi_accepts(password), 'CDI refuses ' + password)
                     self.assertTrue(openelis_minn_accepts(password), 'MINN refuses ' + password)
+                    self.assertTrue(openelis_stores(password), 'OpenELIS refuses the length of ' + password)
 
 
 if __name__ == '__main__':

@@ -21,6 +21,14 @@ SEEDED = {
                       ('Mistress', 'Mrs'), ('Ms', 'Ms')],
 }
 
+# Seeded entries CPHL's database holds under another name (its 18 Nov 2026
+# export): a row naming either spelling updates the entry on one database and is
+# refused as a duplicate on the other, so the file carries no row for them.
+RENAMED_AT_CPHL = {
+    'V': [('REACTIVE', 'Reactive', '')],
+    'providerTitle': [('Mistress', 'Mrs', 'Mrs')],
+}
+
 
 def rows(path):
     with open(path, encoding='utf-8', newline='') as handle:
@@ -42,6 +50,16 @@ class DictionaryCatalogTest(unittest.TestCase):
                     continue
                 if name.lower() == seeded_name.lower() or (abbreviation and abbreviation == seeded_abbreviation):
                     clashes.append('line %d: %s / %r repeats seeded %r' % (line, category, name, seeded_name))
+        self.assertEqual([], clashes)
+
+    def test_no_entry_names_a_seeded_entry_cphl_renamed(self):
+        clashes = []
+        for line, category, name, abbreviation in self.entries:
+            for seeded_name, cphl_name, seeded_abbreviation in RENAMED_AT_CPHL.get(category, []):
+                if (name.lower() in (seeded_name.lower(), cphl_name.lower())
+                        or (abbreviation and abbreviation == seeded_abbreviation)):
+                    clashes.append('line %d: %s / %r names seeded %r, which CPHL holds as %r'
+                                   % (line, category, name, seeded_name, cphl_name))
         self.assertEqual([], clashes)
 
     def test_no_entry_repeats_another_entry_of_its_category(self):
