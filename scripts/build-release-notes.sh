@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # Assemble a release-notes markdown body for a distro release.
 #
-# This repo packages OpenELIS Global + the Analyzer Bridge — release
-# notes are constructed from three sources:
+# This repo packages OpenELIS Global and the Analyzer Bridge published with
+# the same OpenELIS build, so the Bridge has no release notes of its own.
+# The notes are constructed from two sources:
 #   1. Distro changes since the previous tag, via git log.
 #   2. The upstream OE Release body, via gh api.
-#   3. The upstream Analyzer Bridge Release body, via gh api.
 #
 # If an upstream release doesn't exist (e.g. the pin is `develop`), the
 # section gracefully degrades to a link.
@@ -19,20 +19,20 @@
 set -euo pipefail
 
 OE_REPO="${OE_REPO:-DIGI-UW/OpenELIS-Global-2}"
-BRIDGE_REPO="${BRIDGE_REPO:-DIGI-UW/openelis-analyzer-bridge}"
 
 # Read the versions actually committed in the release tree.
 OE_VERSION=$(sed -n 's|^[[:space:]]*image: itechuw/openelis-global-2:\([^@]*\)@.*|\1|p' docker-compose.yml | head -n1)
-BRIDGE_VERSION=$(sed -n 's|^[[:space:]]*image: itechuw/openelis-analyzer-bridge:\([^@]*\)@.*|\1|p' docker-compose.analyzers.yml | head -n1)
+BRIDGE_VERSION=$(sed -n 's|^[[:space:]]*image: itechuw/openelis-global-2-analyzer-bridge:\([^@]*\)@.*|\1|p' docker-compose.analyzers.yml | head -n1)
 
 oe_release_url="https://github.com/${OE_REPO}/releases/tag/${OE_VERSION}"
-bridge_release_url="https://github.com/${BRIDGE_REPO}/releases/tag/${BRIDGE_VERSION}"
 
 # Pull an upstream release body if one exists; fall back to a "no notes"
 # stub linking the upstream releases page.
 fetch_upstream_body() {
   local repo="$1" tag="$2" body
-  body="$(gh api "repos/${repo}/releases/tags/${tag}" --jq '.body' 2>/dev/null || true)"
+  if ! body="$(gh api "repos/${repo}/releases/tags/${tag}" --jq '.body' 2>/dev/null)"; then
+    body=""
+  fi
   if [[ -z "$body" || "$body" == "null" ]]; then
     printf '_No upstream GitHub Release published for `%s`. See [%s releases](https://github.com/%s/releases) for the upstream changelog._\n' \
       "$tag" "$repo" "$repo"
@@ -46,8 +46,8 @@ cat <<EOF
 
 Packaged components:
 
-- **OpenELIS Global**: \`${OE_VERSION}\` — [upstream release notes](${oe_release_url})
-- **Analyzer Bridge**: \`${BRIDGE_VERSION}\` — [upstream release notes](${bridge_release_url})
+- **OpenELIS Global**: \`${OE_VERSION}\`, [upstream release notes](${oe_release_url})
+- **Analyzer Bridge**: \`${BRIDGE_VERSION}\`, published with this OpenELIS Global build
 
 EOF
 
@@ -74,6 +74,3 @@ printf '```\n'
 
 printf '\n## OpenELIS Global %s\n\n' "$OE_VERSION"
 fetch_upstream_body "$OE_REPO" "$OE_VERSION"
-
-printf '\n## Analyzer Bridge %s\n\n' "$BRIDGE_VERSION"
-fetch_upstream_body "$BRIDGE_REPO" "$BRIDGE_VERSION"

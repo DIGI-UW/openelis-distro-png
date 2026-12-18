@@ -26,7 +26,7 @@ jobs:
       - name: Test fresh private identity and retained keys
         run: PNG_TEST_SECURITY=1 python3 -m unittest discover -s tests -p test_install_security.py -v
 
-      - name: Validate PNG profiles using the released Bridge
+      - name: Validate PNG profiles using the pinned Bridge
         run: JAVA_HOME="$JAVA_HOME_21_X64" ./scripts/check-analyzer-profiles.sh
 
       - name: Verify pinned metadata downloads anonymously from an empty cache

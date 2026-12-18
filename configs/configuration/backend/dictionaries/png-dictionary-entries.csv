@@ -66,26 +66,6 @@ Clinical Collection Method,High vaginal swab,HVS,Y,27,,,High vaginal swab,High v
 Clinical Collection Method,Endocervical swab,ECS,Y,28,,,Endocervical swab,Endocervical swab
 Clinical Collection Method,Urethral swab,URETH,Y,29,,,Urethral swab,Urethral swab
 Clinical Collection Method,Conjunctival swab,EYE,Y,30,,,Conjunctival swab,Conjunctival swab
-Culture atmosphere,Aerobic,AER,Y,1,,,Aerobic,Aerobic
-Culture atmosphere,5% CO₂,CO2,Y,2,,,5% CO₂,5% CO₂
-Culture atmosphere,Anaerobic,ANA,Y,3,,,Anaerobic,Anaerobic
-Culture atmosphere,Microaerophilic,MICRO,Y,4,,,Microaerophilic,Microaerophilic
-Culture quantity,Scanty,SCANTY,Y,1,,,Scanty,Scanty
-Culture quantity,1+ (light),1PLUS,Y,2,,,1+ (light),1+ (light)
-Culture quantity,2+ (moderate),2PLUS,Y,3,,,2+ (moderate),2+ (moderate)
-Culture quantity,3+ (heavy),3PLUS,Y,4,,,3+ (heavy),3+ (heavy)
-Culture quantity,Less than 10⁴ CFU/mL,LT10E4,Y,5,,,Less than 10⁴ CFU/mL,Less than 10⁴ CFU/mL
-Culture quantity,10⁴ – 10⁵ CFU/mL,10E4-5,Y,6,,,10⁴ – 10⁵ CFU/mL,10⁴ – 10⁵ CFU/mL
-Culture quantity,10⁵ CFU/mL or more,GE10E5,Y,7,,,10⁵ CFU/mL or more,10⁵ CFU/mL or more
-Culture reading,No growth,NG,Y,1,,,No growth,No growth
-Culture reading,Growth detected,GROWTH,Y,2,,,Growth detected,Growth detected
-Culture reading,Pure growth – single organism type,PURE,Y,3,,,Pure growth – single organism type,Pure growth – single organism type
-Culture reading,Mixed growth – two organism types,MIX2,Y,4,,,Mixed growth – two organism types,Mixed growth – two organism types
-Culture reading,Mixed growth – three or more organism types,MIX3,Y,5,,,Mixed growth – three or more organism types,Mixed growth – three or more organism types
-Culture reading,Normal / commensal flora only,FLORA,Y,6,,,Normal / commensal flora only,Normal / commensal flora only
-Culture reading,Swarming growth – re-plate for isolation,SWARM,Y,7,,,Swarming growth – re-plate for isolation,Swarming growth – re-plate for isolation
-Culture reading,Contaminated,CONTAM,Y,8,,,Contaminated,Contaminated
-Culture reading,No growth yet – re-incubate,REINC,Y,9,,,No growth yet – re-incubate,No growth yet – re-incubate
 EQA Report Comment,Performance acceptable for this cycle. No corrective action required.,,Y,10,,,,
 EQA Report Comment,Result outside the acceptable range. Review specimen handling and repeat the analysis.,,Y,20,,,,
 EQA Report Comment,Review instrument calibration and maintenance records before the next cycle.,,Y,30,,,,
@@ -107,12 +87,6 @@ Env Weather,Light Rain,LIGHT_RAIN,Y,3,,,Light Rain,
 Env Weather,Heavy Rain (last 24h),HEAVY_RAIN,Y,4,,,Heavy Rain (last 24h),
 Env Weather,Post-Flood,POST_FLOOD,Y,5,,,Post-Flood,
 Env Weather,Drought/Extended Dry Period,DROUGHT,Y,6,,,Drought/Extended Dry Period,
-Extend incubation reason,Slow-growing organism suspected,SLOW,Y,1,,,Slow-growing organism suspected,Slow-growing organism suspected
-Extend incubation reason,Fastidious organism suspected,FASTID,Y,2,,,Fastidious organism suspected,Fastidious organism suspected
-Extend incubation reason,Fungal culture – extended incubation,FUNGAL,Y,3,,,Fungal culture – extended incubation,Fungal culture – extended incubation
-Extend incubation reason,Endocarditis or prolonged incubation requested,ENDOC,Y,4,,,Endocarditis or prolonged incubation requested,Endocarditis or prolonged incubation requested
-Extend incubation reason,Clinical request,CLIN,Y,5,,,Clinical request,Clinical request
-Extend incubation reason,Other – see note,OTHER,Y,6,,,Other – see note,Other – see note
 Facility category,National referral hospital,FC-NATREF,Y,1,,,,
 Facility category,Provincial hospital,FC-PROV,Y,2,,,,
 Facility category,District hospital,FC-DIST,Y,3,,,,
@@ -2502,7 +2476,6 @@ Urine microscopy findings,Bacteria 1+,,Y,14,,,Bacteria 1+,
 Urine microscopy findings,Bacteria 2+,,Y,15,,,Bacteria 2+,
 Urine microscopy findings,Bacteria 3+,,Y,16,,,Bacteria 3+,
 Urine microscopy findings,Trichomonas vaginalis seen,,Y,17,,,Trichomonas vaginalis seen,
-V,Reactive,,Y,5400,,,Reactive,
 Water Micro Result,Nil,NIL,Y,1,,,Nil,Nil
 Water Micro Result,<2,LT2,Y,2,,,<2,<2
 Water Micro Result,TNTC,TNTC,Y,3,,,TNTC,TNTC
@@ -2556,7 +2529,6 @@ providerTitle,Sister,Sr,Y,90,,,,
 providerTitle,Midwife,MW,Y,100,,,Midwife,
 providerTitle,Community Healthcare Worker,CHW,Y,110,,,Community Healthcare Worker,
 providerTitle,Mister,Mr,Y,120,,,,
-providerTitle,Mrs,Mrs,Y,130,,,,
 providerTitle,Ms,Ms,Y,140,,,,
 providerTitle,Principal Medical Officer,PMO,Y,,,,Principle Medical Officer,
 resultRejectionReasons,Unlabelled sample. Please recollect.,ML,Y,1,08,,Unlabelled sample. Please recollect.,

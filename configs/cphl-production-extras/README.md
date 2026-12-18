@@ -60,7 +60,7 @@ the same folder.
 2. **Water microbiology zero limits.** E. coli, total coliforms and thermotolerant coliforms have a limit of 0 per 100 mL, but the loader only accepts values above 0. These are in `extras/compliance-zero-thresholds.csv` and must be inserted by SQL. `extras/compliance-threshold-tests.csv` links the 7 thresholds to their tests.
 3. **AST panels.** The loader does not read a panel's organism group, so set it in the editor after loading.
 4. **Microbiology flags.** `extras/micro-organism-flags.csv` and `extras/micro-antibiotic-flags.csv` hold the active flags for organisms and antibiotics. On the CPHL VPS, 2,363 organisms and 74 antibiotics are active.
-5. **Units of measure.** The loader does not create units. `extras/units-of-measure.csv` lists the 80 units the tests use.
+5. **Units of measure.** `extras/units-of-measure.csv` lists the 80 units on Production. The 16 the catalog names ship in `backend/units-of-measure/png-units-of-measure.csv`, with the UCUM codes of CFU/mL and MPN/g corrected. OpenELIS builds with OGC-1752 create them from that file; the pinned build does not load units.
 6. **Organisations.**
    - The ward files keep each ward's `serviceType` from the previous distro files: 7,034 matched. Production does not store service types, so the 500 wards added since have it blank.
    - Seven organisations have more than one type, written in the distro's form (`referralLab;referring clinic`):

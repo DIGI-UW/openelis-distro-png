@@ -90,10 +90,13 @@ Set these four values for every real site:
 | `OE_ADMIN_PASSWORD` | Password for the OpenELIS `admin` login |
 | `ANALYZER_BRIDGE_PAIRING_CODE` | One-time code OpenELIS and the analyzer bridge pair with. Generate one: `openssl rand -hex 16` |
 
-`OE_ADMIN_PASSWORD` must meet the OpenELIS password policy: at least 8
-characters, only `A-Z a-z 0-9 _ % $ # !`, and at least three of lowercase,
-uppercase, digit and special character. A hyphen (`-`), `@` or `*` will be
-rejected.
+`OE_ADMIN_PASSWORD` must meet the OpenELIS password policy: 8 to 72
+characters, only `A-Z a-z 0-9 _ $ # !`, at least one of `$ # !`, and two of
+lowercase, uppercase and digit, for example `Lab#Pass2026`. A hyphen (`-`),
+`@`, `%` or `*` will be rejected: OpenELIS does not start with an
+administrator password its rule refuses. Prefer `#` or `!`. Docker Compose
+and the HA scripts read a `$` in `.env` as the start of a variable, so a
+password with `$` goes in single quotes: `OE_ADMIN_PASSWORD='Lab$Pass2026'`.
 
 `.env` holds passwords. Never commit it or copy it anywhere unprotected.
 
@@ -369,6 +372,23 @@ load a new or updated set on a server:
 
 Loading is safe to repeat: existing entries are updated, not duplicated.
 
+**Units of measure on the pinned build.** The result components name 16
+units (`copies/mL`, `x10^6/L`, `parasites/µL`, `Ratio` and others), shipped in
+`backend/units-of-measure/`. OpenELIS loads that folder from builds with
+OGC-1752 on; the pinned build does not. A server running on CPHL's database
+already has these units. On a new database the log shows `unit of measure '...'
+not found`, and the 39 result components that use those units are skipped
+with their 15 limits and 4 terminology rows. They belong to 21 tests: Xpert
+HIV-1 Viral Load XC, Urine Microscopy, Malaria Blood Film Examination, Malaria
+Density Count, CSF Cell Count, CSF Glucose, CSF Protein, the EUROIMMUN and
+InBios IgM tests, Blood Culture, and the water and food tests (coliform,
+E. coli and HPC counts, free chlorine, turbidity). The log then reports 54
+of the 4,371 result rows skipped, all on nine of those tests (Urine
+Microscopy, Malaria Blood Film Examination, Xpert HIV-1 Viral Load XC, CSF
+Cell Count, the four IgM tests and Blood Culture), because their component is
+missing. This is resolved when the OpenELIS pin moves to a build with
+OGC-1752.
+
 ### What ships in this repository
 
 The distro includes the **CPHL test catalog**, generated from the CPHL test
@@ -381,8 +401,17 @@ workbook:
 | `test-sections/png-test-sections.csv` | 6 test sections |
 | `test-results/png-test-results.csv` | 1,856 result definitions |
 | `dictionaries/png-dictionary-entries.csv` | 734 result options, plus analyzer result options and demographic settings |
+| `microbiology-cultures/png-microbiology-cultures.csv` | CPHL's culture atmosphere, quantity, reading and incubation-extension lists; OpenELIS then leaves out its own built-in lists |
 | `panels/png-panels.csv` | 71 panels |
-| `eqa-programs/png-eqa-programs.csv` | 6 national EQA schemes run by CPHL (HIV serology, HIV viral load, EID, HIV recency, COVID-19 molecular, TB microscopy) |
+| `eqa-programs/png-eqa-programs.csv` | 13 EQA programmes CPHL runs or takes part in (malaria and AFB microscopy, HIV serology and viral load, measles and rubella serology, Xpert MTB/RIF and others) |
+
+OpenELIS loads an EQA programme only when it names a provider. CPHL's export
+names none for these three, so they are skipped with "Provider is required"
+until CPHL adds their provider to `png-eqa-programs.csv`:
+
+- Bacteriological Proficiency Testing
+- HIV Viral Load Proficiency Testing
+- HIV EID Proficiency Testing
 
 > **Pending CPHL review.** This catalog has not yet been signed off by CPHL
 > and must be reviewed before go-live. In particular:
@@ -517,7 +546,8 @@ Administration.
 
 ## Analyzers
 
-The released Bridge is included and pinned independently from OpenELIS.
+The Bridge is included, pinned to the image published with the pinned
+OpenELIS build, so the two share one activation contract.
 It reads analyzer messages, interprets values and controls, and sends an
 unambiguous FHIR bundle. OpenELIS owns local test/answer mapping, specimen
 placement, review and import. PNG adds no second parser or hash gate.
@@ -553,13 +583,15 @@ software behavior; they do not certify a physical instrument.
 
 ### Versioning
 
-Every default image reference includes its registry digest. The application
-and Bridge have independent versions. To move to a published Docker Hub release,
-resolve a proposed set before review (this replaces both combined candidate
-application images as well as the support-service pins):
+Every default image reference includes its registry digest. The Analyzer
+Bridge is the image published with the pinned OpenELIS build and carries its
+tag: OpenELIS activates analyzers only on the Bridge of its own build, and
+`check-release-pins.sh` refuses any other Bridge. To move to a published Docker
+Hub release, resolve a proposed set before review (this replaces both combined
+candidate application images, the Bridge and the support-service pins):
 
 ```bash
-./scripts/pin-versions.sh <oe-tag> <bridge-tag>
+./scripts/pin-versions.sh <oe-tag>
 ./scripts/check-release-pins.sh
 git diff docker-compose.yml docker-compose.analyzers.yml
 ```

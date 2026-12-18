@@ -5,8 +5,8 @@ AFB Microscopy Blinded Retesting,Participating facilities submit 10-15 slides fo
 AFB Microscopy Proficiency Testing,External quality assessment for TB Microscopy testing. CPHL receives PT panels from QMRL and submits results for performance evaluation. QA Unit has capacity and did prepare in-house panels and distribute to sites in 2025.,CPHL,REGIONAL_PT,Annual,Quality Assurance,Y
 HIV Serology POC Proficiency Testing,Six aliquots are dispatched to facilities for competency testing,CPHL,REGIONAL_PT,Biannual,Quality Assurance,Y
 HIV Viral Load Proficiency Testing (National),Six aliquots are dispatched to facilities for competency testing,CPHL,REGIONAL_PT,Biannual,Quality Assurance,Y
-Measles Serology,External quality assessment for measles serology testing. CPHL receives PT panels from VIDRL and submits results for performance evaluation.,,INTERNATIONAL_PT,Biannual,Sero-Surveillance,Y
-Rubella Serology,External quality assessment for rubella serology testing. CPHL receives PT panels from VIDRL and submits results for performance evaluation.,,INTERNATIONAL_PT,Biannual,Sero-Surveillance,Y
+Measles Serology,External quality assessment for measles serology testing. CPHL receives PT panels from VIDRL and submits results for performance evaluation.,VIDRL,INTERNATIONAL_PT,Biannual,Sero-Surveillance,Y
+Rubella Serology,External quality assessment for rubella serology testing. CPHL receives PT panels from VIDRL and submits results for performance evaluation.,VIDRL,INTERNATIONAL_PT,Biannual,Sero-Surveillance,Y
 Bacteriological Proficiency Testing,National proficiency testing program for AMR sentinel sites. CPHL coordinates distribution of PT panels to laboratories with bacteriological testing capacity for performance monitoring.,,INTERNATIONAL_PT,Annual,Microbiology,Y
 Xpert MTB/RIF,,QMRL,INTERNATIONAL_PT,Annual,Mycobacteriology,Y
 HIV Viral Load Proficiency Testing,,,INTERNATIONAL_PT,Biannual,HIV,Y
