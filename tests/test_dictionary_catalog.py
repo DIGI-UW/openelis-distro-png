@@ -1,7 +1,7 @@
 """The shipped catalog must load on a fresh OpenELIS database.
 
 OpenELIS refuses a dictionary entry that repeats another entry of its category
-(name ignoring case, or local abbreviation); builds before OGC-1751 then roll
+(name or local abbreviation, both ignoring case); builds before OGC-1751 then roll
 back the whole file. Result components and tests name units that OpenELIS does
 not seed; builds with OGC-1752 create them from backend/units-of-measure, and a
 component whose unit is missing is not loaded.
@@ -48,7 +48,8 @@ class DictionaryCatalogTest(unittest.TestCase):
             for seeded_name, seeded_abbreviation in SEEDED.get(category, []):
                 if name == seeded_name:
                     continue
-                if name.lower() == seeded_name.lower() or (abbreviation and abbreviation == seeded_abbreviation):
+                if name.lower() == seeded_name.lower() or (
+                        abbreviation and abbreviation.lower() == seeded_abbreviation.lower()):
                     clashes.append('line %d: %s / %r repeats seeded %r' % (line, category, name, seeded_name))
         self.assertEqual([], clashes)
 
@@ -57,7 +58,7 @@ class DictionaryCatalogTest(unittest.TestCase):
         for line, category, name, abbreviation in self.entries:
             for seeded_name, cphl_name, seeded_abbreviation in RENAMED_AT_CPHL.get(category, []):
                 if (name.lower() in (seeded_name.lower(), cphl_name.lower())
-                        or (abbreviation and abbreviation == seeded_abbreviation)):
+                        or (abbreviation and abbreviation.lower() == seeded_abbreviation.lower())):
                     clashes.append('line %d: %s / %r names seeded %r, which CPHL holds as %r'
                                    % (line, category, name, seeded_name, cphl_name))
         self.assertEqual([], clashes)
@@ -69,7 +70,7 @@ class DictionaryCatalogTest(unittest.TestCase):
             if first != line:
                 clashes.append('line %d repeats line %d: %s / %s' % (line, first, category, name))
             if abbreviation:
-                owner = abbreviations.setdefault((category, abbreviation), (line, name.lower()))
+                owner = abbreviations.setdefault((category, abbreviation.lower()), (line, name.lower()))
                 if owner[1] != name.lower():
                     clashes.append('line %d reuses abbreviation %s of line %d' % (line, abbreviation, owner[0]))
         self.assertEqual([], clashes)

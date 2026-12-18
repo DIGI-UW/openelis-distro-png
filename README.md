@@ -382,8 +382,12 @@ with their 15 limits and 4 terminology rows. They belong to 21 tests: Xpert
 HIV-1 Viral Load XC, Urine Microscopy, Malaria Blood Film Examination, Malaria
 Density Count, CSF Cell Count, CSF Glucose, CSF Protein, the EUROIMMUN and
 InBios IgM tests, Blood Culture, and the water and food tests (coliform,
-E. coli and HPC counts, free chlorine, turbidity). This is resolved when the
-OpenELIS pin moves to a build with OGC-1752.
+E. coli and HPC counts, free chlorine, turbidity). The log then reports 54
+of the 4,371 result rows skipped, all on nine of those tests (Urine
+Microscopy, Malaria Blood Film Examination, Xpert HIV-1 Viral Load XC, CSF
+Cell Count, the four IgM tests and Blood Culture), because their component is
+missing. This is resolved when the OpenELIS pin moves to a build with
+OGC-1752.
 
 ### What ships in this repository
 
@@ -399,7 +403,15 @@ workbook:
 | `dictionaries/png-dictionary-entries.csv` | 734 result options, plus analyzer result options and demographic settings |
 | `microbiology-cultures/png-microbiology-cultures.csv` | CPHL's culture atmosphere, quantity, reading and incubation-extension lists; OpenELIS then leaves out its own built-in lists |
 | `panels/png-panels.csv` | 71 panels |
-| `eqa-programs/png-eqa-programs.csv` | 6 national EQA schemes run by CPHL (HIV serology, HIV viral load, EID, HIV recency, COVID-19 molecular, TB microscopy) |
+| `eqa-programs/png-eqa-programs.csv` | 13 EQA programmes CPHL runs or takes part in (malaria and AFB microscopy, HIV serology and viral load, measles and rubella serology, Xpert MTB/RIF and others) |
+
+OpenELIS loads an EQA programme only when it names a provider. CPHL's export
+names none for these three, so they are skipped with "Provider is required"
+until CPHL adds their provider to `png-eqa-programs.csv`:
+
+- Bacteriological Proficiency Testing
+- HIV Viral Load Proficiency Testing
+- HIV EID Proficiency Testing
 
 > **Pending CPHL review.** This catalog has not yet been signed off by CPHL
 > and must be reviewed before go-live. In particular:
