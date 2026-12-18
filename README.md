@@ -377,10 +377,12 @@ units (`copies/mL`, `x10^6/L`, `parasites/µL`, `Ratio` and others), shipped in
 `backend/units-of-measure/`. OpenELIS loads that folder from builds with
 OGC-1752 on; the pinned build does not. A server running on CPHL's database
 already has these units. On a new database the log shows `unit of measure '...'
-not found`, and the components that use those units are skipped with their
-result rows, limits and terminology (54 result rows: Urine Microscopy, Malaria
-Blood Film Examination, CSF Cell Count, Xpert HIV-1 Viral Load XC, the
-EUROIMMUN and InBios IgM tests and Blood Culture). This is resolved when the
+not found`, and the 39 result components that use those units are skipped
+with their 15 limits and 4 terminology rows. They belong to 21 tests: Xpert
+HIV-1 Viral Load XC, Urine Microscopy, Malaria Blood Film Examination, Malaria
+Density Count, CSF Cell Count, CSF Glucose, CSF Protein, the EUROIMMUN and
+InBios IgM tests, Blood Culture, and the water and food tests (coliform,
+E. coli and HPC counts, free chlorine, turbidity). This is resolved when the
 OpenELIS pin moves to a build with OGC-1752.
 
 ### What ships in this repository
