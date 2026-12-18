@@ -372,6 +372,17 @@ load a new or updated set on a server:
 
 Loading is safe to repeat: existing entries are updated, not duplicated.
 
+**Units of measure on the pinned build.** The result components name 16
+units (`copies/mL`, `x10^6/L`, `parasites/µL`, `Ratio` and others), shipped in
+`backend/units-of-measure/`. OpenELIS loads that folder from builds with
+OGC-1752 on; the pinned build does not. A server running on CPHL's database
+already has these units. On a new database the log shows `unit of measure '...'
+not found`, and the components that use those units are skipped with their
+result rows, limits and terminology (54 result rows: Urine Microscopy, Malaria
+Blood Film Examination, CSF Cell Count, Xpert HIV-1 Viral Load XC, the
+EUROIMMUN and InBios IgM tests and Blood Culture). This is resolved when the
+OpenELIS pin moves to a build with OGC-1752.
+
 ### What ships in this repository
 
 The distro includes the **CPHL test catalog**, generated from the CPHL test
