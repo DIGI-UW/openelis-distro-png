@@ -395,6 +395,7 @@ workbook:
 | `test-sections/png-test-sections.csv` | 6 test sections |
 | `test-results/png-test-results.csv` | 1,856 result definitions |
 | `dictionaries/png-dictionary-entries.csv` | 734 result options, plus analyzer result options and demographic settings |
+| `microbiology-cultures/png-microbiology-cultures.csv` | CPHL's culture atmosphere, quantity, reading and incubation-extension lists; OpenELIS then leaves out its own built-in lists |
 | `panels/png-panels.csv` | 71 panels |
 | `eqa-programs/png-eqa-programs.csv` | 6 national EQA schemes run by CPHL (HIV serology, HIV viral load, EID, HIV recency, COVID-19 molecular, TB microscopy) |
 

@@ -75,6 +75,33 @@ class DictionaryCatalogTest(unittest.TestCase):
         self.assertEqual([], clashes)
 
 
+class CultureListsTest(unittest.TestCase):
+    """OpenELIS loads its built-in culture lists (Scant, CO2, Growth observed, ...)
+    only when the site ships no microbiology-cultures file; with CPHL's lists in
+    the dictionary file, both sets would show in the culture pickers."""
+
+    CATEGORIES_OPENELIS_READS = {'Culture atmosphere', 'Culture quantity', 'Culture reading',
+                                 'Extend incubation reason'}
+
+    def test_the_site_ships_culture_lists_so_the_built_in_ones_are_skipped(self):
+        self.assertTrue(sorted((BACKEND / 'microbiology-cultures').glob('*.csv')))
+
+    def test_every_culture_list_openelis_reads_has_active_entries(self):
+        files = [*sorted((BACKEND / 'dictionaries').glob('*.csv')),
+                 *sorted((BACKEND / 'microbiology-cultures').glob('*.csv'))]
+        active = {row['category'].strip() for path in files for row in rows(path)
+                  if (row.get('isActive') or 'Y').strip() == 'Y'}
+        self.assertEqual(set(), self.CATEGORIES_OPENELIS_READS - active)
+
+    def test_culture_files_do_not_repeat_dictionary_entries(self):
+        dictionary = {(row['category'].strip(), row['dictEntry'].strip().lower())
+                      for path in sorted((BACKEND / 'dictionaries').glob('*.csv')) for row in rows(path)}
+        repeated = [(row['category'], row['dictEntry'])
+                    for path in sorted((BACKEND / 'microbiology-cultures').glob('*.csv')) for row in rows(path)
+                    if (row['category'].strip(), row['dictEntry'].strip().lower()) in dictionary]
+        self.assertEqual([], repeated)
+
+
 class UnitsOfMeasureTest(unittest.TestCase):
 
     def test_every_unit_the_catalog_names_is_declared_with_its_exact_name(self):
