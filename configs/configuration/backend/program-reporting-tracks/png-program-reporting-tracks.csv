@@ -1,7 +1,4 @@
-programCode,reportingTrack,showOnMicroCase
-MICROBIOLOGY,Bacterial,true
-ROUTINE,Bacterial,true
-WATER_QUALITY,,true
-WATER_QUALITY_TESTING,,true
-WATER,,true
-WQT,,true
+programCode,reportingTrack,showOnMicroCase,programName,domain
+MICROBIOLOGY,Bacterial,true,,
+ROUTINE,Bacterial,true,,
+WATER_QUALITY,,true,Water Quality Testing,ENVIRONMENTAL
